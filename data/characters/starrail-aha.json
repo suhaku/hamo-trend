@@ -9,14 +9,14 @@
  "is_rerun": false,
  "reveal_date": "2026-10-30",
  "first_seen_at": "2026-11-10T00:24:08+09:00",
- "last_seen_at": "2026-11-29T07:02:46+09:00",
+ "last_seen_at": "2026-11-29T10:33:43+09:00",
  "alltime_rank": 1,
- "peak_pv_views": 535241.0,
+ "peak_pv_views": 535480.0,
  "peak_lift": 4.513,
  "peak_trends": null,
  "recorded_deltas": {
-  "d24h": 5307.0,
-  "d7d": 35753.0,
+  "d24h": 5166.0,
+  "d7d": 35588.0,
   "d30d": null
  },
  "pv_growth_series": [
@@ -844,6 +844,11 @@
    "at": "2026-11-29T07:02:46+09:00",
    "video_id": "T1d3GwCDG8w",
    "views": 535241.0
+  },
+  {
+   "at": "2026-11-29T10:33:43+09:00",
+   "video_id": "T1d3GwCDG8w",
+   "views": 535480.0
   }
  ],
  "pv_series_by_video": [
@@ -1528,6 +1533,10 @@
     {
      "at": "2026-11-29T07:02:46+09:00",
      "views": 535241.0
+    },
+    {
+     "at": "2026-11-29T10:33:43+09:00",
+     "views": 535480.0
     }
    ]
   }
@@ -1541,7 +1550,7 @@
     "ko": "에이언즈★아하",
     "en": "Aha"
    },
-   "peak_pv_views": 535241.0,
+   "peak_pv_views": 535480.0,
    "alltime_rank": 1
   },
   {
@@ -1567,16 +1576,16 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 97.22,
-  "score_raw": 97.22,
+  "score": 96.92,
+  "score_raw": 96.92,
   "coverage": 0.6667,
   "reliability": 0.6667,
   "provisional": false,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 535241,
+  "absolute_views": 535480,
   "lift_vs_game_baseline": 4.513,
-  "growth_rate_7d": 35753,
+  "growth_rate_7d": 35588,
   "related_posts": [
    {
     "title": "원신 라이오슬리 생일 11월 23일 | 스티커 내기랑 차 좋아하는 공작님",
@@ -1584,7 +1593,7 @@
     "published": "Tue, 24 Nov 2026 20:37:36 +0900"
    }
   ],
-  "last_updated": "2026-11-29T07:02:46+09:00",
+  "last_updated": "2026-11-29T10:33:43+09:00",
   "note": "current score does not include all-time records"
  }
 }

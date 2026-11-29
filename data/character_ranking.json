@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-11-29T07:02:46+09:00",
+ "generated_at": "2026-11-29T10:33:43+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -23,14 +23,14 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 742304,
-    "youtube_pv_lift": 5.737,
+    "youtube_pv_lift": 5.735,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 273487.0,
-     "reposts": 68053.0,
+     "likes": 273635.0,
+     "reposts": 68058.0,
      "replies": 1400.0,
-     "views": 32082519.0
+     "views": 32105716.0
     },
     "community": null
    },
@@ -43,7 +43,7 @@
    },
    "absolute_views": 742304,
    "growth_rate_7d": 0,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 98.89,
    "coverage": 0.6667,
    "provisional": false,
@@ -65,13 +65,13 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 5.737,
+   "lift_vs_game_baseline": 5.735,
    "pv_video_id": "nNuN0rPi2YA",
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 410993.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 411151.0,
     "normalized_against": "month_peers",
     "post_count": 48,
     "top_post_url": "https://x.com/WW_JP_Official/status/2119988430176387499"
@@ -87,18 +87,18 @@
    "hold": false,
    "hold_reason": null,
    "rank": 2,
-   "score": 97.22,
+   "score": 96.92,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 535241,
+    "youtube_pv_views": 535480,
     "youtube_pv_lift": 4.513,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 294832.0,
-     "reposts": 46746.0,
-     "replies": 3815.0,
-     "views": 15518106.0
+     "likes": 264942.0,
+     "reposts": 41096.0,
+     "replies": 3576.0,
+     "views": 12908750.0
     },
     "community": null
    },
@@ -109,10 +109,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 535241,
-   "growth_rate_7d": 35753,
-   "last_updated": "2026-11-29T07:02:46+09:00",
-   "score_raw": 97.22,
+   "absolute_views": 535480,
+   "growth_rate_7d": 35588,
+   "last_updated": "2026-11-29T10:33:43+09:00",
+   "score_raw": 96.92,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -125,7 +125,7 @@
    ],
    "signal_scores_0_100": {
     "youtube_pv": 97.58,
-    "x": 96.6
+    "x": 95.77
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -144,11 +144,11 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 392139.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 350710.0,
     "normalized_against": "month_peers",
-    "post_count": 56,
-    "top_post_url": "https://x.com/honkaistarrail/status/2115654862767546563"
+    "post_count": 54,
+    "top_post_url": "https://x.com/honkaistarrail/status/2119006950306263487"
    }
   },
   {
@@ -165,14 +165,14 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 151131,
-    "youtube_pv_lift": 1.756,
+    "youtube_pv_lift": 1.754,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 300707.0,
-     "reposts": 80808.0,
+     "likes": 300842.0,
+     "reposts": 80842.0,
      "replies": 1211.0,
-     "views": 13789756.0
+     "views": 13824953.0
     },
     "community": null
    },
@@ -184,8 +184,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 151131,
-   "growth_rate_7d": 2944,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "growth_rate_7d": 2930,
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 91.73,
    "coverage": 0.6667,
    "provisional": false,
@@ -207,13 +207,13 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.756,
+   "lift_vs_game_baseline": 1.754,
    "pv_video_id": "OcDcxORlzmY",
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 463534.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 463737.0,
     "normalized_against": "month_peers",
     "post_count": 35,
     "top_post_url": "https://x.com/ZZZ_JP/status/2118553969387827228"
@@ -233,14 +233,14 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 48081,
-    "youtube_pv_lift": 3.034,
+    "youtube_pv_lift": 3.008,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 86111.0,
-     "reposts": 34330.0,
+     "likes": 86115.0,
+     "reposts": 34326.0,
      "replies": 647.0,
-     "views": 9506847.0
+     "views": 9514537.0
     },
     "community": null
    },
@@ -253,7 +253,7 @@
    },
    "absolute_views": 48081,
    "growth_rate_7d": 0,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 87.11,
    "coverage": 0.6667,
    "provisional": false,
@@ -275,13 +275,13 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 3.034,
+   "lift_vs_game_baseline": 3.008,
    "pv_video_id": "HWsEtcPe1d4",
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 155418.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 155414.0,
     "normalized_against": "same_game_history",
     "post_count": 50,
     "top_post_url": "https://x.com/AKEndfieldJP/status/2117452958560297343"
@@ -302,14 +302,14 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 51914,
-    "youtube_pv_lift": 3.275,
+    "youtube_pv_lift": 3.248,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 41324.0,
-     "reposts": 15209.0,
+     "likes": 41352.0,
+     "reposts": 15222.0,
      "replies": 130.0,
-     "views": 2862767.0
+     "views": 2873992.0
     },
     "community": null
    },
@@ -322,7 +322,7 @@
    },
    "absolute_views": 51914,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 85.13,
    "coverage": 0.6667,
    "provisional": false,
@@ -344,7 +344,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 3.275,
+   "lift_vs_game_baseline": 3.248,
    "pv_video_id": "zC1T7jlhPpQ",
    "related_posts": [
     {
@@ -355,8 +355,8 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 71872.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 71926.0,
     "normalized_against": "same_game_history",
     "post_count": 9,
     "top_post_url": "https://x.com/AKEndfieldJP/status/2124104930323788111"
@@ -373,18 +373,18 @@
    "hold": false,
    "hold_reason": null,
    "rank": 6,
-   "score": 83.93,
+   "score": 83.32,
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 41488,
-    "youtube_pv_lift": 1.173,
+    "youtube_pv_lift": 1.172,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 177167.0,
-     "reposts": 34529.0,
-     "replies": 1477.0,
-     "views": 7805238.0
+     "likes": 145095.0,
+     "reposts": 26024.0,
+     "replies": 1213.0,
+     "views": 6495821.0
     },
     "community": null
    },
@@ -397,8 +397,8 @@
    },
    "absolute_views": 41488,
    "growth_rate_7d": 0,
-   "last_updated": "2026-11-29T07:02:46+09:00",
-   "score_raw": 83.93,
+   "last_updated": "2026-11-29T10:33:43+09:00",
+   "score_raw": 83.32,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -411,7 +411,7 @@
    ],
    "signal_scores_0_100": {
     "youtube_pv": 78.66,
-    "x": 93.16
+    "x": 91.49
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -419,7 +419,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.173,
+   "lift_vs_game_baseline": 1.172,
    "pv_video_id": "Gh8mhHe4aXU",
    "related_posts": [
     {
@@ -430,10 +430,10 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 247702.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 198356.0,
     "normalized_against": "same_game_history",
-    "post_count": 21,
+    "post_count": 17,
     "top_post_url": "https://x.com/GenshinImpact/status/2117467054924025874"
    }
   },
@@ -448,18 +448,18 @@
    "hold": false,
    "hold_reason": null,
    "rank": 7,
-   "score": 82.93,
+   "score": 82.94,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 42572,
+    "youtube_pv_views": 42638,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 125793.0,
-     "reposts": 18331.0,
-     "replies": 1822.0,
-     "views": 8106379.0
+     "likes": 125797.0,
+     "reposts": 18320.0,
+     "replies": 1823.0,
+     "views": 8165449.0
     },
     "community": null
    },
@@ -470,10 +470,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 42572,
-   "growth_rate_7d": 5303,
-   "last_updated": "2026-11-29T07:02:46+09:00",
-   "score_raw": 82.93,
+   "absolute_views": 42638,
+   "growth_rate_7d": 5192,
+   "last_updated": "2026-11-29T10:33:43+09:00",
+   "score_raw": 82.94,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -485,7 +485,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 78.85,
+    "youtube_pv": 78.86,
     "x": 90.08
    },
    "weights_config": {
@@ -499,8 +499,8 @@
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 164277.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 164260.0,
     "normalized_against": "month_peers",
     "post_count": 27,
     "top_post_url": "https://x.com/NIKKE_japan/status/2121407773011522025"
@@ -521,14 +521,14 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 71369,
-    "youtube_pv_lift": 2.018,
+    "youtube_pv_lift": 2.015,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 23030.0,
-     "reposts": 3814.0,
+     "likes": 23028.0,
+     "reposts": 3815.0,
      "replies": 118.0,
-     "views": 757469.0
+     "views": 758504.0
     },
     "community": null
    },
@@ -541,7 +541,7 @@
    },
    "absolute_views": 71369,
    "growth_rate_7d": 0,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 80.8,
    "coverage": 0.6667,
    "provisional": false,
@@ -563,7 +563,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 2.018,
+   "lift_vs_game_baseline": 2.015,
    "pv_video_id": "tCeXHmvg3ko",
    "related_posts": [
     {
@@ -574,7 +574,7 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
+    "generated_at": "2026-11-29T09:40:42+09:00",
     "engagement": 30776.0,
     "normalized_against": "same_game_history",
     "post_count": 4,
@@ -596,14 +596,14 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 18897,
-    "youtube_pv_lift": 1.192,
+    "youtube_pv_lift": 1.182,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 41324.0,
-     "reposts": 15209.0,
+     "likes": 41352.0,
+     "reposts": 15222.0,
      "replies": 130.0,
-     "views": 2862767.0
+     "views": 2873992.0
     },
     "community": null
    },
@@ -616,7 +616,7 @@
    },
    "absolute_views": 18897,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 80.37,
    "coverage": 0.6667,
    "provisional": false,
@@ -638,13 +638,13 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.192,
+   "lift_vs_game_baseline": 1.182,
    "pv_video_id": "90b2uemZI2k",
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 71872.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 71926.0,
     "normalized_against": "same_game_history",
     "post_count": 9,
     "top_post_url": "https://x.com/AKEndfieldJP/status/2124104930323788111"
@@ -660,18 +660,18 @@
    "hold": false,
    "hold_reason": null,
    "rank": 10,
-   "score": 70.24,
+   "score": 69.63,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 10466,
-    "youtube_pv_lift": 1.156,
+    "youtube_pv_views": 10517,
+    "youtube_pv_lift": 1.161,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 12091.0,
-     "reposts": 2723.0,
-     "replies": 68.0,
-     "views": 718427.0
+     "likes": 9635.0,
+     "reposts": 2140.0,
+     "replies": 61.0,
+     "views": 509771.0
     },
     "community": null
    },
@@ -682,10 +682,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 10466,
+   "absolute_views": 10517,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
-   "score_raw": 70.24,
+   "last_updated": "2026-11-29T10:33:43+09:00",
+   "score_raw": 69.63,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -697,8 +697,8 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 68.47,
-    "x": 73.33
+    "youtube_pv": 68.51,
+    "x": 71.6
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -706,7 +706,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.156,
+   "lift_vs_game_baseline": 1.161,
    "pv_video_id": "ex-JoebggiE",
    "related_posts": [
     {
@@ -717,10 +717,10 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 17605.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 13976.0,
     "normalized_against": "month_peers",
-    "post_count": 13,
+    "post_count": 9,
     "top_post_url": "https://x.com/NTE_JP/status/2118176497873662241"
    }
   },
@@ -734,18 +734,18 @@
    "hold": false,
    "hold_reason": null,
    "rank": 11,
-   "score": 67.98,
+   "score": 67.44,
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 6016,
-    "youtube_pv_lift": 0.665,
+    "youtube_pv_lift": 0.664,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 12949.0,
-     "reposts": 3476.0,
-     "replies": 119.0,
-     "views": 841358.0
+     "likes": 10485.0,
+     "reposts": 2893.0,
+     "replies": 112.0,
+     "views": 632206.0
     },
     "community": null
    },
@@ -758,8 +758,8 @@
    },
    "absolute_views": 6016,
    "growth_rate_7d": 120,
-   "last_updated": "2026-11-29T07:02:46+09:00",
-   "score_raw": 67.98,
+   "last_updated": "2026-11-29T10:33:43+09:00",
+   "score_raw": 67.44,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -772,7 +772,7 @@
    ],
    "signal_scores_0_100": {
     "youtube_pv": 64.38,
-    "x": 74.29
+    "x": 72.79
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -780,7 +780,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.665,
+   "lift_vs_game_baseline": 0.664,
    "pv_video_id": "jVxR-Xj_CtY",
    "related_posts": [
     {
@@ -791,10 +791,10 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 20020.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 16383.0,
     "normalized_against": "month_peers",
-    "post_count": 32,
+    "post_count": 28,
     "top_post_url": "https://x.com/NTE_JP/status/2118176497873662241"
    }
   }
@@ -818,10 +818,10 @@
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 192232.0,
-     "reposts": 46945.0,
+     "likes": 192226.0,
+     "reposts": 46940.0,
      "replies": 774.0,
-     "views": 7534101.0
+     "views": 7543372.0
     },
     "community": null
    },
@@ -834,7 +834,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 94.26,
    "coverage": 0.3333,
    "provisional": false,
@@ -864,8 +864,8 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 286896.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 286880.0,
     "normalized_against": "same_game_history",
     "post_count": 6,
     "top_post_url": "https://x.com/Genshin_7/status/2118916353574715817"
@@ -889,10 +889,10 @@
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 407656.0,
-     "reposts": 103427.0,
-     "replies": 2125.0,
-     "views": 12935132.0
+     "likes": 407683.0,
+     "reposts": 103436.0,
+     "replies": 2126.0,
+     "views": 12957755.0
     },
     "community": null
    },
@@ -905,7 +905,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 100.0,
    "coverage": 0.3333,
    "provisional": false,
@@ -935,8 +935,8 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 616635.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 616681.0,
     "normalized_against": "same_game_history",
     "post_count": 12,
     "top_post_url": "https://x.com/Genshin_7/status/2118553962706055661"
@@ -960,10 +960,10 @@
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 2031.0,
+     "likes": 2030.0,
      "reposts": 397.0,
      "replies": 23.0,
-     "views": 79440.0
+     "views": 79515.0
     },
     "community": null
    },
@@ -976,8 +976,8 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
-   "score_raw": 59.67,
+   "last_updated": "2026-11-29T10:33:43+09:00",
+   "score_raw": 59.66,
    "coverage": 0.3333,
    "provisional": false,
    "used_weights": {
@@ -987,7 +987,7 @@
     "x"
    ],
    "signal_scores_0_100": {
-    "x": 59.67
+    "x": 59.66
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1000,8 +1000,8 @@
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 2848.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 2847.0,
     "normalized_against": "month_peers",
     "post_count": 1,
     "top_post_url": "https://x.com/Trickcal_Re/status/2117528978894516275"
@@ -1029,7 +1029,7 @@
      "likes": 1070.0,
      "reposts": 244.0,
      "replies": 19.0,
-     "views": 61005.0
+     "views": 61197.0
     },
     "community": null
    },
@@ -1042,7 +1042,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 55.23,
    "coverage": 0.3333,
    "provisional": false,
@@ -1066,7 +1066,7 @@
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
+    "generated_at": "2026-11-29T09:40:42+09:00",
     "engagement": 1577.0,
     "normalized_against": "month_peers",
     "post_count": 1,
@@ -1086,18 +1086,18 @@
    "hold": false,
    "hold_reason": null,
    "rank": 6,
-   "score": 83.93,
+   "score": 83.32,
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 41488,
-    "youtube_pv_lift": 1.173,
+    "youtube_pv_lift": 1.172,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 177167.0,
-     "reposts": 34529.0,
-     "replies": 1477.0,
-     "views": 7805238.0
+     "likes": 145095.0,
+     "reposts": 26024.0,
+     "replies": 1213.0,
+     "views": 6495821.0
     },
     "community": null
    },
@@ -1110,8 +1110,8 @@
    },
    "absolute_views": 41488,
    "growth_rate_7d": 0,
-   "last_updated": "2026-11-29T07:02:46+09:00",
-   "score_raw": 83.93,
+   "last_updated": "2026-11-29T10:33:43+09:00",
+   "score_raw": 83.32,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -1124,7 +1124,7 @@
    ],
    "signal_scores_0_100": {
     "youtube_pv": 78.66,
-    "x": 93.16
+    "x": 91.49
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1132,7 +1132,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.173,
+   "lift_vs_game_baseline": 1.172,
    "pv_video_id": "Gh8mhHe4aXU",
    "related_posts": [
     {
@@ -1143,10 +1143,10 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 247702.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 198356.0,
     "normalized_against": "same_game_history",
-    "post_count": 21,
+    "post_count": 17,
     "top_post_url": "https://x.com/GenshinImpact/status/2117467054924025874"
    }
   },
@@ -1165,14 +1165,14 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 71369,
-    "youtube_pv_lift": 2.018,
+    "youtube_pv_lift": 2.015,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 23030.0,
-     "reposts": 3814.0,
+     "likes": 23028.0,
+     "reposts": 3815.0,
      "replies": 118.0,
-     "views": 757469.0
+     "views": 758504.0
     },
     "community": null
    },
@@ -1185,7 +1185,7 @@
    },
    "absolute_views": 71369,
    "growth_rate_7d": 0,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 80.8,
    "coverage": 0.6667,
    "provisional": false,
@@ -1207,7 +1207,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 2.018,
+   "lift_vs_game_baseline": 2.015,
    "pv_video_id": "tCeXHmvg3ko",
    "related_posts": [
     {
@@ -1218,7 +1218,7 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
+    "generated_at": "2026-11-29T09:40:42+09:00",
     "engagement": 30776.0,
     "normalized_against": "same_game_history",
     "post_count": 4,
@@ -1235,18 +1235,18 @@
    "hold": false,
    "hold_reason": null,
    "rank": 2,
-   "score": 97.22,
+   "score": 96.92,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 535241,
+    "youtube_pv_views": 535480,
     "youtube_pv_lift": 4.513,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 294832.0,
-     "reposts": 46746.0,
-     "replies": 3815.0,
-     "views": 15518106.0
+     "likes": 264942.0,
+     "reposts": 41096.0,
+     "replies": 3576.0,
+     "views": 12908750.0
     },
     "community": null
    },
@@ -1257,10 +1257,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 535241,
-   "growth_rate_7d": 35753,
-   "last_updated": "2026-11-29T07:02:46+09:00",
-   "score_raw": 97.22,
+   "absolute_views": 535480,
+   "growth_rate_7d": 35588,
+   "last_updated": "2026-11-29T10:33:43+09:00",
+   "score_raw": 96.92,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -1273,7 +1273,7 @@
    ],
    "signal_scores_0_100": {
     "youtube_pv": 97.58,
-    "x": 96.6
+    "x": 95.77
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1292,11 +1292,11 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 392139.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 350710.0,
     "normalized_against": "month_peers",
-    "post_count": 56,
-    "top_post_url": "https://x.com/honkaistarrail/status/2115654862767546563"
+    "post_count": 54,
+    "top_post_url": "https://x.com/honkaistarrail/status/2119006950306263487"
    }
   },
   {
@@ -1317,10 +1317,10 @@
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 192232.0,
-     "reposts": 46945.0,
+     "likes": 192226.0,
+     "reposts": 46940.0,
      "replies": 774.0,
-     "views": 7534101.0
+     "views": 7543372.0
     },
     "community": null
    },
@@ -1333,7 +1333,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 94.26,
    "coverage": 0.3333,
    "provisional": false,
@@ -1363,8 +1363,8 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 286896.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 286880.0,
     "normalized_against": "same_game_history",
     "post_count": 6,
     "top_post_url": "https://x.com/Genshin_7/status/2118916353574715817"
@@ -1388,10 +1388,10 @@
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 407656.0,
-     "reposts": 103427.0,
-     "replies": 2125.0,
-     "views": 12935132.0
+     "likes": 407683.0,
+     "reposts": 103436.0,
+     "replies": 2126.0,
+     "views": 12957755.0
     },
     "community": null
    },
@@ -1404,7 +1404,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 100.0,
    "coverage": 0.3333,
    "provisional": false,
@@ -1434,8 +1434,8 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 616635.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 616681.0,
     "normalized_against": "same_game_history",
     "post_count": 12,
     "top_post_url": "https://x.com/Genshin_7/status/2118553962706055661"
@@ -1455,14 +1455,14 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 151131,
-    "youtube_pv_lift": 1.756,
+    "youtube_pv_lift": 1.754,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 300707.0,
-     "reposts": 80808.0,
+     "likes": 300842.0,
+     "reposts": 80842.0,
      "replies": 1211.0,
-     "views": 13789756.0
+     "views": 13824953.0
     },
     "community": null
    },
@@ -1474,8 +1474,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 151131,
-   "growth_rate_7d": 2944,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "growth_rate_7d": 2930,
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 91.73,
    "coverage": 0.6667,
    "provisional": false,
@@ -1497,13 +1497,13 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.756,
+   "lift_vs_game_baseline": 1.754,
    "pv_video_id": "OcDcxORlzmY",
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 463534.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 463737.0,
     "normalized_against": "month_peers",
     "post_count": 35,
     "top_post_url": "https://x.com/ZZZ_JP/status/2118553969387827228"
@@ -1523,14 +1523,14 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 742304,
-    "youtube_pv_lift": 5.737,
+    "youtube_pv_lift": 5.735,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 273487.0,
-     "reposts": 68053.0,
+     "likes": 273635.0,
+     "reposts": 68058.0,
      "replies": 1400.0,
-     "views": 32082519.0
+     "views": 32105716.0
     },
     "community": null
    },
@@ -1543,7 +1543,7 @@
    },
    "absolute_views": 742304,
    "growth_rate_7d": 0,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 98.89,
    "coverage": 0.6667,
    "provisional": false,
@@ -1565,13 +1565,13 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 5.737,
+   "lift_vs_game_baseline": 5.735,
    "pv_video_id": "nNuN0rPi2YA",
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 410993.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 411151.0,
     "normalized_against": "month_peers",
     "post_count": 48,
     "top_post_url": "https://x.com/WW_JP_Official/status/2119988430176387499"
@@ -1587,18 +1587,18 @@
    "hold": false,
    "hold_reason": null,
    "rank": 11,
-   "score": 67.98,
+   "score": 67.44,
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 6016,
-    "youtube_pv_lift": 0.665,
+    "youtube_pv_lift": 0.664,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 12949.0,
-     "reposts": 3476.0,
-     "replies": 119.0,
-     "views": 841358.0
+     "likes": 10485.0,
+     "reposts": 2893.0,
+     "replies": 112.0,
+     "views": 632206.0
     },
     "community": null
    },
@@ -1611,8 +1611,8 @@
    },
    "absolute_views": 6016,
    "growth_rate_7d": 120,
-   "last_updated": "2026-11-29T07:02:46+09:00",
-   "score_raw": 67.98,
+   "last_updated": "2026-11-29T10:33:43+09:00",
+   "score_raw": 67.44,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -1625,7 +1625,7 @@
    ],
    "signal_scores_0_100": {
     "youtube_pv": 64.38,
-    "x": 74.29
+    "x": 72.79
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1633,7 +1633,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.665,
+   "lift_vs_game_baseline": 0.664,
    "pv_video_id": "jVxR-Xj_CtY",
    "related_posts": [
     {
@@ -1644,10 +1644,10 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 20020.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 16383.0,
     "normalized_against": "month_peers",
-    "post_count": 32,
+    "post_count": 28,
     "top_post_url": "https://x.com/NTE_JP/status/2118176497873662241"
    }
   },
@@ -1661,18 +1661,18 @@
    "hold": false,
    "hold_reason": null,
    "rank": 10,
-   "score": 70.24,
+   "score": 69.63,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 10466,
-    "youtube_pv_lift": 1.156,
+    "youtube_pv_views": 10517,
+    "youtube_pv_lift": 1.161,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 12091.0,
-     "reposts": 2723.0,
-     "replies": 68.0,
-     "views": 718427.0
+     "likes": 9635.0,
+     "reposts": 2140.0,
+     "replies": 61.0,
+     "views": 509771.0
     },
     "community": null
    },
@@ -1683,10 +1683,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 10466,
+   "absolute_views": 10517,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
-   "score_raw": 70.24,
+   "last_updated": "2026-11-29T10:33:43+09:00",
+   "score_raw": 69.63,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -1698,8 +1698,8 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 68.47,
-    "x": 73.33
+    "youtube_pv": 68.51,
+    "x": 71.6
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1707,7 +1707,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.156,
+   "lift_vs_game_baseline": 1.161,
    "pv_video_id": "ex-JoebggiE",
    "related_posts": [
     {
@@ -1718,10 +1718,10 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 17605.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 13976.0,
     "normalized_against": "month_peers",
-    "post_count": 13,
+    "post_count": 9,
     "top_post_url": "https://x.com/NTE_JP/status/2118176497873662241"
    }
   },
@@ -1739,14 +1739,14 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 48081,
-    "youtube_pv_lift": 3.034,
+    "youtube_pv_lift": 3.008,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 86111.0,
-     "reposts": 34330.0,
+     "likes": 86115.0,
+     "reposts": 34326.0,
      "replies": 647.0,
-     "views": 9506847.0
+     "views": 9514537.0
     },
     "community": null
    },
@@ -1759,7 +1759,7 @@
    },
    "absolute_views": 48081,
    "growth_rate_7d": 0,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 87.11,
    "coverage": 0.6667,
    "provisional": false,
@@ -1781,13 +1781,13 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 3.034,
+   "lift_vs_game_baseline": 3.008,
    "pv_video_id": "HWsEtcPe1d4",
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 155418.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 155414.0,
     "normalized_against": "same_game_history",
     "post_count": 50,
     "top_post_url": "https://x.com/AKEndfieldJP/status/2117452958560297343"
@@ -1811,10 +1811,10 @@
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 2031.0,
+     "likes": 2030.0,
      "reposts": 397.0,
      "replies": 23.0,
-     "views": 79440.0
+     "views": 79515.0
     },
     "community": null
    },
@@ -1827,8 +1827,8 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
-   "score_raw": 59.67,
+   "last_updated": "2026-11-29T10:33:43+09:00",
+   "score_raw": 59.66,
    "coverage": 0.3333,
    "provisional": false,
    "used_weights": {
@@ -1838,7 +1838,7 @@
     "x"
    ],
    "signal_scores_0_100": {
-    "x": 59.67
+    "x": 59.66
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1851,8 +1851,8 @@
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 2848.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 2847.0,
     "normalized_against": "month_peers",
     "post_count": 1,
     "top_post_url": "https://x.com/Trickcal_Re/status/2117528978894516275"
@@ -1869,18 +1869,18 @@
    "hold": false,
    "hold_reason": null,
    "rank": 7,
-   "score": 82.93,
+   "score": 82.94,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 42572,
+    "youtube_pv_views": 42638,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 125793.0,
-     "reposts": 18331.0,
-     "replies": 1822.0,
-     "views": 8106379.0
+     "likes": 125797.0,
+     "reposts": 18320.0,
+     "replies": 1823.0,
+     "views": 8165449.0
     },
     "community": null
    },
@@ -1891,10 +1891,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 42572,
-   "growth_rate_7d": 5303,
-   "last_updated": "2026-11-29T07:02:46+09:00",
-   "score_raw": 82.93,
+   "absolute_views": 42638,
+   "growth_rate_7d": 5192,
+   "last_updated": "2026-11-29T10:33:43+09:00",
+   "score_raw": 82.94,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -1906,7 +1906,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 78.85,
+    "youtube_pv": 78.86,
     "x": 90.08
    },
    "weights_config": {
@@ -1920,8 +1920,8 @@
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 164277.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 164260.0,
     "normalized_against": "month_peers",
     "post_count": 27,
     "top_post_url": "https://x.com/NIKKE_japan/status/2121407773011522025"
@@ -1942,14 +1942,14 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 51914,
-    "youtube_pv_lift": 3.275,
+    "youtube_pv_lift": 3.248,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 41324.0,
-     "reposts": 15209.0,
+     "likes": 41352.0,
+     "reposts": 15222.0,
      "replies": 130.0,
-     "views": 2862767.0
+     "views": 2873992.0
     },
     "community": null
    },
@@ -1962,7 +1962,7 @@
    },
    "absolute_views": 51914,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 85.13,
    "coverage": 0.6667,
    "provisional": false,
@@ -1984,7 +1984,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 3.275,
+   "lift_vs_game_baseline": 3.248,
    "pv_video_id": "zC1T7jlhPpQ",
    "related_posts": [
     {
@@ -1995,8 +1995,8 @@
    ],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 71872.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 71926.0,
     "normalized_against": "same_game_history",
     "post_count": 9,
     "top_post_url": "https://x.com/AKEndfieldJP/status/2124104930323788111"
@@ -2017,14 +2017,14 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 18897,
-    "youtube_pv_lift": 1.192,
+    "youtube_pv_lift": 1.182,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
-     "likes": 41324.0,
-     "reposts": 15209.0,
+     "likes": 41352.0,
+     "reposts": 15222.0,
      "replies": 130.0,
-     "views": 2862767.0
+     "views": 2873992.0
     },
     "community": null
    },
@@ -2037,7 +2037,7 @@
    },
    "absolute_views": 18897,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 80.37,
    "coverage": 0.6667,
    "provisional": false,
@@ -2059,13 +2059,13 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.192,
+   "lift_vs_game_baseline": 1.182,
    "pv_video_id": "90b2uemZI2k",
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
-    "engagement": 71872.0,
+    "generated_at": "2026-11-29T09:40:42+09:00",
+    "engagement": 71926.0,
     "normalized_against": "same_game_history",
     "post_count": 9,
     "top_post_url": "https://x.com/AKEndfieldJP/status/2124104930323788111"
@@ -2093,7 +2093,7 @@
      "likes": 1070.0,
      "reposts": 244.0,
      "replies": 19.0,
-     "views": 61005.0
+     "views": 61197.0
     },
     "community": null
    },
@@ -2106,7 +2106,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-11-29T07:02:46+09:00",
+   "last_updated": "2026-11-29T10:33:43+09:00",
    "score_raw": 55.23,
    "coverage": 0.3333,
    "provisional": false,
@@ -2130,7 +2130,7 @@
    "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
-    "generated_at": "2026-11-28T09:43:48+09:00",
+    "generated_at": "2026-11-29T09:40:42+09:00",
     "engagement": 1577.0,
     "normalized_against": "month_peers",
     "post_count": 1,
@@ -2145,6 +2145,6 @@
   "community_arca": "ok",
   "google_trends": "ok",
   "pickups_official": "ok",
-  "x_generated_at": "2026-11-28T09:43:48+09:00"
+  "x_generated_at": "2026-11-29T09:40:42+09:00"
  }
 }
