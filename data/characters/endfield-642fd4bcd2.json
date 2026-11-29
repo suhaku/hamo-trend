@@ -10,7 +10,7 @@
  "is_rerun": false,
  "reveal_date": "2026-11-22",
  "first_seen_at": "2026-11-22T13:12:20+09:00",
- "last_seen_at": "2026-11-29T22:22:03+09:00",
+ "last_seen_at": "2026-11-30T01:03:06+09:00",
  "alltime_rank": 1,
  "peak_pv_views": 51914.0,
  "peak_lift": 5.552,
@@ -320,6 +320,11 @@
    "at": "2026-11-29T22:22:03+09:00",
    "video_id": "zC1T7jlhPpQ",
    "views": 51914.0
+  },
+  {
+   "at": "2026-11-30T01:03:06+09:00",
+   "video_id": "zC1T7jlhPpQ",
+   "views": 51914.0
   }
  ],
  "pv_series_by_video": [
@@ -572,6 +577,10 @@
     {
      "at": "2026-11-29T22:22:03+09:00",
      "views": 51914.0
+    },
+    {
+     "at": "2026-11-30T01:03:06+09:00",
+     "views": 51914.0
     }
    ]
   }
@@ -619,7 +628,7 @@
   "hold": false,
   "hold_reason": null,
   "absolute_views": 51914,
-  "lift_vs_game_baseline": 5.365,
+  "lift_vs_game_baseline": 4.203,
   "growth_rate_7d": null,
   "related_posts": [
    {
@@ -628,7 +637,7 @@
     "published": "Wed, 25 Nov 2026 12:36:24 +0900"
    }
   ],
-  "last_updated": "2026-11-29T22:22:03+09:00",
+  "last_updated": "2026-11-30T01:03:06+09:00",
   "note": "current score does not include all-time records"
  }
 }
