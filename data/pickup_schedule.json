@@ -1,105 +1,10 @@
 {
  "status": "ok",
- "generated_at": "2026-11-30T22:39:44+09:00",
- "month": "2026-11",
+ "generated_at": "2026-12-01T01:20:44+09:00",
+ "month": "2026-12",
  "rule": "공식 공지만 · 시작/종료/출처 필수 · 신규 중심, 복각은 따로 표시",
- "items": [
-  {
-   "game_id": "genshin",
-   "game_name": "원신",
-   "title": "신규 캐릭터 「미탸」 픽업",
-   "characters": [
-    "미탸"
-   ],
-   "new_characters": [
-    "미탸"
-   ],
-   "rerun_characters": null,
-   "featured_character": "미탸",
-   "featured_character_id": "genshin-a2fbc1b95d",
-   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/genshin-a2fbc1b95d-face.png",
-   "portrait_focus": {
-    "x": 50.0,
-    "y": 50.0
-   },
-   "portrait_zoom": 1.0,
-   "start": "2026-11-02 12:00:00",
-   "end": "2026-11-24 17:59:00",
-   "tz": "UTC+8",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
-   "image": "https://i.ytimg.com/vi/6V0kctC2-Tg/hqdefault.jpg",
-   "source": "호요버스 공식 인게임 공지",
-   "source_label": "호요버스 공식 인게임 공지",
-   "source_url": "https://www.hoyolab.com/article/47284168",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
-  {
-   "game_id": "genshin",
-   "game_name": "원신",
-   "title": "신규 캐릭터 「발레리」 픽업",
-   "characters": [
-    "발레리"
-   ],
-   "new_characters": [
-    "발레리"
-   ],
-   "rerun_characters": null,
-   "featured_character": "발레리",
-   "featured_character_id": "genshin-de1daf6f79",
-   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/genshin-de1daf6f79-face.png",
-   "portrait_focus": {
-    "x": 50.0,
-    "y": 50.0
-   },
-   "portrait_zoom": 1.0,
-   "start": "2026-11-02 12:00:00",
-   "end": "2026-11-24 17:59:00",
-   "tz": "UTC+8",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
-   "image": "https://i.ytimg.com/vi/tCeXHmvg3ko/hqdefault.jpg",
-   "source": "호요버스 공식 인게임 공지",
-   "source_label": "호요버스 공식 인게임 공지",
-   "source_url": "https://www.hoyolab.com/article/47284168",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
-  {
-   "game_id": "trickcal",
-   "game_name": "트릭컬 리바이브",
-   "title": "신규 캐릭터 「두두」 픽업",
-   "characters": [
-    "두두"
-   ],
-   "new_characters": [
-    "두두"
-   ],
-   "rerun_characters": null,
-   "featured_character": "두두",
-   "featured_character_id": "trickcal-dudu",
-   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/trickcal-dudu-face.png",
-   "portrait_focus": {
-    "x": 50.0,
-    "y": 50.0
-   },
-   "portrait_zoom": 1.0,
-   "start": "2026-11-05",
-   "end": "2026-11-19 10:59:00",
-   "tz": "KST",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
-   "image": "https://nng-phinf.pstatic.net/MjAyNjExMDNfMTg4/MDAxNzkzNjkxODYxMzU3.tnCuuZlsAYEn-mnrvpji-Cg5Ld3iFer2hZuaZD_egscg.B8ZpguY6TQnHDlLTqbg8tUyG98zd9Xv-e6WIVR4u-Ekg.GIF/3.gif",
-   "source": "네이버 게임 라운지 공식 공지",
-   "source_label": "네이버 게임 라운지 공식 공지",
-   "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8404607",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
+ "items": [],
+ "reruns": [
   {
    "game_id": "starrail",
    "game_name": "붕괴: 스타레일",
@@ -130,207 +35,18 @@
     "y": 50.0
    },
    "portrait_zoom": 1.0,
-   "start": "2026-11-09 22:00:00",
+   "start": "2026-11-10 11:00:00",
    "end": "2026-12-02 11:59:00",
    "tz": "UTC+8",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
+   "is_new": false,
+   "is_rerun": true,
+   "type": "복각",
    "image": null,
    "source": "호요버스 공식 인게임 공지",
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47385253",
    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
-  {
-   "game_id": "zzz",
-   "game_name": "젠레스 존 제로",
-   "title": "3.3 버전 기간 한정 채널(하반기)",
-   "characters": [
-    "세베리안",
-    "노르마"
-   ],
-   "new_characters": [
-    "세베리안"
-   ],
-   "rerun_characters": [
-    "노르마"
-   ],
-   "featured_character": "세베리안",
-   "featured_character_id": "zzz-severian",
-   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/zzz-severian-face.png",
-   "portrait_focus": {
-    "x": 50.0,
-    "y": 50.0
-   },
-   "portrait_zoom": 1.0,
-   "start": "2026-11-11 13:00:00",
-   "end": "2026-12-01 15:59:00",
-   "tz": "KST",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
-   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/06/d8bc5387e15e9bad6f6aba1b5d255642_3884914029808351147.png",
-   "source": "HoYoLAB 공식 공지",
-   "source_label": "HoYoLAB 공식 공지",
-   "source_url": "https://www.hoyolab.com/article/47375931",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
-  {
-   "game_id": "trickcal",
-   "game_name": "트릭컬 리바이브",
-   "title": "[이벤트] 신규 픽업 엘다인 사도 모집 진행 예정 안내(~12월 3일)",
-   "characters": [
-    "아이리스",
-    "리뉴아"
-   ],
-   "new_characters": [
-    "아이리스"
-   ],
-   "rerun_characters": [
-    "리뉴아"
-   ],
-   "featured_character": "아이리스",
-   "featured_character_id": "trickcal-c8ef43955b",
-   "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjExMjRfMTMg/MDAxNzk1NTA0MjI5NDAw.rEyl26_HcZuLW-ICW1ico0-XQgSfZ5y5GH4Ic_pYjcgg.0iiKXONAczmJwCPUw3ki3vk6OvHjTV2PuprKvVmc4X8g.GIF/3.gif",
-   "portrait_focus": null,
-   "portrait_zoom": null,
-   "start": "2026-11-26",
-   "end": "2026-12-03",
-   "tz": "KST",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
-   "image": "https://nng-phinf.pstatic.net/MjAyNjExMjRfMTMg/MDAxNzk1NTA0MjI5NDAw.rEyl26_HcZuLW-ICW1ico0-XQgSfZ5y5GH4Ic_pYjcgg.0iiKXONAczmJwCPUw3ki3vk6OvHjTV2PuprKvVmc4X8g.GIF/3.gif",
-   "source": "네이버 게임 라운지 공식 GM 공지",
-   "source_label": "네이버 게임 라운지 공식 공지",
-   "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8503277",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
-  {
-   "game_id": "zzz",
-   "game_name": "젠레스 존 제로",
-   "title": "3.4 버전 기간 한정 채널",
-   "characters": [
-    "태양을 가져온 자",
-    "로빈"
-   ],
-   "new_characters": [
-    "태양을 가져온 자",
-    "로빈"
-   ],
-   "rerun_characters": null,
-   "featured_character": "태양을 가져온 자",
-   "featured_character_id": "zzz-955c3fffe6",
-   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/22/a5c9738660481e1d46cbfc8658ce5ad7_5106342027683263314.jpg",
-   "portrait_focus": null,
-   "portrait_zoom": null,
-   "start": "2026-11-30 13:10:06",
-   "end": "2027-01-12 15:59:00",
-   "tz": "KST",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
-   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/28/57039560cc06455da7db6bfaf37de230_7788377046582626342.png",
-   "source": "HoYoLAB 공식 공지",
-   "source_label": "HoYoLAB 공식 공지",
-   "source_url": "https://www.hoyolab.com/article/47607045",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
-  {
-   "game_id": "zzz",
-   "game_name": "젠레스 존 제로",
-   "title": "신규 캐릭터 「로빈」 픽업",
-   "characters": [
-    "로빈"
-   ],
-   "new_characters": [
-    "로빈"
-   ],
-   "rerun_characters": null,
-   "featured_character": "로빈",
-   "featured_character_id": "zzz-64f1959a4a",
-   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/570305371e67f0ea6555b7fc295cb7c6_520111559029363351.jpg",
-   "portrait_focus": null,
-   "portrait_zoom": null,
-   "start": "2026-11-30 13:10:06",
-   "end": "2027-01-12 15:59:00",
-   "tz": "KST",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
-   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/570305371e67f0ea6555b7fc295cb7c6_520111559029363351.jpg",
-   "source": "HoYoLAB 공식 공지",
-   "source_label": "HoYoLAB 공식 공지",
-   "source_url": "https://www.hoyolab.com/article/47607045",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  }
- ],
- "reruns": [
-  {
-   "game_id": "zzz",
-   "game_name": "젠레스 존 제로",
-   "title": "3.3 버전 기간 한정 채널(상반기)",
-   "characters": [
-    "피닉스",
-    "벨리나"
-   ],
-   "new_characters": null,
-   "rerun_characters": [
-    "피닉스",
-    "벨리나"
-   ],
-   "featured_character": "피닉스",
-   "featured_character_id": null,
-   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/18/60859ec205790ea19798a8ed471e00fa_8608141323383578977.png",
-   "portrait_focus": null,
-   "portrait_zoom": null,
-   "start": "2026-10-19 15:00:08",
-   "end": "2026-11-11 12:59:00",
-   "tz": "KST",
-   "is_new": false,
-   "is_rerun": true,
-   "type": "복각",
-   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/10/18/60859ec205790ea19798a8ed471e00fa_8608141323383578977.png",
-   "source": "HoYoLAB 공식 공지",
-   "source_label": "HoYoLAB 공식 공지",
-   "source_url": "https://www.hoyolab.com/article/47131668",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
-  {
-   "game_id": "trickcal",
-   "game_name": "트릭컬 리바이브",
-   "title": "[이벤트]신규 픽업 사도 모집 진행 예정 안내(~11월 5일)",
-   "characters": [
-    "코페"
-   ],
-   "new_characters": null,
-   "rerun_characters": [
-    "코페"
-   ],
-   "featured_character": "코페",
-   "featured_character_id": null,
-   "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEwMjdfNTkg/MDAxNzkzMDg0OTYwMjU4.VU8FsHXlCxPAuI_QD-sbYBhxHyaL6MU34NrNjnVXfsAg.TQKzNFe4bjyVXYIp4d99g4P6zyJrDFSGUGwrB5OnNtcg.GIF/3.gif",
-   "portrait_focus": null,
-   "portrait_zoom": null,
-   "start": "2026-10-29",
-   "end": "2026-11-05",
-   "tz": "KST",
-   "is_new": false,
-   "is_rerun": true,
-   "type": "복각",
-   "image": "https://nng-phinf.pstatic.net/MjAyNjEwMjdfNTkg/MDAxNzkzMDg0OTYwMjU4.VU8FsHXlCxPAuI_QD-sbYBhxHyaL6MU34NrNjnVXfsAg.TQKzNFe4bjyVXYIp4d99g4P6zyJrDFSGUGwrB5OnNtcg.GIF/3.gif",
-   "source": "네이버 게임 라운지 공식 GM 공지",
-   "source_label": "네이버 게임 라운지 공식 공지",
-   "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8373555",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
+   "last_updated": "2026-12-01T01:20:44+09:00"
   },
   {
    "game_id": "nte",
@@ -363,7 +79,42 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
    "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
+   "last_updated": "2026-12-01T01:20:44+09:00"
+  },
+  {
+   "game_id": "zzz",
+   "game_name": "젠레스 존 제로",
+   "title": "3.3 버전 기간 한정 채널(하반기)",
+   "characters": [
+    "세베리안",
+    "노르마"
+   ],
+   "new_characters": [
+    "세베리안"
+   ],
+   "rerun_characters": [
+    "노르마"
+   ],
+   "featured_character": "세베리안",
+   "featured_character_id": "zzz-severian",
+   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/zzz-severian-face.png",
+   "portrait_focus": {
+    "x": 50.0,
+    "y": 50.0
+   },
+   "portrait_zoom": 1.0,
+   "start": "2026-11-11 13:00:00",
+   "end": "2026-12-01 15:59:00",
+   "tz": "KST",
+   "is_new": false,
+   "is_rerun": true,
+   "type": "복각",
+   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/06/d8bc5387e15e9bad6f6aba1b5d255642_3884914029808351147.png",
+   "source": "HoYoLAB 공식 공지",
+   "source_label": "HoYoLAB 공식 공지",
+   "source_url": "https://www.hoyolab.com/article/47375931",
+   "api_source": null,
+   "last_updated": "2026-12-01T01:20:44+09:00"
   },
   {
    "game_id": "genshin",
@@ -398,7 +149,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47494924",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-11-30T22:39:44+09:00"
+   "last_updated": "2026-12-01T01:20:44+09:00"
   },
   {
    "game_id": "genshin",
@@ -433,7 +184,70 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47494924",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-11-30T22:39:44+09:00"
+   "last_updated": "2026-12-01T01:20:44+09:00"
+  },
+  {
+   "game_id": "trickcal",
+   "game_name": "트릭컬 리바이브",
+   "title": "[이벤트] 신규 픽업 엘다인 사도 모집 진행 예정 안내(~12월 3일)",
+   "characters": [
+    "아이리스",
+    "리뉴아"
+   ],
+   "new_characters": [
+    "아이리스"
+   ],
+   "rerun_characters": [
+    "리뉴아"
+   ],
+   "featured_character": "아이리스",
+   "featured_character_id": "trickcal-c8ef43955b",
+   "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjExMjRfMTMg/MDAxNzk1NTA0MjI5NDAw.rEyl26_HcZuLW-ICW1ico0-XQgSfZ5y5GH4Ic_pYjcgg.0iiKXONAczmJwCPUw3ki3vk6OvHjTV2PuprKvVmc4X8g.GIF/3.gif",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-11-26",
+   "end": "2026-12-03",
+   "tz": "KST",
+   "is_new": false,
+   "is_rerun": true,
+   "type": "복각",
+   "image": "https://nng-phinf.pstatic.net/MjAyNjExMjRfMTMg/MDAxNzk1NTA0MjI5NDAw.rEyl26_HcZuLW-ICW1ico0-XQgSfZ5y5GH4Ic_pYjcgg.0iiKXONAczmJwCPUw3ki3vk6OvHjTV2PuprKvVmc4X8g.GIF/3.gif",
+   "source": "네이버 게임 라운지 공식 GM 공지",
+   "source_label": "네이버 게임 라운지 공식 공지",
+   "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8503277",
+   "api_source": null,
+   "last_updated": "2026-12-01T01:20:44+09:00"
+  },
+  {
+   "game_id": "zzz",
+   "game_name": "젠레스 존 제로",
+   "title": "3.4 버전 기간 한정 채널",
+   "characters": [
+    "태양을 가져온 자",
+    "로빈"
+   ],
+   "new_characters": [
+    "태양을 가져온 자",
+    "로빈"
+   ],
+   "rerun_characters": null,
+   "featured_character": "태양을 가져온 자",
+   "featured_character_id": "zzz-955c3fffe6",
+   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/22/a5c9738660481e1d46cbfc8658ce5ad7_5106342027683263314.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-11-30 13:10:06",
+   "end": "2027-01-12 15:59:00",
+   "tz": "KST",
+   "is_new": false,
+   "is_rerun": true,
+   "type": "복각",
+   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/28/57039560cc06455da7db6bfaf37de230_7788377046582626342.png",
+   "source": "HoYoLAB 공식 공지",
+   "source_label": "HoYoLAB 공식 공지",
+   "source_url": "https://www.hoyolab.com/article/47607045",
+   "api_source": null,
+   "last_updated": "2026-12-01T01:20:44+09:00"
   },
   {
    "game_id": "nte",
@@ -468,167 +282,11 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
    "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
+   "last_updated": "2026-12-01T01:20:44+09:00"
   }
  ],
  "all": [
   {
-   "game_id": "zzz",
-   "game_name": "젠레스 존 제로",
-   "title": "3.3 버전 기간 한정 채널(상반기)",
-   "characters": [
-    "피닉스",
-    "벨리나"
-   ],
-   "new_characters": null,
-   "rerun_characters": [
-    "피닉스",
-    "벨리나"
-   ],
-   "featured_character": "피닉스",
-   "featured_character_id": null,
-   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/18/60859ec205790ea19798a8ed471e00fa_8608141323383578977.png",
-   "portrait_focus": null,
-   "portrait_zoom": null,
-   "start": "2026-10-19 15:00:08",
-   "end": "2026-11-11 12:59:00",
-   "tz": "KST",
-   "is_new": false,
-   "is_rerun": true,
-   "type": "복각",
-   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/10/18/60859ec205790ea19798a8ed471e00fa_8608141323383578977.png",
-   "source": "HoYoLAB 공식 공지",
-   "source_label": "HoYoLAB 공식 공지",
-   "source_url": "https://www.hoyolab.com/article/47131668",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
-  {
-   "game_id": "trickcal",
-   "game_name": "트릭컬 리바이브",
-   "title": "[이벤트]신규 픽업 사도 모집 진행 예정 안내(~11월 5일)",
-   "characters": [
-    "코페"
-   ],
-   "new_characters": null,
-   "rerun_characters": [
-    "코페"
-   ],
-   "featured_character": "코페",
-   "featured_character_id": null,
-   "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEwMjdfNTkg/MDAxNzkzMDg0OTYwMjU4.VU8FsHXlCxPAuI_QD-sbYBhxHyaL6MU34NrNjnVXfsAg.TQKzNFe4bjyVXYIp4d99g4P6zyJrDFSGUGwrB5OnNtcg.GIF/3.gif",
-   "portrait_focus": null,
-   "portrait_zoom": null,
-   "start": "2026-10-29",
-   "end": "2026-11-05",
-   "tz": "KST",
-   "is_new": false,
-   "is_rerun": true,
-   "type": "복각",
-   "image": "https://nng-phinf.pstatic.net/MjAyNjEwMjdfNTkg/MDAxNzkzMDg0OTYwMjU4.VU8FsHXlCxPAuI_QD-sbYBhxHyaL6MU34NrNjnVXfsAg.TQKzNFe4bjyVXYIp4d99g4P6zyJrDFSGUGwrB5OnNtcg.GIF/3.gif",
-   "source": "네이버 게임 라운지 공식 GM 공지",
-   "source_label": "네이버 게임 라운지 공식 공지",
-   "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8373555",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
-  {
-   "game_id": "genshin",
-   "game_name": "원신",
-   "title": "신규 캐릭터 「미탸」 픽업",
-   "characters": [
-    "미탸"
-   ],
-   "new_characters": [
-    "미탸"
-   ],
-   "rerun_characters": null,
-   "featured_character": "미탸",
-   "featured_character_id": "genshin-a2fbc1b95d",
-   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/genshin-a2fbc1b95d-face.png",
-   "portrait_focus": {
-    "x": 50.0,
-    "y": 50.0
-   },
-   "portrait_zoom": 1.0,
-   "start": "2026-11-02 12:00:00",
-   "end": "2026-11-24 17:59:00",
-   "tz": "UTC+8",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
-   "image": "https://i.ytimg.com/vi/6V0kctC2-Tg/hqdefault.jpg",
-   "source": "호요버스 공식 인게임 공지",
-   "source_label": "호요버스 공식 인게임 공지",
-   "source_url": "https://www.hoyolab.com/article/47284168",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
-  {
-   "game_id": "genshin",
-   "game_name": "원신",
-   "title": "신규 캐릭터 「발레리」 픽업",
-   "characters": [
-    "발레리"
-   ],
-   "new_characters": [
-    "발레리"
-   ],
-   "rerun_characters": null,
-   "featured_character": "발레리",
-   "featured_character_id": "genshin-de1daf6f79",
-   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/genshin-de1daf6f79-face.png",
-   "portrait_focus": {
-    "x": 50.0,
-    "y": 50.0
-   },
-   "portrait_zoom": 1.0,
-   "start": "2026-11-02 12:00:00",
-   "end": "2026-11-24 17:59:00",
-   "tz": "UTC+8",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
-   "image": "https://i.ytimg.com/vi/tCeXHmvg3ko/hqdefault.jpg",
-   "source": "호요버스 공식 인게임 공지",
-   "source_label": "호요버스 공식 인게임 공지",
-   "source_url": "https://www.hoyolab.com/article/47284168",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
-  {
-   "game_id": "trickcal",
-   "game_name": "트릭컬 리바이브",
-   "title": "신규 캐릭터 「두두」 픽업",
-   "characters": [
-    "두두"
-   ],
-   "new_characters": [
-    "두두"
-   ],
-   "rerun_characters": null,
-   "featured_character": "두두",
-   "featured_character_id": "trickcal-dudu",
-   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/trickcal-dudu-face.png",
-   "portrait_focus": {
-    "x": 50.0,
-    "y": 50.0
-   },
-   "portrait_zoom": 1.0,
-   "start": "2026-11-05",
-   "end": "2026-11-19 10:59:00",
-   "tz": "KST",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
-   "image": "https://nng-phinf.pstatic.net/MjAyNjExMDNfMTg4/MDAxNzkzNjkxODYxMzU3.tnCuuZlsAYEn-mnrvpji-Cg5Ld3iFer2hZuaZD_egscg.B8ZpguY6TQnHDlLTqbg8tUyG98zd9Xv-e6WIVR4u-Ekg.GIF/3.gif",
-   "source": "네이버 게임 라운지 공식 공지",
-   "source_label": "네이버 게임 라운지 공식 공지",
-   "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8404607",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
-  {
    "game_id": "starrail",
    "game_name": "붕괴: 스타레일",
    "title": "4.7 버전 이벤트 워프 (1)",
@@ -658,18 +316,18 @@
     "y": 50.0
    },
    "portrait_zoom": 1.0,
-   "start": "2026-11-09 22:00:00",
+   "start": "2026-11-10 11:00:00",
    "end": "2026-12-02 11:59:00",
    "tz": "UTC+8",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
+   "is_new": false,
+   "is_rerun": true,
+   "type": "복각",
    "image": null,
    "source": "호요버스 공식 인게임 공지",
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47385253",
    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2026-11-30T22:39:44+09:00"
+   "last_updated": "2026-12-01T01:20:44+09:00"
   },
   {
    "game_id": "nte",
@@ -702,7 +360,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
    "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
+   "last_updated": "2026-12-01T01:20:44+09:00"
   },
   {
    "game_id": "zzz",
@@ -729,15 +387,15 @@
    "start": "2026-11-11 13:00:00",
    "end": "2026-12-01 15:59:00",
    "tz": "KST",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
+   "is_new": false,
+   "is_rerun": true,
+   "type": "복각",
    "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/06/d8bc5387e15e9bad6f6aba1b5d255642_3884914029808351147.png",
    "source": "HoYoLAB 공식 공지",
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47375931",
    "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
+   "last_updated": "2026-12-01T01:20:44+09:00"
   },
   {
    "game_id": "genshin",
@@ -772,7 +430,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47494924",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-11-30T22:39:44+09:00"
+   "last_updated": "2026-12-01T01:20:44+09:00"
   },
   {
    "game_id": "genshin",
@@ -807,7 +465,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47494924",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-11-30T22:39:44+09:00"
+   "last_updated": "2026-12-01T01:20:44+09:00"
   },
   {
    "game_id": "trickcal",
@@ -831,15 +489,15 @@
    "start": "2026-11-26",
    "end": "2026-12-03",
    "tz": "KST",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
+   "is_new": false,
+   "is_rerun": true,
+   "type": "복각",
    "image": "https://nng-phinf.pstatic.net/MjAyNjExMjRfMTMg/MDAxNzk1NTA0MjI5NDAw.rEyl26_HcZuLW-ICW1ico0-XQgSfZ5y5GH4Ic_pYjcgg.0iiKXONAczmJwCPUw3ki3vk6OvHjTV2PuprKvVmc4X8g.GIF/3.gif",
    "source": "네이버 게임 라운지 공식 GM 공지",
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8503277",
    "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
+   "last_updated": "2026-12-01T01:20:44+09:00"
   },
   {
    "game_id": "zzz",
@@ -862,44 +520,15 @@
    "start": "2026-11-30 13:10:06",
    "end": "2027-01-12 15:59:00",
    "tz": "KST",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
+   "is_new": false,
+   "is_rerun": true,
+   "type": "복각",
    "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/28/57039560cc06455da7db6bfaf37de230_7788377046582626342.png",
    "source": "HoYoLAB 공식 공지",
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47607045",
    "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
-  },
-  {
-   "game_id": "zzz",
-   "game_name": "젠레스 존 제로",
-   "title": "신규 캐릭터 「로빈」 픽업",
-   "characters": [
-    "로빈"
-   ],
-   "new_characters": [
-    "로빈"
-   ],
-   "rerun_characters": null,
-   "featured_character": "로빈",
-   "featured_character_id": "zzz-64f1959a4a",
-   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/570305371e67f0ea6555b7fc295cb7c6_520111559029363351.jpg",
-   "portrait_focus": null,
-   "portrait_zoom": null,
-   "start": "2026-11-30 13:10:06",
-   "end": "2027-01-12 15:59:00",
-   "tz": "KST",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
-   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/570305371e67f0ea6555b7fc295cb7c6_520111559029363351.jpg",
-   "source": "HoYoLAB 공식 공지",
-   "source_label": "HoYoLAB 공식 공지",
-   "source_url": "https://www.hoyolab.com/article/47607045",
-   "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
+   "last_updated": "2026-12-01T01:20:44+09:00"
   },
   {
    "game_id": "nte",
@@ -934,7 +563,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
    "api_source": null,
-   "last_updated": "2026-11-30T22:39:44+09:00"
+   "last_updated": "2026-12-01T01:20:44+09:00"
   }
  ]
 }

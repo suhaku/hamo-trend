@@ -1,7 +1,7 @@
 {
  "game_id": "genshin",
  "note": "Existing playable roster (released before 2026-11). Seeded from official HoYoWiki (wiki.hoyolab.com) character catalog + manual. Names here are never NEW. revealed_unreleased = revealed earlier but not yet released (not rerun, not new this month). Collector auto-appends debuts after their debut month (auto_added).",
- "updated": "2026-11-10",
+ "updated": "2026-12-01",
  "names": {
   "ko": [
    "보댜니차",
@@ -249,5 +249,8 @@
  "revealed_unreleased": [],
  "aliases": {},
  "source": "https://wiki.hoyolab.com/pc/genshin/aggregate/character",
- "auto_added": []
+ "auto_added": [
+  "미탸",
+  "발레리"
+ ]
 }
