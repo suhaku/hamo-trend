@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-11-30T10:39:14+09:00",
+ "generated_at": "2026-11-30T13:35:42+09:00",
  "month": "2026-11",
  "rule": "공식 공지만 · 시작/종료/출처 필수 · 신규 중심, 복각은 따로 표시",
  "items": [
@@ -34,7 +34,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47284168",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "genshin",
@@ -66,7 +66,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47284168",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "trickcal",
@@ -98,7 +98,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8404607",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "starrail",
@@ -141,7 +141,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47385253",
    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "zzz",
@@ -176,7 +176,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47375931",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "trickcal",
@@ -208,7 +208,67 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8503277",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
+  },
+  {
+   "game_id": "zzz",
+   "game_name": "젠레스 존 제로",
+   "title": "3.4 버전 기간 한정 채널",
+   "characters": [
+    "태양을 가져온 자",
+    "로빈"
+   ],
+   "new_characters": [
+    "태양을 가져온 자",
+    "로빈"
+   ],
+   "rerun_characters": null,
+   "featured_character": "태양을 가져온 자",
+   "featured_character_id": "zzz-955c3fffe6",
+   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/22/a5c9738660481e1d46cbfc8658ce5ad7_5106342027683263314.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-11-30 13:10:06",
+   "end": "2027-01-12 15:59:00",
+   "tz": "KST",
+   "is_new": true,
+   "is_rerun": false,
+   "type": "신규",
+   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/28/57039560cc06455da7db6bfaf37de230_7788377046582626342.png",
+   "source": "HoYoLAB 공식 공지",
+   "source_label": "HoYoLAB 공식 공지",
+   "source_url": "https://www.hoyolab.com/article/47607045",
+   "api_source": null,
+   "last_updated": "2026-11-30T13:35:42+09:00"
+  },
+  {
+   "game_id": "zzz",
+   "game_name": "젠레스 존 제로",
+   "title": "신규 캐릭터 「로빈」 픽업",
+   "characters": [
+    "로빈"
+   ],
+   "new_characters": [
+    "로빈"
+   ],
+   "rerun_characters": null,
+   "featured_character": "로빈",
+   "featured_character_id": "zzz-64f1959a4a",
+   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/570305371e67f0ea6555b7fc295cb7c6_520111559029363351.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-11-30 13:10:06",
+   "end": "2027-01-12 15:59:00",
+   "tz": "KST",
+   "is_new": true,
+   "is_rerun": false,
+   "type": "신규",
+   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/570305371e67f0ea6555b7fc295cb7c6_520111559029363351.jpg",
+   "source": "HoYoLAB 공식 공지",
+   "source_label": "HoYoLAB 공식 공지",
+   "source_url": "https://www.hoyolab.com/article/47607045",
+   "api_source": null,
+   "last_updated": "2026-11-30T13:35:42+09:00"
   }
  ],
  "reruns": [
@@ -241,7 +301,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47131668",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "trickcal",
@@ -270,7 +330,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8373555",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "nte",
@@ -303,7 +363,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "genshin",
@@ -338,7 +398,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47494924",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "genshin",
@@ -373,7 +433,42 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47494924",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
+  },
+  {
+   "game_id": "nte",
+   "game_name": "이환",
+   "title": "한정 S급 캐릭터 「카오스」 복각 예정",
+   "characters": [
+    "카오스",
+    "돌아올 수 없는 길",
+    "만인의 갈망",
+    "지금 거신 번호는"
+   ],
+   "new_characters": null,
+   "rerun_characters": [
+    "카오스",
+    "돌아올 수 없는 길",
+    "만인의 갈망",
+    "지금 거신 번호는"
+   ],
+   "featured_character": "카오스",
+   "featured_character_id": null,
+   "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjExMjZfMjE2/MDAxNzk1NjkxNTY2MzA3.qKwF5On72OFUByfX6ETTqJ_hopnjcOQLfm1ZZ8kaWfkg.H6S_Lz5Hm-Y3Q2hIZE1XWJX5lTTem_X3IUIKOSRIhrIg.JPEG/1920x1080-KR.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-12-02",
+   "end": "2026-12-23",
+   "tz": "KST",
+   "is_new": false,
+   "is_rerun": true,
+   "type": "복각",
+   "image": "https://nng-phinf.pstatic.net/MjAyNjExMjZfMjE2/MDAxNzk1NjkxNTY2MzA3.qKwF5On72OFUByfX6ETTqJ_hopnjcOQLfm1ZZ8kaWfkg.H6S_Lz5Hm-Y3Q2hIZE1XWJX5lTTem_X3IUIKOSRIhrIg.JPEG/1920x1080-KR.jpg",
+   "source": "네이버 게임 라운지 공식 GM 공지",
+   "source_label": "네이버 게임 라운지 공식 공지",
+   "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
+   "api_source": null,
+   "last_updated": "2026-11-30T13:35:42+09:00"
   }
  ],
  "all": [
@@ -406,7 +501,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47131668",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "trickcal",
@@ -435,7 +530,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8373555",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "genshin",
@@ -467,7 +562,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47284168",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "genshin",
@@ -499,7 +594,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47284168",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "trickcal",
@@ -531,7 +626,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8404607",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "starrail",
@@ -574,7 +669,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47385253",
    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "nte",
@@ -607,7 +702,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "zzz",
@@ -642,7 +737,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47375931",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "genshin",
@@ -677,7 +772,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47494924",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "genshin",
@@ -712,7 +807,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47494924",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
   },
   {
    "game_id": "trickcal",
@@ -744,7 +839,102 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8503277",
    "api_source": null,
-   "last_updated": "2026-11-30T10:39:14+09:00"
+   "last_updated": "2026-11-30T13:35:42+09:00"
+  },
+  {
+   "game_id": "zzz",
+   "game_name": "젠레스 존 제로",
+   "title": "3.4 버전 기간 한정 채널",
+   "characters": [
+    "태양을 가져온 자",
+    "로빈"
+   ],
+   "new_characters": [
+    "태양을 가져온 자",
+    "로빈"
+   ],
+   "rerun_characters": null,
+   "featured_character": "태양을 가져온 자",
+   "featured_character_id": "zzz-955c3fffe6",
+   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/22/a5c9738660481e1d46cbfc8658ce5ad7_5106342027683263314.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-11-30 13:10:06",
+   "end": "2027-01-12 15:59:00",
+   "tz": "KST",
+   "is_new": true,
+   "is_rerun": false,
+   "type": "신규",
+   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/28/57039560cc06455da7db6bfaf37de230_7788377046582626342.png",
+   "source": "HoYoLAB 공식 공지",
+   "source_label": "HoYoLAB 공식 공지",
+   "source_url": "https://www.hoyolab.com/article/47607045",
+   "api_source": null,
+   "last_updated": "2026-11-30T13:35:42+09:00"
+  },
+  {
+   "game_id": "zzz",
+   "game_name": "젠레스 존 제로",
+   "title": "신규 캐릭터 「로빈」 픽업",
+   "characters": [
+    "로빈"
+   ],
+   "new_characters": [
+    "로빈"
+   ],
+   "rerun_characters": null,
+   "featured_character": "로빈",
+   "featured_character_id": "zzz-64f1959a4a",
+   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/570305371e67f0ea6555b7fc295cb7c6_520111559029363351.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-11-30 13:10:06",
+   "end": "2027-01-12 15:59:00",
+   "tz": "KST",
+   "is_new": true,
+   "is_rerun": false,
+   "type": "신규",
+   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/570305371e67f0ea6555b7fc295cb7c6_520111559029363351.jpg",
+   "source": "HoYoLAB 공식 공지",
+   "source_label": "HoYoLAB 공식 공지",
+   "source_url": "https://www.hoyolab.com/article/47607045",
+   "api_source": null,
+   "last_updated": "2026-11-30T13:35:42+09:00"
+  },
+  {
+   "game_id": "nte",
+   "game_name": "이환",
+   "title": "한정 S급 캐릭터 「카오스」 복각 예정",
+   "characters": [
+    "카오스",
+    "돌아올 수 없는 길",
+    "만인의 갈망",
+    "지금 거신 번호는"
+   ],
+   "new_characters": null,
+   "rerun_characters": [
+    "카오스",
+    "돌아올 수 없는 길",
+    "만인의 갈망",
+    "지금 거신 번호는"
+   ],
+   "featured_character": "카오스",
+   "featured_character_id": null,
+   "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjExMjZfMjE2/MDAxNzk1NjkxNTY2MzA3.qKwF5On72OFUByfX6ETTqJ_hopnjcOQLfm1ZZ8kaWfkg.H6S_Lz5Hm-Y3Q2hIZE1XWJX5lTTem_X3IUIKOSRIhrIg.JPEG/1920x1080-KR.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-12-02",
+   "end": "2026-12-23",
+   "tz": "KST",
+   "is_new": false,
+   "is_rerun": true,
+   "type": "복각",
+   "image": "https://nng-phinf.pstatic.net/MjAyNjExMjZfMjE2/MDAxNzk1NjkxNTY2MzA3.qKwF5On72OFUByfX6ETTqJ_hopnjcOQLfm1ZZ8kaWfkg.H6S_Lz5Hm-Y3Q2hIZE1XWJX5lTTem_X3IUIKOSRIhrIg.JPEG/1920x1080-KR.jpg",
+   "source": "네이버 게임 라운지 공식 GM 공지",
+   "source_label": "네이버 게임 라운지 공식 공지",
+   "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
+   "api_source": null,
+   "last_updated": "2026-11-30T13:35:42+09:00"
   }
  ]
 }
