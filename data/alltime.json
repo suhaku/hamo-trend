@@ -13,11 +13,11 @@
      "is_new": true,
      "is_rerun": false,
      "reveal_date": "2026-10-30",
-     "peak_pv_views": 541937.0,
-     "peak_lift": 4.555,
+     "peak_pv_views": 544398.0,
+     "peak_lift": 4.571,
      "peak_trends": null,
-     "recorded_delta_24h": 4052.0,
-     "recorded_delta_7d": 33681.0,
+     "recorded_delta_24h": 4362.0,
+     "recorded_delta_7d": 33382.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 1
@@ -70,11 +70,11 @@
     "is_new": true,
     "is_rerun": false,
     "reveal_date": "2026-10-30",
-    "peak_pv_views": 541937.0,
-    "peak_lift": 4.555,
+    "peak_pv_views": 544398.0,
+    "peak_lift": 4.571,
     "peak_trends": null,
-    "recorded_delta_24h": 4052.0,
-    "recorded_delta_7d": 33681.0,
+    "recorded_delta_24h": 4362.0,
+    "recorded_delta_7d": 33382.0,
     "recorded_delta_30d": null,
     "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
     "alltime_rank": 1
@@ -82,10 +82,26 @@
    "pickup_rerun_history": [
     {
      "character_id": null,
+     "start": "2026-12-01 12:00:00",
+     "end": "2026-12-22 15:00:00",
+     "is_rerun": false,
+     "source_url": "https://www.hoyolab.com/article/47618004",
+     "title": "4.7 버전 이벤트 워프 (2)"
+    },
+    {
+     "character_id": null,
      "start": "2026-11-10 11:00:00",
      "end": "2026-12-02 11:59:00",
      "is_rerun": false,
      "source_url": "https://www.hoyolab.com/article/47385253",
+     "title": "4.7 버전 이벤트 워프 (1)"
+    },
+    {
+     "character_id": null,
+     "start": "2026-11-10 11:00:00",
+     "end": "2026-12-02 11:59:00",
+     "is_rerun": false,
+     "source_url": "https://www.hoyolab.com/article/47618004",
      "title": "4.7 버전 이벤트 워프 (1)"
     },
     {

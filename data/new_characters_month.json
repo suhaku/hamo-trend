@@ -1,8 +1,77 @@
 {
- "status": "데이터 없음",
+ "status": "ok",
  "month": "2026-12",
- "generated_at": "2026-12-01T11:09:00+09:00",
+ "generated_at": "2026-12-01T14:20:08+09:00",
  "rule": "이번 달 공식 공개된 신규 캐릭터만 (복각·기존 캐릭터 제외)",
- "items": [],
- "count": 0
+ "items": [
+  {
+   "id": "starrail-aha",
+   "game_id": "starrail",
+   "game_name": "붕괴: 스타레일",
+   "name": {
+    "ko": "에이언즈★아하",
+    "en": "Aha"
+   },
+   "aliases": {
+    "ko": [
+     "에이언즈★아하",
+     "아하"
+    ],
+    "en": [
+     "Aha"
+    ]
+   },
+   "reveal_date": "2026-10-30",
+   "reveal_note": null,
+   "month_reason": "이달 픽업",
+   "release_date": "2026-11-11",
+   "release_note": "4.7 버전 업데이트일(워프 일정 공지는 업데이트 후 수집)",
+   "status": "pickup_live",
+   "illustration_url": "https://i.ytimg.com/vi/T1d3GwCDG8w/hqdefault.jpg",
+   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/starrail-aha-face.png",
+   "portrait_focus": {
+    "x": 50.0,
+    "y": 50.0
+   },
+   "portrait_zoom": 1.0,
+   "source_urls": [
+    "https://www.youtube.com/watch?v=hcwRWe0UyKI",
+    "https://www.hoyolab.com/article/47307963",
+    "https://www.youtube.com/watch?v=2sUF2R9FtjE",
+    "https://www.hoyolab.com/article/47375930",
+    "https://www.youtube.com/shorts/HlTwjTz3NPs",
+    "https://www.youtube.com/shorts/ipfNqwKOGXQ",
+    "https://www.youtube.com/watch?v=T1d3GwCDG8w",
+    "https://www.youtube.com/shorts/hcwRWe0UyKI",
+    "https://www.hoyolab.com/article/47363694",
+    "https://www.youtube.com/watch?v=OzL48iFuq8E"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=hcwRWe0UyKI",
+   "source_label": null,
+   "pickup": {
+    "start": "2026-12-01 12:00:00",
+    "end": "2026-12-22 15:00:00",
+    "tz": "UTC+8",
+    "source_url": "https://www.hoyolab.com/article/47618004",
+    "source_label": "호요버스 공식 인게임 공지",
+    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
+    "source": "호요버스 공식 인게임 공지",
+    "is_rerun": false,
+    "is_new": true
+   },
+   "verification": "manual_verified_official_source",
+   "is_new": true,
+   "last_updated": "2026-12-01T14:20:08+09:00",
+   "related_posts": [
+    {
+     "title": "원신 라이오슬리 생일 11월 23일 | 스티커 내기랑 차 좋아하는 공작님",
+     "url": "https://news84034.tistory.com/62",
+     "published": "Tue, 24 Nov 2026 20:37:36 +0900"
+    }
+   ],
+   "x_top_post_url": "https://x.com/honkaistarrail/status/2119006950306263487",
+   "x_status": "연동(일 1회)"
+  }
+ ],
+ "count": 1
 }
