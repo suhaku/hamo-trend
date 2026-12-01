@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-01T14:20:08+09:00",
+ "generated_at": "2026-12-01T17:44:23+09:00",
  "month": "2026-12",
  "rule": "공식 공지만 · 시작/종료/출처 필수 · 신규 중심, 복각은 따로 표시",
  "items": [
@@ -34,7 +34,7 @@
     "y": 50.0
    },
    "portrait_zoom": 1.0,
-   "start": "2026-11-10 11:00:00",
+   "start": "2026-11-10 04:00:00",
    "end": "2026-12-02 11:59:00",
    "tz": "UTC+8",
    "is_new": true,
@@ -45,7 +45,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47618004",
    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "starrail",
@@ -79,7 +79,7 @@
     "y": 50.0
    },
    "portrait_zoom": 1.0,
-   "start": "2026-12-01 12:00:00",
+   "start": "2026-12-01 05:00:00",
    "end": "2026-12-22 15:00:00",
    "tz": "UTC+8",
    "is_new": true,
@@ -90,7 +90,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47618004",
    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   }
  ],
  "reruns": [
@@ -125,30 +125,24 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
    "api_source": null,
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "zzz",
    "game_name": "젠레스 존 제로",
    "title": "3.3 버전 기간 한정 채널(하반기)",
    "characters": [
-    "세베리안",
     "노르마"
    ],
-   "new_characters": [
-    "세베리안"
-   ],
+   "new_characters": null,
    "rerun_characters": [
     "노르마"
    ],
-   "featured_character": "세베리안",
-   "featured_character_id": "zzz-severian",
-   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/zzz-severian-face.png",
-   "portrait_focus": {
-    "x": 50.0,
-    "y": 50.0
-   },
-   "portrait_zoom": 1.0,
+   "featured_character": "노르마",
+   "featured_character_id": null,
+   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/11/06/d8bc5387e15e9bad6f6aba1b5d255642_3884914029808351147.png",
+   "portrait_focus": null,
+   "portrait_zoom": null,
    "start": "2026-11-11 13:00:00",
    "end": "2026-12-01 15:59:00",
    "tz": "KST",
@@ -160,7 +154,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47375931",
    "api_source": null,
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "genshin",
@@ -195,7 +189,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47494924",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "genshin",
@@ -230,7 +224,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47494924",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "trickcal",
@@ -262,7 +256,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8503277",
    "api_source": null,
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "zzz",
@@ -293,7 +287,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47607045",
    "api_source": null,
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "nte",
@@ -328,7 +322,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
    "api_source": null,
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   }
  ],
  "all": [
@@ -362,7 +356,7 @@
     "y": 50.0
    },
    "portrait_zoom": 1.0,
-   "start": "2026-11-10 11:00:00",
+   "start": "2026-11-10 04:00:00",
    "end": "2026-12-02 11:59:00",
    "tz": "UTC+8",
    "is_new": true,
@@ -373,7 +367,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47618004",
    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "nte",
@@ -406,30 +400,24 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
    "api_source": null,
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "zzz",
    "game_name": "젠레스 존 제로",
    "title": "3.3 버전 기간 한정 채널(하반기)",
    "characters": [
-    "세베리안",
     "노르마"
    ],
-   "new_characters": [
-    "세베리안"
-   ],
+   "new_characters": null,
    "rerun_characters": [
     "노르마"
    ],
-   "featured_character": "세베리안",
-   "featured_character_id": "zzz-severian",
-   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/zzz-severian-face.png",
-   "portrait_focus": {
-    "x": 50.0,
-    "y": 50.0
-   },
-   "portrait_zoom": 1.0,
+   "featured_character": "노르마",
+   "featured_character_id": null,
+   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/11/06/d8bc5387e15e9bad6f6aba1b5d255642_3884914029808351147.png",
+   "portrait_focus": null,
+   "portrait_zoom": null,
    "start": "2026-11-11 13:00:00",
    "end": "2026-12-01 15:59:00",
    "tz": "KST",
@@ -441,7 +429,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47375931",
    "api_source": null,
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "genshin",
@@ -476,7 +464,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47494924",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "genshin",
@@ -511,7 +499,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47494924",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "trickcal",
@@ -543,7 +531,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8503277",
    "api_source": null,
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "zzz",
@@ -574,7 +562,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47607045",
    "api_source": null,
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "starrail",
@@ -608,7 +596,7 @@
     "y": 50.0
    },
    "portrait_zoom": 1.0,
-   "start": "2026-12-01 12:00:00",
+   "start": "2026-12-01 05:00:00",
    "end": "2026-12-22 15:00:00",
    "tz": "UTC+8",
    "is_new": true,
@@ -619,7 +607,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47618004",
    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   },
   {
    "game_id": "nte",
@@ -654,7 +642,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
    "api_source": null,
-   "last_updated": "2026-12-01T14:20:08+09:00"
+   "last_updated": "2026-12-01T17:44:23+09:00"
   }
  ]
 }

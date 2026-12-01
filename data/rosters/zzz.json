@@ -1,7 +1,7 @@
 {
  "game_id": "zzz",
  "note": "Existing playable roster (released before 2026-11). Seeded from official HoYoWiki (wiki.hoyolab.com) character catalog + manual. Names here are never NEW. revealed_unreleased = revealed earlier but not yet released (not rerun, not new this month). Collector auto-appends debuts after their debut month (auto_added).",
- "updated": "2026-11-10",
+ "updated": "2026-12-01",
  "names": {
   "ko": [
    "피닉스 레파엘라",
@@ -78,5 +78,7 @@
   "세베리안": "세베리안 로웰"
  },
  "source": "https://wiki.hoyolab.com/pc/zzz/aggregate/character",
- "auto_added": []
+ "auto_added": [
+  "세베리안"
+ ]
 }
