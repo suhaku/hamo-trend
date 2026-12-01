@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T05:24:40+09:00",
+ "generated_at": "2026-12-02T07:58:58+09:00",
  "timezone": "Asia/Seoul",
  "product": "new-character reveals + PV popularity (no game ranking)",
  "sections": [
@@ -12,7 +12,7 @@
  "new_characters": {
   "status": "ok",
   "month": "2026-12",
-  "generated_at": "2026-12-02T05:20:59+09:00",
+  "generated_at": "2026-12-02T07:55:16+09:00",
   "rule": "이번 달 공식 공개된 신규 캐릭터만 (복각·기존 캐릭터 제외)",
   "items": [
    {
@@ -72,7 +72,7 @@
     },
     "verification": "manual_verified_official_source",
     "is_new": true,
-    "last_updated": "2026-12-02T05:20:59+09:00",
+    "last_updated": "2026-12-02T07:55:16+09:00",
     "related_posts": [
      {
       "title": "원신 라이오슬리 생일 11월 23일 | 스티커 내기랑 차 좋아하는 공작님",
@@ -88,7 +88,7 @@
  },
  "pv_ranking": {
   "status": "ok",
-  "generated_at": "2026-12-02T05:20:59+09:00",
+  "generated_at": "2026-12-02T07:55:16+09:00",
   "rule": "공식 채널 PV 실측 조회수 · 절대 조회수와 성장 순위 분리 · 같은 게임 과거 신캐 대비 보정",
   "hold_policy": "PV 게시 후 24시간 미만이거나 조회수 없으면 순위 보류",
   "absolute_ranking": [
@@ -105,12 +105,12 @@
     "rank_absolute": 1,
     "rank_growth": 1,
     "absolute": {
-     "views": 547356,
-     "lift_vs_game_baseline": 4.589
+     "views": 547515,
+     "lift_vs_game_baseline": 4.591
     },
     "growth": {
-     "delta_24h": 3944,
-     "delta_7d": 32573,
+     "delta_24h": 3904,
+     "delta_7d": 32433,
      "delta_30d": null,
      "since_publish_24h": 0,
      "since_publish_7d": 182851,
@@ -123,26 +123,26 @@
      "thumb": "https://i.ytimg.com/vi/T1d3GwCDG8w/hqdefault.jpg",
      "channel_region": "Global",
      "published": "2026-11-08T13:00:19+09:00",
-     "age_hours": 568.3,
-     "views_absolute": 547356,
+     "age_hours": 570.9,
+     "views_absolute": 547515,
      "likes": null,
      "comments": null,
      "likes_comments_status": "미연동",
      "deltas": {
-      "views_now": 547356,
-      "delta_24h": 3944,
-      "delta_7d": 32573,
+      "views_now": 547515,
+      "delta_24h": 3904,
+      "delta_7d": 32433,
       "delta_30d": null,
       "since_publish_24h": 0,
       "since_publish_7d": 182851,
       "since_publish_30d": null
      },
      "game_baseline_median_views": 119270,
-     "lift_vs_game_baseline": 4.589,
+     "lift_vs_game_baseline": 4.591,
      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-     "fetched_at": "2026-12-02T05:20:59+09:00"
+     "fetched_at": "2026-12-02T07:55:16+09:00"
     },
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    }
   ],
   "growth_ranking": [
@@ -159,12 +159,12 @@
     "rank_absolute": 1,
     "rank_growth": 1,
     "absolute": {
-     "views": 547356,
-     "lift_vs_game_baseline": 4.589
+     "views": 547515,
+     "lift_vs_game_baseline": 4.591
     },
     "growth": {
-     "delta_24h": 3944,
-     "delta_7d": 32573,
+     "delta_24h": 3904,
+     "delta_7d": 32433,
      "delta_30d": null,
      "since_publish_24h": 0,
      "since_publish_7d": 182851,
@@ -177,26 +177,26 @@
      "thumb": "https://i.ytimg.com/vi/T1d3GwCDG8w/hqdefault.jpg",
      "channel_region": "Global",
      "published": "2026-11-08T13:00:19+09:00",
-     "age_hours": 568.3,
-     "views_absolute": 547356,
+     "age_hours": 570.9,
+     "views_absolute": 547515,
      "likes": null,
      "comments": null,
      "likes_comments_status": "미연동",
      "deltas": {
-      "views_now": 547356,
-      "delta_24h": 3944,
-      "delta_7d": 32573,
+      "views_now": 547515,
+      "delta_24h": 3904,
+      "delta_7d": 32433,
       "delta_30d": null,
       "since_publish_24h": 0,
       "since_publish_7d": 182851,
       "since_publish_30d": null
      },
      "game_baseline_median_views": 119270,
-     "lift_vs_game_baseline": 4.589,
+     "lift_vs_game_baseline": 4.591,
      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-     "fetched_at": "2026-12-02T05:20:59+09:00"
+     "fetched_at": "2026-12-02T07:55:16+09:00"
     },
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    }
   ],
   "all": [
@@ -213,12 +213,12 @@
     "rank_absolute": 1,
     "rank_growth": 1,
     "absolute": {
-     "views": 547356,
-     "lift_vs_game_baseline": 4.589
+     "views": 547515,
+     "lift_vs_game_baseline": 4.591
     },
     "growth": {
-     "delta_24h": 3944,
-     "delta_7d": 32573,
+     "delta_24h": 3904,
+     "delta_7d": 32433,
      "delta_30d": null,
      "since_publish_24h": 0,
      "since_publish_7d": 182851,
@@ -231,26 +231,26 @@
      "thumb": "https://i.ytimg.com/vi/T1d3GwCDG8w/hqdefault.jpg",
      "channel_region": "Global",
      "published": "2026-11-08T13:00:19+09:00",
-     "age_hours": 568.3,
-     "views_absolute": 547356,
+     "age_hours": 570.9,
+     "views_absolute": 547515,
      "likes": null,
      "comments": null,
      "likes_comments_status": "미연동",
      "deltas": {
-      "views_now": 547356,
-      "delta_24h": 3944,
-      "delta_7d": 32573,
+      "views_now": 547515,
+      "delta_24h": 3904,
+      "delta_7d": 32433,
       "delta_30d": null,
       "since_publish_24h": 0,
       "since_publish_7d": 182851,
       "since_publish_30d": null
      },
      "game_baseline_median_views": 119270,
-     "lift_vs_game_baseline": 4.589,
+     "lift_vs_game_baseline": 4.591,
      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-     "fetched_at": "2026-12-02T05:20:59+09:00"
+     "fetched_at": "2026-12-02T07:55:16+09:00"
     },
-    "last_updated": "2026-12-02T05:20:59+09:00",
+    "last_updated": "2026-12-02T07:55:16+09:00",
     "related_posts": [
      {
       "title": "원신 라이오슬리 생일 11월 23일 | 스티커 내기랑 차 좋아하는 공작님",
@@ -264,7 +264,7 @@
  },
  "character_ranking": {
   "status": "ok",
-  "generated_at": "2026-12-02T05:24:40+09:00",
+  "generated_at": "2026-12-02T07:58:58+09:00",
   "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
   "weights": {
    "youtube_pv": 0.35,
@@ -286,8 +286,8 @@
     "score": 100.0,
     "reliability": 0.6667,
     "signals": {
-     "youtube_pv_views": 547356,
-     "youtube_pv_lift": 4.589,
+     "youtube_pv_views": 547515,
+     "youtube_pv_lift": 4.591,
      "google_trends": null,
      "google_trends_lift": null,
      "x": {
@@ -305,9 +305,9 @@
      "community": "데이터 없음",
      "likes_comments": "미연동"
     },
-    "absolute_views": 547356,
-    "growth_rate_7d": 32573,
-    "last_updated": "2026-12-02T05:24:40+09:00",
+    "absolute_views": 547515,
+    "growth_rate_7d": 32433,
+    "last_updated": "2026-12-02T07:58:58+09:00",
     "score_raw": 100.0,
     "coverage": 0.6667,
     "provisional": false,
@@ -329,7 +329,7 @@
      "x": 0.2,
      "community": 0.2
     },
-    "lift_vs_game_baseline": 4.589,
+    "lift_vs_game_baseline": 4.591,
     "pv_video_id": "T1d3GwCDG8w",
     "related_posts": [
      {
@@ -363,8 +363,8 @@
     "score": 100.0,
     "reliability": 0.6667,
     "signals": {
-     "youtube_pv_views": 547356,
-     "youtube_pv_lift": 4.589,
+     "youtube_pv_views": 547515,
+     "youtube_pv_lift": 4.591,
      "google_trends": null,
      "google_trends_lift": null,
      "x": {
@@ -382,9 +382,9 @@
      "community": "데이터 없음",
      "likes_comments": "미연동"
     },
-    "absolute_views": 547356,
-    "growth_rate_7d": 32573,
-    "last_updated": "2026-12-02T05:24:40+09:00",
+    "absolute_views": 547515,
+    "growth_rate_7d": 32433,
+    "last_updated": "2026-12-02T07:58:58+09:00",
     "score_raw": 100.0,
     "coverage": 0.6667,
     "provisional": false,
@@ -406,7 +406,7 @@
      "x": 0.2,
      "community": 0.2
     },
-    "lift_vs_game_baseline": 4.589,
+    "lift_vs_game_baseline": 4.591,
     "pv_video_id": "T1d3GwCDG8w",
     "related_posts": [
      {
@@ -437,7 +437,7 @@
  },
  "rising_character": {
   "status": "ok",
-  "generated_at": "2026-12-02T05:20:59+09:00",
+  "generated_at": "2026-12-02T07:55:16+09:00",
   "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
   "top": {
    "character_id": "starrail-aha",
@@ -446,13 +446,13 @@
     "en": "Aha"
    },
    "game_id": "starrail",
-   "delta_24h": 3944,
-   "delta_7d": 32573,
-   "growth_metric": 32573,
+   "delta_24h": 3904,
+   "delta_7d": 32433,
+   "growth_metric": 32433,
    "growth_window": "7d",
-   "absolute_views": 547356,
+   "absolute_views": 547515,
    "hold": false,
-   "last_updated": "2026-12-02T05:20:59+09:00",
+   "last_updated": "2026-12-02T07:55:16+09:00",
    "rank": 1
   },
   "ranking": [
@@ -463,20 +463,20 @@
      "en": "Aha"
     },
     "game_id": "starrail",
-    "delta_24h": 3944,
-    "delta_7d": 32573,
-    "growth_metric": 32573,
+    "delta_24h": 3904,
+    "delta_7d": 32433,
+    "growth_metric": 32433,
     "growth_window": "7d",
-    "absolute_views": 547356,
+    "absolute_views": 547515,
     "hold": false,
-    "last_updated": "2026-12-02T05:20:59+09:00",
+    "last_updated": "2026-12-02T07:55:16+09:00",
     "rank": 1
    }
   ]
  },
  "pickup_schedule": {
   "status": "ok",
-  "generated_at": "2026-12-02T05:20:59+09:00",
+  "generated_at": "2026-12-02T07:55:16+09:00",
   "month": "2026-12",
   "rule": "공식 공지만 · 시작/종료/출처 필수 · 신규 중심, 복각은 따로 표시",
   "items": [
@@ -521,7 +521,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47618004",
     "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    },
    {
     "game_id": "starrail",
@@ -566,7 +566,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47618004",
     "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    }
   ],
   "reruns": [
@@ -601,7 +601,7 @@
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
     "api_source": null,
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    },
    {
     "game_id": "genshin",
@@ -636,7 +636,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47494924",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    },
    {
     "game_id": "genshin",
@@ -671,7 +671,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47494924",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    },
    {
     "game_id": "trickcal",
@@ -703,7 +703,7 @@
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8503277",
     "api_source": null,
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    },
    {
     "game_id": "zzz",
@@ -734,7 +734,7 @@
     "source_label": "HoYoLAB 공식 공지",
     "source_url": "https://www.hoyolab.com/article/47607045",
     "api_source": null,
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    },
    {
     "game_id": "nte",
@@ -769,7 +769,7 @@
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
     "api_source": null,
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    }
   ],
   "all": [
@@ -814,7 +814,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47618004",
     "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    },
    {
     "game_id": "nte",
@@ -847,7 +847,7 @@
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
     "api_source": null,
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    },
    {
     "game_id": "genshin",
@@ -882,7 +882,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47494924",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    },
    {
     "game_id": "genshin",
@@ -917,7 +917,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47494924",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    },
    {
     "game_id": "trickcal",
@@ -949,7 +949,7 @@
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8503277",
     "api_source": null,
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    },
    {
     "game_id": "zzz",
@@ -980,7 +980,7 @@
     "source_label": "HoYoLAB 공식 공지",
     "source_url": "https://www.hoyolab.com/article/47607045",
     "api_source": null,
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    },
    {
     "game_id": "starrail",
@@ -1025,7 +1025,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47618004",
     "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    },
    {
     "game_id": "nte",
@@ -1060,7 +1060,7 @@
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
     "api_source": null,
-    "last_updated": "2026-12-02T05:20:59+09:00"
+    "last_updated": "2026-12-02T07:55:16+09:00"
    }
   ]
  },

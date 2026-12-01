@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-02T05:20:59+09:00",
+ "generated_at": "2026-12-02T07:55:16+09:00",
  "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
  "top": {
   "character_id": "starrail-aha",
@@ -9,13 +9,13 @@
    "en": "Aha"
   },
   "game_id": "starrail",
-  "delta_24h": 3944,
-  "delta_7d": 32573,
-  "growth_metric": 32573,
+  "delta_24h": 3904,
+  "delta_7d": 32433,
+  "growth_metric": 32433,
   "growth_window": "7d",
-  "absolute_views": 547356,
+  "absolute_views": 547515,
   "hold": false,
-  "last_updated": "2026-12-02T05:20:59+09:00",
+  "last_updated": "2026-12-02T07:55:16+09:00",
   "rank": 1
  },
  "ranking": [
@@ -26,13 +26,13 @@
     "en": "Aha"
    },
    "game_id": "starrail",
-   "delta_24h": 3944,
-   "delta_7d": 32573,
-   "growth_metric": 32573,
+   "delta_24h": 3904,
+   "delta_7d": 32433,
+   "growth_metric": 32433,
    "growth_window": "7d",
-   "absolute_views": 547356,
+   "absolute_views": 547515,
    "hold": false,
-   "last_updated": "2026-12-02T05:20:59+09:00",
+   "last_updated": "2026-12-02T07:55:16+09:00",
    "rank": 1
   }
  ]

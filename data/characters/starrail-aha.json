@@ -9,14 +9,14 @@
  "is_rerun": false,
  "reveal_date": "2026-10-30",
  "first_seen_at": "2026-11-10T00:24:08+09:00",
- "last_seen_at": "2026-12-02T05:24:40+09:00",
+ "last_seen_at": "2026-12-02T07:58:58+09:00",
  "alltime_rank": 1,
- "peak_pv_views": 547356.0,
- "peak_lift": 4.589,
+ "peak_pv_views": 547515.0,
+ "peak_lift": 4.591,
  "peak_trends": null,
  "recorded_deltas": {
-  "d24h": 3944.0,
-  "d7d": 32573.0,
+  "d24h": 3904.0,
+  "d7d": 32433.0,
   "d30d": null
  },
  "pv_growth_series": [
@@ -939,6 +939,11 @@
    "at": "2026-12-02T05:24:40+09:00",
    "video_id": "T1d3GwCDG8w",
    "views": 547356.0
+  },
+  {
+   "at": "2026-12-02T07:58:58+09:00",
+   "video_id": "T1d3GwCDG8w",
+   "views": 547515.0
   }
  ],
  "pv_series_by_video": [
@@ -1699,6 +1704,10 @@
     {
      "at": "2026-12-02T05:24:40+09:00",
      "views": 547356.0
+    },
+    {
+     "at": "2026-12-02T07:58:58+09:00",
+     "views": 547515.0
     }
    ]
   }
@@ -1712,7 +1721,7 @@
     "ko": "에이언즈★아하",
     "en": "Aha"
    },
-   "peak_pv_views": 547356.0,
+   "peak_pv_views": 547515.0,
    "alltime_rank": 1
   },
   {
@@ -1745,9 +1754,9 @@
   "provisional": false,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 547356,
-  "lift_vs_game_baseline": 4.589,
-  "growth_rate_7d": 32573,
+  "absolute_views": 547515,
+  "lift_vs_game_baseline": 4.591,
+  "growth_rate_7d": 32433,
   "related_posts": [
    {
     "title": "원신 라이오슬리 생일 11월 23일 | 스티커 내기랑 차 좋아하는 공작님",
@@ -1755,7 +1764,7 @@
     "published": "Tue, 24 Nov 2026 20:37:36 +0900"
    }
   ],
-  "last_updated": "2026-12-02T05:24:40+09:00",
+  "last_updated": "2026-12-02T07:58:58+09:00",
   "note": "current score does not include all-time records"
  }
 }
