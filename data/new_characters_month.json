@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "month": "2026-12",
- "generated_at": "2026-12-02T17:46:09+09:00",
+ "generated_at": "2026-12-02T20:30:03+09:00",
  "rule": "이번 달 공식 공개된 신규 캐릭터만 (복각·기존 캐릭터 제외)",
  "items": [
   {
@@ -39,7 +39,47 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-02T17:46:09+09:00",
+   "last_updated": "2026-12-02T20:30:03+09:00",
+   "related_posts": [],
+   "x_top_post_url": null,
+   "x_status": "데이터 없음"
+  },
+  {
+   "id": "nikke-5bca381411",
+   "game_id": "nikke",
+   "game_name": "승리의 여신: 니케",
+   "name": {
+    "ko": "키리 : 블라인드 루돌프",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "키리 : 블라인드 루돌프"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2026-12-02",
+   "reveal_note": null,
+   "month_reason": "이달 공개",
+   "release_date": null,
+   "release_note": null,
+   "status": "revealed",
+   "illustration_url": "https://i.ytimg.com/vi/symQWTZc-g0/hqdefault.jpg",
+   "portrait_url": "https://i.ytimg.com/vi/symQWTZc-g0/hqdefault.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "source_urls": [
+    "https://www.youtube.com/shorts/symQWTZc-g0",
+    "https://www.youtube.com/watch?v=5TNvcxf6k4w"
+   ],
+   "source_url": "https://www.youtube.com/shorts/symQWTZc-g0",
+   "source_label": null,
+   "pickup": null,
+   "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
+   "is_new": true,
+   "last_updated": "2026-12-02T20:30:03+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -101,11 +141,11 @@
    },
    "verification": "manual_verified_official_source",
    "is_new": true,
-   "last_updated": "2026-12-02T17:46:09+09:00",
+   "last_updated": "2026-12-02T20:30:03+09:00",
    "related_posts": [],
    "x_top_post_url": "https://x.com/honkaistarrail/status/2119006950306263487",
    "x_status": "연동(일 1회)"
   }
  ],
- "count": 2
+ "count": 3
 }
