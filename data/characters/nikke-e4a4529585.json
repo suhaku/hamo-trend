@@ -1,0 +1,82 @@
+{
+ "character_id": "nikke-e4a4529585",
+ "game_id": "nikke",
+ "name": {
+  "ko": "브래디 : 산타 슈톨렌",
+  "en": null,
+  "ja": null
+ },
+ "is_new": true,
+ "is_rerun": false,
+ "reveal_date": "2026-12-02",
+ "first_seen_at": "2026-12-02T17:49:51+09:00",
+ "last_seen_at": "2026-12-02T17:49:51+09:00",
+ "alltime_rank": 2,
+ "peak_pv_views": 1866.0,
+ "peak_lift": 0.189,
+ "peak_trends": null,
+ "recorded_deltas": {
+  "d24h": null,
+  "d7d": null,
+  "d30d": null
+ },
+ "pv_growth_series": [
+  {
+   "at": "2026-12-02T17:49:51+09:00",
+   "video_id": "wQQ5kS5sJik",
+   "views": 1866.0
+  }
+ ],
+ "pv_series_by_video": [
+  {
+   "video_id": "wQQ5kS5sJik",
+   "started_at": "2026-12-02T17:49:51+09:00",
+   "points": [
+    {
+     "at": "2026-12-02T17:49:51+09:00",
+     "views": 1866.0
+    }
+   ]
+  }
+ ],
+ "pv_series_note": "video_id가 바뀌면 새 시리즈. video_id=null은 video_id 기록 이전 스냅샷(다른 PV와 섞어 그리지 말 것).",
+ "trends_series": [],
+ "comparison_to_past_new_chars": [
+  {
+   "character_id": "nikke-5be22bee4d",
+   "name": {
+    "ko": "스카이",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": 45190.0,
+   "alltime_rank": 1
+  },
+  {
+   "character_id": "nikke-e4a4529585",
+   "name": {
+    "ko": "브래디 : 산타 슈톨렌",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": 1866.0,
+   "alltime_rank": 2
+  }
+ ],
+ "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
+ "current": {
+  "score": null,
+  "score_raw": 56.99,
+  "coverage": 0.5,
+  "reliability": 0.5,
+  "provisional": false,
+  "hold": true,
+  "hold_reason": "PV 게시 후 24시간 미만",
+  "absolute_views": 1866,
+  "lift_vs_game_baseline": 0.189,
+  "growth_rate_7d": null,
+  "related_posts": [],
+  "last_updated": "2026-12-02T17:49:51+09:00",
+  "note": "current score does not include all-time records"
+ }
+}

@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-02T14:27:57+09:00",
+ "generated_at": "2026-12-02T17:49:51+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -22,8 +22,8 @@
    "score": 100.0,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 548296,
-    "youtube_pv_lift": 4.596,
+    "youtube_pv_views": 548819,
+    "youtube_pv_lift": 4.6,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -41,9 +41,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 548296,
-   "growth_rate_7d": 32348,
-   "last_updated": "2026-12-02T14:27:57+09:00",
+   "absolute_views": 548819,
+   "growth_rate_7d": 32262,
+   "last_updated": "2026-12-02T17:49:51+09:00",
    "score_raw": 100.0,
    "coverage": 0.6667,
    "provisional": false,
@@ -65,7 +65,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 4.596,
+   "lift_vs_game_baseline": 4.6,
    "pv_video_id": "T1d3GwCDG8w",
    "related_posts": [],
    "x": {
@@ -78,7 +78,64 @@
    }
   }
  ],
- "held": [],
+ "held": [
+  {
+   "character_id": "nikke-e4a4529585",
+   "name": {
+    "ko": "브래디 : 산타 슈톨렌",
+    "en": null,
+    "ja": null
+   },
+   "game_id": "nikke",
+   "hold": true,
+   "hold_reason": "PV 게시 후 24시간 미만",
+   "rank": null,
+   "score": null,
+   "reliability": 0.5,
+   "signals": {
+    "youtube_pv_views": 1866,
+    "youtube_pv_lift": 0.189,
+    "google_trends": null,
+    "google_trends_lift": null,
+    "x": null,
+    "community": null
+   },
+   "signals_status": {
+    "youtube_pv_views": "ok",
+    "google_trends": "미연동",
+    "x": "데이터 없음",
+    "community": "데이터 없음",
+    "likes_comments": "미연동"
+   },
+   "absolute_views": 1866,
+   "growth_rate_7d": null,
+   "last_updated": "2026-12-02T17:49:51+09:00",
+   "score_raw": 56.99,
+   "coverage": 0.5,
+   "provisional": false,
+   "used_weights": {
+    "youtube_pv": 1.0
+   },
+   "present_signals": [
+    "youtube_pv"
+   ],
+   "signal_scores_0_100": {
+    "youtube_pv": 56.99
+   },
+   "weights_config": {
+    "youtube_pv": 0.35,
+    "google_trends": 0.25,
+    "x": 0.2,
+    "community": 0.2
+   },
+   "lift_vs_game_baseline": 0.189,
+   "pv_video_id": "wQQ5kS5sJik",
+   "related_posts": [],
+   "x": {
+    "status": "데이터 없음"
+   }
+  }
+ ],
  "all": [
   {
    "character_id": "starrail-aha",
@@ -93,8 +150,8 @@
    "score": 100.0,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 548296,
-    "youtube_pv_lift": 4.596,
+    "youtube_pv_views": 548819,
+    "youtube_pv_lift": 4.6,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -112,9 +169,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 548296,
-   "growth_rate_7d": 32348,
-   "last_updated": "2026-12-02T14:27:57+09:00",
+   "absolute_views": 548819,
+   "growth_rate_7d": 32262,
+   "last_updated": "2026-12-02T17:49:51+09:00",
    "score_raw": 100.0,
    "coverage": 0.6667,
    "provisional": false,
@@ -136,7 +193,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 4.596,
+   "lift_vs_game_baseline": 4.6,
    "pv_video_id": "T1d3GwCDG8w",
    "related_posts": [],
    "x": {
@@ -146,6 +203,62 @@
     "normalized_against": "month_peers",
     "post_count": 49,
     "top_post_url": "https://x.com/honkaistarrail/status/2119006950306263487"
+   }
+  },
+  {
+   "character_id": "nikke-e4a4529585",
+   "name": {
+    "ko": "브래디 : 산타 슈톨렌",
+    "en": null,
+    "ja": null
+   },
+   "game_id": "nikke",
+   "hold": true,
+   "hold_reason": "PV 게시 후 24시간 미만",
+   "rank": null,
+   "score": null,
+   "reliability": 0.5,
+   "signals": {
+    "youtube_pv_views": 1866,
+    "youtube_pv_lift": 0.189,
+    "google_trends": null,
+    "google_trends_lift": null,
+    "x": null,
+    "community": null
+   },
+   "signals_status": {
+    "youtube_pv_views": "ok",
+    "google_trends": "미연동",
+    "x": "데이터 없음",
+    "community": "데이터 없음",
+    "likes_comments": "미연동"
+   },
+   "absolute_views": 1866,
+   "growth_rate_7d": null,
+   "last_updated": "2026-12-02T17:49:51+09:00",
+   "score_raw": 56.99,
+   "coverage": 0.5,
+   "provisional": false,
+   "used_weights": {
+    "youtube_pv": 1.0
+   },
+   "present_signals": [
+    "youtube_pv"
+   ],
+   "signal_scores_0_100": {
+    "youtube_pv": 56.99
+   },
+   "weights_config": {
+    "youtube_pv": 0.35,
+    "google_trends": 0.25,
+    "x": 0.2,
+    "community": 0.2
+   },
+   "lift_vs_game_baseline": 0.189,
+   "pv_video_id": "wQQ5kS5sJik",
+   "related_posts": [],
+   "x": {
+    "status": "데이터 없음"
    }
   }
  ],
