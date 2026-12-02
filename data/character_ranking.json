@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-02T11:35:02+09:00",
+ "generated_at": "2026-12-02T14:27:57+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -22,8 +22,8 @@
    "score": 100.0,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 547941,
-    "youtube_pv_lift": 4.593,
+    "youtube_pv_views": 548296,
+    "youtube_pv_lift": 4.596,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -41,9 +41,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 547941,
-   "growth_rate_7d": 32446,
-   "last_updated": "2026-12-02T11:35:02+09:00",
+   "absolute_views": 548296,
+   "growth_rate_7d": 32348,
+   "last_updated": "2026-12-02T14:27:57+09:00",
    "score_raw": 100.0,
    "coverage": 0.6667,
    "provisional": false,
@@ -65,15 +65,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 4.593,
+   "lift_vs_game_baseline": 4.596,
    "pv_video_id": "T1d3GwCDG8w",
-   "related_posts": [
-    {
-     "title": "원신 라이오슬리 생일 11월 23일 | 스티커 내기랑 차 좋아하는 공작님",
-     "url": "https://news84034.tistory.com/62",
-     "published": "Tue, 24 Nov 2026 20:37:36 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
     "generated_at": "2026-12-02T09:47:46+09:00",
@@ -99,8 +93,8 @@
    "score": 100.0,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 547941,
-    "youtube_pv_lift": 4.593,
+    "youtube_pv_views": 548296,
+    "youtube_pv_lift": 4.596,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -118,9 +112,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 547941,
-   "growth_rate_7d": 32446,
-   "last_updated": "2026-12-02T11:35:02+09:00",
+   "absolute_views": 548296,
+   "growth_rate_7d": 32348,
+   "last_updated": "2026-12-02T14:27:57+09:00",
    "score_raw": 100.0,
    "coverage": 0.6667,
    "provisional": false,
@@ -142,15 +136,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 4.593,
+   "lift_vs_game_baseline": 4.596,
    "pv_video_id": "T1d3GwCDG8w",
-   "related_posts": [
-    {
-     "title": "원신 라이오슬리 생일 11월 23일 | 스티커 내기랑 차 좋아하는 공작님",
-     "url": "https://news84034.tistory.com/62",
-     "published": "Tue, 24 Nov 2026 20:37:36 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "연동(일 1회)",
     "generated_at": "2026-12-02T09:47:46+09:00",
