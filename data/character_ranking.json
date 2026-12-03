@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-03T14:35:17+09:00",
+ "generated_at": "2026-12-03T17:56:26+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -22,8 +22,8 @@
    "score": 100.0,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 551565,
-    "youtube_pv_lift": 4.615,
+    "youtube_pv_views": 551776,
+    "youtube_pv_lift": 4.616,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -41,9 +41,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 551565,
-   "growth_rate_7d": 30580,
-   "last_updated": "2026-12-03T14:35:17+09:00",
+   "absolute_views": 551776,
+   "growth_rate_7d": 30078,
+   "last_updated": "2026-12-03T17:56:26+09:00",
    "score_raw": 100.0,
    "coverage": 0.6667,
    "provisional": false,
@@ -65,7 +65,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 4.615,
+   "lift_vs_game_baseline": 4.616,
    "pv_video_id": "T1d3GwCDG8w",
    "related_posts": [],
    "x": {
@@ -76,9 +76,7 @@
     "post_count": 49,
     "top_post_url": "https://x.com/honkaistarrail/status/2119006950306263487"
    }
-  }
- ],
- "held": [
+  },
   {
    "character_id": "nikke-e4a4529585",
    "name": {
@@ -87,13 +85,13 @@
     "ja": null
    },
    "game_id": "nikke",
-   "hold": true,
-   "hold_reason": "PV 게시 후 24시간 미만",
-   "rank": null,
-   "score": null,
+   "hold": false,
+   "hold_reason": null,
+   "rank": 2,
+   "score": 73.73,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 17560,
+    "youtube_pv_views": 17927,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -112,10 +110,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 17560,
+   "absolute_views": 17927,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-03T14:35:17+09:00",
-   "score_raw": 73.64,
+   "last_updated": "2026-12-03T17:56:26+09:00",
+   "score_raw": 73.73,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -127,7 +125,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 73.93,
+    "youtube_pv": 74.08,
     "x": 73.12
    },
    "weights_config": {
@@ -147,7 +145,9 @@
     "post_count": 4,
     "top_post_url": "https://x.com/NIKKE_kr/status/2126481209312330013"
    }
-  },
+  }
+ ],
+ "held": [
   {
    "character_id": "nikke-5bca381411",
    "name": {
@@ -162,8 +162,8 @@
    "score": null,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 14645,
-    "youtube_pv_lift": 0.834,
+    "youtube_pv_views": 14970,
+    "youtube_pv_lift": 0.835,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -181,10 +181,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 14645,
+   "absolute_views": 14970,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-03T14:35:17+09:00",
-   "score_raw": 72.27,
+   "last_updated": "2026-12-03T17:56:26+09:00",
+   "score_raw": 72.38,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -196,7 +196,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 72.55,
+    "youtube_pv": 72.72,
     "x": 71.78
    },
    "weights_config": {
@@ -205,7 +205,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.834,
+   "lift_vs_game_baseline": 0.835,
    "pv_video_id": "5TNvcxf6k4w",
    "related_posts": [],
    "x": {
@@ -232,8 +232,8 @@
    "score": 100.0,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 551565,
-    "youtube_pv_lift": 4.615,
+    "youtube_pv_views": 551776,
+    "youtube_pv_lift": 4.616,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -251,9 +251,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 551565,
-   "growth_rate_7d": 30580,
-   "last_updated": "2026-12-03T14:35:17+09:00",
+   "absolute_views": 551776,
+   "growth_rate_7d": 30078,
+   "last_updated": "2026-12-03T17:56:26+09:00",
    "score_raw": 100.0,
    "coverage": 0.6667,
    "provisional": false,
@@ -275,7 +275,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 4.615,
+   "lift_vs_game_baseline": 4.616,
    "pv_video_id": "T1d3GwCDG8w",
    "related_posts": [],
    "x": {
@@ -295,13 +295,13 @@
     "ja": null
    },
    "game_id": "nikke",
-   "hold": true,
-   "hold_reason": "PV 게시 후 24시간 미만",
-   "rank": null,
-   "score": null,
+   "hold": false,
+   "hold_reason": null,
+   "rank": 2,
+   "score": 73.73,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 17560,
+    "youtube_pv_views": 17927,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -320,10 +320,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 17560,
+   "absolute_views": 17927,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-03T14:35:17+09:00",
-   "score_raw": 73.64,
+   "last_updated": "2026-12-03T17:56:26+09:00",
+   "score_raw": 73.73,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -335,7 +335,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 73.93,
+    "youtube_pv": 74.08,
     "x": 73.12
    },
    "weights_config": {
@@ -370,8 +370,8 @@
    "score": null,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 14645,
-    "youtube_pv_lift": 0.834,
+    "youtube_pv_views": 14970,
+    "youtube_pv_lift": 0.835,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -389,10 +389,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 14645,
+   "absolute_views": 14970,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-03T14:35:17+09:00",
-   "score_raw": 72.27,
+   "last_updated": "2026-12-03T17:56:26+09:00",
+   "score_raw": 72.38,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -404,7 +404,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 72.55,
+    "youtube_pv": 72.72,
     "x": 71.78
    },
    "weights_config": {
@@ -413,7 +413,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.834,
+   "lift_vs_game_baseline": 0.835,
    "pv_video_id": "5TNvcxf6k4w",
    "related_posts": [],
    "x": {

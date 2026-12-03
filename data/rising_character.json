@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-03T14:31:41+09:00",
+ "generated_at": "2026-12-03T17:53:03+09:00",
  "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
  "top": {
   "character_id": "starrail-aha",
@@ -9,13 +9,13 @@
    "en": "Aha"
   },
   "game_id": "starrail",
-  "delta_24h": 3269,
-  "delta_7d": 30580,
-  "growth_metric": 30580,
+  "delta_24h": 2957,
+  "delta_7d": 30078,
+  "growth_metric": 30078,
   "growth_window": "7d",
-  "absolute_views": 551565,
+  "absolute_views": 551776,
   "hold": false,
-  "last_updated": "2026-12-03T14:31:41+09:00",
+  "last_updated": "2026-12-03T17:53:03+09:00",
   "rank": 1
  },
  "ranking": [
@@ -26,14 +26,31 @@
     "en": "Aha"
    },
    "game_id": "starrail",
-   "delta_24h": 3269,
-   "delta_7d": 30580,
-   "growth_metric": 30580,
+   "delta_24h": 2957,
+   "delta_7d": 30078,
+   "growth_metric": 30078,
    "growth_window": "7d",
-   "absolute_views": 551565,
+   "absolute_views": 551776,
    "hold": false,
-   "last_updated": "2026-12-03T14:31:41+09:00",
+   "last_updated": "2026-12-03T17:53:03+09:00",
    "rank": 1
+  },
+  {
+   "character_id": "nikke-e4a4529585",
+   "name": {
+    "ko": "브래디 : 산타 슈톨렌",
+    "en": null,
+    "ja": null
+   },
+   "game_id": "nikke",
+   "delta_24h": 16061,
+   "delta_7d": null,
+   "growth_metric": 16061,
+   "growth_window": "24h",
+   "absolute_views": 17927,
+   "hold": false,
+   "last_updated": "2026-12-03T17:53:03+09:00",
+   "rank": 2
   }
  ]
 }
