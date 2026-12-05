@@ -9,14 +9,14 @@
  "is_rerun": false,
  "reveal_date": "2026-10-30",
  "first_seen_at": "2026-11-10T00:24:08+09:00",
- "last_seen_at": "2026-12-05T19:15:19+09:00",
+ "last_seen_at": "2026-12-05T22:27:37+09:00",
  "alltime_rank": 1,
- "peak_pv_views": 559763.0,
- "peak_lift": 4.666,
+ "peak_pv_views": 560448.0,
+ "peak_lift": 4.671,
  "peak_trends": null,
  "recorded_deltas": {
-  "d24h": 4812.0,
-  "d7d": 27360.0,
+  "d24h": 5089.0,
+  "d7d": 27266.0,
   "d30d": null
  },
  "pv_growth_series": [
@@ -1084,6 +1084,11 @@
    "at": "2026-12-05T19:15:19+09:00",
    "video_id": "T1d3GwCDG8w",
    "views": 559763.0
+  },
+  {
+   "at": "2026-12-05T22:27:37+09:00",
+   "video_id": "T1d3GwCDG8w",
+   "views": 560448.0
   }
  ],
  "pv_series_by_video": [
@@ -1960,6 +1965,10 @@
     {
      "at": "2026-12-05T19:15:19+09:00",
      "views": 559763.0
+    },
+    {
+     "at": "2026-12-05T22:27:37+09:00",
+     "views": 560448.0
     }
    ]
   }
@@ -1973,7 +1982,7 @@
     "ko": "에이언즈★아하",
     "en": "Aha"
    },
-   "peak_pv_views": 559763.0,
+   "peak_pv_views": 560448.0,
    "alltime_rank": 1
   },
   {
@@ -2006,11 +2015,11 @@
   "provisional": false,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 559763,
-  "lift_vs_game_baseline": 4.666,
-  "growth_rate_7d": 27360,
+  "absolute_views": 560448,
+  "lift_vs_game_baseline": 4.671,
+  "growth_rate_7d": 27266,
   "related_posts": [],
-  "last_updated": "2026-12-05T19:15:19+09:00",
+  "last_updated": "2026-12-05T22:27:37+09:00",
   "note": "current score does not include all-time records"
  }
 }
