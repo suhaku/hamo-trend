@@ -1,9 +1,58 @@
 {
  "status": "ok",
  "month": "2026-12",
- "generated_at": "2026-12-08T16:39:00+09:00",
+ "generated_at": "2026-12-08T19:24:22+09:00",
  "rule": "이번 달 공식 공개된 신규 캐릭터만 (복각·기존 캐릭터 제외)",
  "items": [
+  {
+   "id": "trickcal-6bff4f1fa3",
+   "game_id": "trickcal",
+   "game_name": "트릭컬 리바이브",
+   "name": {
+    "ko": "머피",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "머피"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2026-12-08",
+   "reveal_note": null,
+   "month_reason": "이달 공개",
+   "release_date": null,
+   "release_note": null,
+   "status": "revealed",
+   "illustration_url": "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjM5/MDAxNzk2NzEzMDIwNjg4.ivE4j60KnWqu5mccyl3LgyUd15W6gmJXy9NbmaKwc-wg.rtHFpX8fgPyE4MK9rUCSB3pJTK744z_5eu_FzhEyfMQg.GIF/3.gif",
+   "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjM5/MDAxNzk2NzEzMDIwNjg4.ivE4j60KnWqu5mccyl3LgyUd15W6gmJXy9NbmaKwc-wg.rtHFpX8fgPyE4MK9rUCSB3pJTK744z_5eu_FzhEyfMQg.GIF/3.gif",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "source_urls": [
+    "https://game.naver.com/lounge/trickcal/board/detail/8560498"
+   ],
+   "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8560498",
+   "source_label": null,
+   "pickup": {
+    "start": "2026-12-10",
+    "end": "2026-12-17",
+    "tz": null,
+    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8560498",
+    "source_label": "네이버 게임 라운지 공식 공지",
+    "api_source": null,
+    "source": "네이버 게임 라운지 공식 GM 공지",
+    "is_rerun": false,
+    "is_new": true
+   },
+   "verification": "auto_official_reveal: 공식 픽업 공지 신규 표기",
+   "is_new": true,
+   "last_updated": "2026-12-08T19:24:22+09:00",
+   "related_posts": [],
+   "x_top_post_url": null,
+   "x_status": "데이터 없음"
+  },
   {
    "id": "nte-9f6a7d5a4b",
    "game_id": "nte",
@@ -38,7 +87,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-08T16:39:00+09:00",
+   "last_updated": "2026-12-08T19:24:22+09:00",
    "related_posts": [
     {
      "title": "이환 폰즈 러시 오늘 시작 | 12월 14일까지 폰즈 2배, Exe 픽업은 23일까지",
@@ -84,7 +133,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-08T16:39:00+09:00",
+   "last_updated": "2026-12-08T19:24:22+09:00",
    "related_posts": [],
    "x_top_post_url": "https://x.com/NIKKE_kr/status/2126481209312330013",
    "x_status": "연동(일 1회)"
@@ -124,7 +173,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-08T16:39:00+09:00",
+   "last_updated": "2026-12-08T19:24:22+09:00",
    "related_posts": [],
    "x_top_post_url": "https://x.com/NIKKE_kr/status/2126964381984653349",
    "x_status": "연동(일 1회)"
@@ -174,7 +223,7 @@
    "source_url": "https://www.youtube.com/watch?v=hcwRWe0UyKI",
    "source_label": null,
    "pickup": {
-    "start": "2026-12-01 12:00:00",
+    "start": "2026-12-01 05:00:00",
     "end": "2026-12-22 15:00:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47618004",
@@ -186,11 +235,11 @@
    },
    "verification": "manual_verified_official_source",
    "is_new": true,
-   "last_updated": "2026-12-08T16:39:00+09:00",
+   "last_updated": "2026-12-08T19:24:22+09:00",
    "related_posts": [],
    "x_top_post_url": "https://x.com/honkaistarrail/status/2119626037415878919",
    "x_status": "연동(일 1회)"
   }
  ],
- "count": 4
+ "count": 5
 }
