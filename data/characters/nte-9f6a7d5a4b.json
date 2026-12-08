@@ -1,0 +1,166 @@
+{
+ "character_id": "nte-9f6a7d5a4b",
+ "game_id": "nte",
+ "name": {
+  "ko": "니샤",
+  "en": null,
+  "ja": null
+ },
+ "is_new": true,
+ "is_rerun": false,
+ "reveal_date": "2026-12-08",
+ "first_seen_at": "2026-12-08T13:28:26+09:00",
+ "last_seen_at": "2026-12-08T13:28:26+09:00",
+ "alltime_rank": 3,
+ "peak_pv_views": 1768.0,
+ "peak_lift": 0.719,
+ "peak_trends": null,
+ "recorded_deltas": {
+  "d24h": null,
+  "d7d": null,
+  "d30d": null
+ },
+ "pv_growth_series": [
+  {
+   "at": "2026-12-08T13:28:26+09:00",
+   "video_id": "t9OeVIBZtuI",
+   "views": 1768.0
+  }
+ ],
+ "pv_series_by_video": [
+  {
+   "video_id": "t9OeVIBZtuI",
+   "started_at": "2026-12-08T13:28:26+09:00",
+   "points": [
+    {
+     "at": "2026-12-08T13:28:26+09:00",
+     "views": 1768.0
+    }
+   ]
+  }
+ ],
+ "pv_series_note": "video_id가 바뀌면 새 시리즈. video_id=null은 video_id 기록 이전 스냅샷(다른 PV와 섞어 그리지 말 것).",
+ "trends_series": [],
+ "comparison_to_past_new_chars": [
+  {
+   "character_id": "nte-elim",
+   "name": {
+    "ko": "엘림",
+    "en": null
+   },
+   "peak_pv_views": 54675.0,
+   "alltime_rank": 1
+  },
+  {
+   "character_id": "nte-exe",
+   "name": {
+    "ko": "Exe",
+    "en": "Exe"
+   },
+   "peak_pv_views": 22057.0,
+   "alltime_rank": 2
+  },
+  {
+   "character_id": "nte-9f6a7d5a4b",
+   "name": {
+    "ko": "니샤",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": 1768.0,
+   "alltime_rank": 3
+  },
+  {
+   "character_id": "nte-char",
+   "name": {
+    "ko": "연결음이 흐르는 동안",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  },
+  {
+   "character_id": "nte-7a7f1be071",
+   "name": {
+    "ko": "연결음이 흐르는 동안",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  },
+  {
+   "character_id": "nte-b4a4bf2af6",
+   "name": {
+    "ko": "삼중 열쇠",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  },
+  {
+   "character_id": "nte-5f3dd532f3",
+   "name": {
+    "ko": "에코 열쇠",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  },
+  {
+   "character_id": "nte-a2145afe84",
+   "name": {
+    "ko": "달의 대척점",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  },
+  {
+   "character_id": "nte-2c95a60728",
+   "name": {
+    "ko": "해달별 열쇠",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  },
+  {
+   "character_id": "nte-5fcb365f69",
+   "name": {
+    "ko": "누구를 위하여 기도를 올리나",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  }
+ ],
+ "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
+ "current": {
+  "score": null,
+  "score_raw": 56.43,
+  "coverage": 0.5,
+  "reliability": 0.5,
+  "provisional": false,
+  "hold": true,
+  "hold_reason": "PV 게시 후 24시간 미만",
+  "absolute_views": 1768,
+  "lift_vs_game_baseline": 0.719,
+  "growth_rate_7d": null,
+  "related_posts": [
+   {
+    "title": "이환 폰즈 러시 오늘 시작 | 12월 14일까지 폰즈 2배, Exe 픽업은 23일까지",
+    "url": "https://news84034.tistory.com/86",
+    "published": "Mon, 7 Dec 2026 15:05:55 +0900"
+   }
+  ],
+  "last_updated": "2026-12-08T13:28:26+09:00",
+  "note": "current score does not include all-time records"
+ }
+}
