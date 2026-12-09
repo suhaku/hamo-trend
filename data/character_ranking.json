@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-09T10:41:13+09:00",
+ "generated_at": "2026-12-09T13:52:45+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -22,8 +22,8 @@
    "score": 100.0,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 571558,
-    "youtube_pv_lift": 4.734,
+    "youtube_pv_views": 571839,
+    "youtube_pv_lift": 4.736,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -41,9 +41,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 571558,
-   "growth_rate_7d": 24043,
-   "last_updated": "2026-12-09T10:41:13+09:00",
+   "absolute_views": 571839,
+   "growth_rate_7d": 23898,
+   "last_updated": "2026-12-09T13:52:45+09:00",
    "score_raw": 100.0,
    "coverage": 0.6667,
    "provisional": false,
@@ -65,7 +65,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 4.734,
+   "lift_vs_game_baseline": 4.736,
    "pv_video_id": "T1d3GwCDG8w",
    "related_posts": [],
    "x": {
@@ -78,6 +78,68 @@
    }
   },
   {
+   "character_id": "nte-9f6a7d5a4b",
+   "name": {
+    "ko": "니샤",
+    "en": null,
+    "ja": null
+   },
+   "game_id": "nte",
+   "hold": false,
+   "hold_reason": null,
+   "rank": 2,
+   "score": 76.18,
+   "reliability": 0.5,
+   "signals": {
+    "youtube_pv_views": 24316,
+    "youtube_pv_lift": 3.14,
+    "google_trends": null,
+    "google_trends_lift": null,
+    "x": null,
+    "community": null
+   },
+   "signals_status": {
+    "youtube_pv_views": "ok",
+    "google_trends": "미연동",
+    "x": "데이터 없음",
+    "community": "데이터 없음",
+    "likes_comments": "미연동"
+   },
+   "absolute_views": 24316,
+   "growth_rate_7d": null,
+   "last_updated": "2026-12-09T13:52:45+09:00",
+   "score_raw": 76.18,
+   "coverage": 0.5,
+   "provisional": true,
+   "used_weights": {
+    "youtube_pv": 1.0
+   },
+   "present_signals": [
+    "youtube_pv"
+   ],
+   "signal_scores_0_100": {
+    "youtube_pv": 76.18
+   },
+   "weights_config": {
+    "youtube_pv": 0.35,
+    "google_trends": 0.25,
+    "x": 0.2,
+    "community": 0.2
+   },
+   "lift_vs_game_baseline": 3.14,
+   "pv_video_id": "t9OeVIBZtuI",
+   "related_posts": [
+    {
+     "title": "이환 폰즈 러시 오늘 시작 | 12월 14일까지 폰즈 2배, Exe 픽업은 23일까지",
+     "url": "https://news84034.tistory.com/86",
+     "published": "Mon, 7 Dec 2026 15:05:55 +0900"
+    }
+   ],
+   "x": {
+    "status": "데이터 없음"
+   }
+  },
+  {
    "character_id": "nikke-e4a4529585",
    "name": {
     "ko": "브래디 : 산타 슈톨렌",
@@ -87,11 +149,11 @@
    "game_id": "nikke",
    "hold": false,
    "hold_reason": null,
-   "rank": 2,
+   "rank": 3,
    "score": 74.59,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 21673,
+    "youtube_pv_views": 21688,
     "youtube_pv_lift": 1.116,
     "google_trends": null,
     "google_trends_lift": null,
@@ -110,9 +172,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 21673,
+   "absolute_views": 21688,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-09T10:41:13+09:00",
+   "last_updated": "2026-12-09T13:52:45+09:00",
    "score_raw": 74.59,
    "coverage": 0.6667,
    "provisional": false,
@@ -156,11 +218,11 @@
    "game_id": "nikke",
    "hold": false,
    "hold_reason": null,
-   "rank": 3,
+   "rank": 4,
    "score": 73.65,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 19421,
+    "youtube_pv_views": 19441,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -179,9 +241,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 19421,
+   "absolute_views": 19441,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-09T10:41:13+09:00",
+   "last_updated": "2026-12-09T13:52:45+09:00",
    "score_raw": 73.65,
    "coverage": 0.6667,
    "provisional": false,
@@ -218,68 +280,6 @@
  ],
  "held": [
   {
-   "character_id": "nte-9f6a7d5a4b",
-   "name": {
-    "ko": "니샤",
-    "en": null,
-    "ja": null
-   },
-   "game_id": "nte",
-   "hold": true,
-   "hold_reason": "PV 게시 후 24시간 미만",
-   "rank": null,
-   "score": null,
-   "reliability": 0.5,
-   "signals": {
-    "youtube_pv_views": 22135,
-    "youtube_pv_lift": 2.861,
-    "google_trends": null,
-    "google_trends_lift": null,
-    "x": null,
-    "community": null
-   },
-   "signals_status": {
-    "youtube_pv_views": "ok",
-    "google_trends": "미연동",
-    "x": "데이터 없음",
-    "community": "데이터 없음",
-    "likes_comments": "미연동"
-   },
-   "absolute_views": 22135,
-   "growth_rate_7d": null,
-   "last_updated": "2026-12-09T10:41:13+09:00",
-   "score_raw": 75.47,
-   "coverage": 0.5,
-   "provisional": false,
-   "used_weights": {
-    "youtube_pv": 1.0
-   },
-   "present_signals": [
-    "youtube_pv"
-   ],
-   "signal_scores_0_100": {
-    "youtube_pv": 75.47
-   },
-   "weights_config": {
-    "youtube_pv": 0.35,
-    "google_trends": 0.25,
-    "x": 0.2,
-    "community": 0.2
-   },
-   "lift_vs_game_baseline": 2.861,
-   "pv_video_id": "t9OeVIBZtuI",
-   "related_posts": [
-    {
-     "title": "이환 폰즈 러시 오늘 시작 | 12월 14일까지 폰즈 2배, Exe 픽업은 23일까지",
-     "url": "https://news84034.tistory.com/86",
-     "published": "Mon, 7 Dec 2026 15:05:55 +0900"
-    }
-   ],
-   "x": {
-    "status": "데이터 없음"
-   }
-  },
-  {
    "character_id": "trickcal-6bff4f1fa3",
    "name": {
     "ko": "머피",
@@ -309,7 +309,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-09T10:41:13+09:00",
+   "last_updated": "2026-12-09T13:52:45+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -344,8 +344,8 @@
    "score": 100.0,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 571558,
-    "youtube_pv_lift": 4.734,
+    "youtube_pv_views": 571839,
+    "youtube_pv_lift": 4.736,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -363,9 +363,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 571558,
-   "growth_rate_7d": 24043,
-   "last_updated": "2026-12-09T10:41:13+09:00",
+   "absolute_views": 571839,
+   "growth_rate_7d": 23898,
+   "last_updated": "2026-12-09T13:52:45+09:00",
    "score_raw": 100.0,
    "coverage": 0.6667,
    "provisional": false,
@@ -387,7 +387,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 4.734,
+   "lift_vs_game_baseline": 4.736,
    "pv_video_id": "T1d3GwCDG8w",
    "related_posts": [],
    "x": {
@@ -409,11 +409,11 @@
    "game_id": "nikke",
    "hold": false,
    "hold_reason": null,
-   "rank": 2,
+   "rank": 3,
    "score": 74.59,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 21673,
+    "youtube_pv_views": 21688,
     "youtube_pv_lift": 1.116,
     "google_trends": null,
     "google_trends_lift": null,
@@ -432,9 +432,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 21673,
+   "absolute_views": 21688,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-09T10:41:13+09:00",
+   "last_updated": "2026-12-09T13:52:45+09:00",
    "score_raw": 74.59,
    "coverage": 0.6667,
    "provisional": false,
@@ -478,11 +478,11 @@
    "game_id": "nikke",
    "hold": false,
    "hold_reason": null,
-   "rank": 3,
+   "rank": 4,
    "score": 73.65,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 19421,
+    "youtube_pv_views": 19441,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -501,9 +501,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 19421,
+   "absolute_views": 19441,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-09T10:41:13+09:00",
+   "last_updated": "2026-12-09T13:52:45+09:00",
    "score_raw": 73.65,
    "coverage": 0.6667,
    "provisional": false,
@@ -545,14 +545,14 @@
     "ja": null
    },
    "game_id": "nte",
-   "hold": true,
-   "hold_reason": "PV 게시 후 24시간 미만",
-   "rank": null,
-   "score": null,
+   "hold": false,
+   "hold_reason": null,
+   "rank": 2,
+   "score": 76.18,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 22135,
-    "youtube_pv_lift": 2.861,
+    "youtube_pv_views": 24316,
+    "youtube_pv_lift": 3.14,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -565,12 +565,12 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 22135,
+   "absolute_views": 24316,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-09T10:41:13+09:00",
-   "score_raw": 75.47,
+   "last_updated": "2026-12-09T13:52:45+09:00",
+   "score_raw": 76.18,
    "coverage": 0.5,
-   "provisional": false,
+   "provisional": true,
    "used_weights": {
     "youtube_pv": 1.0
    },
@@ -578,7 +578,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 75.47
+    "youtube_pv": 76.18
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -586,7 +586,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 2.861,
+   "lift_vs_game_baseline": 3.14,
    "pv_video_id": "t9OeVIBZtuI",
    "related_posts": [
     {
@@ -629,7 +629,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-09T10:41:13+09:00",
+   "last_updated": "2026-12-09T13:52:45+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
