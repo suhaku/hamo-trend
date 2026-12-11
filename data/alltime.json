@@ -14,11 +14,11 @@
      "is_rerun": false,
      "reveal_date": "2026-10-30",
      "peak_pv_views": 577352.0,
-     "peak_lift": 4.77,
+     "peak_lift": 7.783,
      "peak_trends": null,
-     "recorded_delta_24h": 4165.0,
-     "recorded_delta_7d": 23377.0,
-     "recorded_delta_30d": 248148.0,
+     "recorded_delta_24h": 2427.0,
+     "recorded_delta_7d": 21470.0,
+     "recorded_delta_30d": 221482.0,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 1
     },
@@ -71,11 +71,11 @@
     "is_rerun": false,
     "reveal_date": "2026-10-30",
     "peak_pv_views": 577352.0,
-    "peak_lift": 4.77,
+    "peak_lift": 7.783,
     "peak_trends": null,
-    "recorded_delta_24h": 4165.0,
-    "recorded_delta_7d": 23377.0,
-    "recorded_delta_30d": 248148.0,
+    "recorded_delta_24h": 2427.0,
+    "recorded_delta_7d": 21470.0,
+    "recorded_delta_30d": 221482.0,
     "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
     "alltime_rank": 1
    },
@@ -647,11 +647,11 @@
      "is_new": true,
      "is_rerun": false,
      "reveal_date": "2026-12-02",
-     "peak_pv_views": 21934.0,
+     "peak_pv_views": 22006.0,
      "peak_lift": 1.207,
      "peak_trends": null,
-     "recorded_delta_24h": 202.0,
-     "recorded_delta_7d": 1721.0,
+     "recorded_delta_24h": 198.0,
+     "recorded_delta_7d": 1376.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 2
@@ -666,11 +666,11 @@
      "is_new": true,
      "is_rerun": false,
      "reveal_date": "2026-12-02",
-     "peak_pv_views": 20117.0,
+     "peak_pv_views": 20342.0,
      "peak_lift": 1.0,
      "peak_trends": null,
-     "recorded_delta_24h": 524.0,
-     "recorded_delta_7d": 3562.0,
+     "recorded_delta_24h": 547.0,
+     "recorded_delta_7d": 3146.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 3
@@ -893,6 +893,25 @@
    "game_id": "nte",
    "alltime_new_character_ranking": [
     {
+     "character_id": "nte-9f6a7d5a4b",
+     "name": {
+      "ko": "니샤",
+      "en": null,
+      "ja": null
+     },
+     "is_new": true,
+     "is_rerun": false,
+     "reveal_date": "2026-12-08",
+     "peak_pv_views": 57005.0,
+     "peak_lift": 21.052,
+     "peak_trends": null,
+     "recorded_delta_24h": 14375.0,
+     "recorded_delta_7d": null,
+     "recorded_delta_30d": null,
+     "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
+     "alltime_rank": 1
+    },
+    {
      "character_id": "nte-elim",
      "name": {
       "ko": "엘림",
@@ -906,25 +925,6 @@
      "peak_trends": null,
      "recorded_delta_24h": 0.0,
      "recorded_delta_7d": 77.0,
-     "recorded_delta_30d": null,
-     "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
-     "alltime_rank": 1
-    },
-    {
-     "character_id": "nte-9f6a7d5a4b",
-     "name": {
-      "ko": "니샤",
-      "en": null,
-      "ja": null
-     },
-     "is_new": true,
-     "is_rerun": false,
-     "reveal_date": "2026-12-08",
-     "peak_pv_views": 54606.0,
-     "peak_lift": 21.052,
-     "peak_trends": null,
-     "recorded_delta_24h": 25009.0,
-     "recorded_delta_7d": null,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 2
@@ -1082,19 +1082,20 @@
     }
    ],
    "alltime_top_character": {
-    "character_id": "nte-elim",
+    "character_id": "nte-9f6a7d5a4b",
     "name": {
-     "ko": "엘림",
-     "en": null
+     "ko": "니샤",
+     "en": null,
+     "ja": null
     },
     "is_new": true,
     "is_rerun": false,
-    "reveal_date": "2026-10-29",
-    "peak_pv_views": 54675.0,
-    "peak_lift": 18.12,
+    "reveal_date": "2026-12-08",
+    "peak_pv_views": 57005.0,
+    "peak_lift": 21.052,
     "peak_trends": null,
-    "recorded_delta_24h": 0.0,
-    "recorded_delta_7d": 77.0,
+    "recorded_delta_24h": 14375.0,
+    "recorded_delta_7d": null,
     "recorded_delta_30d": null,
     "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
     "alltime_rank": 1
