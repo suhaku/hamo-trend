@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-14T02:55:42+09:00",
+ "generated_at": "2026-12-14T17:02:39+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -23,7 +23,7 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 577352,
-    "youtube_pv_lift": 2.66,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -42,8 +42,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 577352,
-   "growth_rate_7d": 12556,
-   "last_updated": "2026-12-14T02:55:42+09:00",
+   "growth_rate_7d": 10892,
+   "last_updated": "2026-12-14T17:02:39+09:00",
    "score_raw": 100.0,
    "coverage": 0.6667,
    "provisional": false,
@@ -65,7 +65,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 2.66,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "T1d3GwCDG8w",
    "related_posts": [],
    "x": {
@@ -78,21 +78,20 @@
    }
   },
   {
-   "character_id": "nte-9f6a7d5a4b",
+   "character_id": "genshin-anastasia",
    "name": {
-    "ko": "니샤",
-    "en": null,
-    "ja": null
+    "ko": "아나스타샤",
+    "en": null
    },
-   "game_id": "nte",
+   "game_id": "genshin",
    "hold": false,
    "hold_reason": null,
    "rank": 2,
-   "score": 82.6,
+   "score": 87.44,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 57418,
-    "youtube_pv_lift": 5.178,
+    "youtube_pv_views": 109139,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -105,10 +104,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 57418,
+   "absolute_views": 109139,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-14T02:55:42+09:00",
-   "score_raw": 82.6,
+   "last_updated": "2026-12-14T17:02:39+09:00",
+   "score_raw": 87.44,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -118,7 +117,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 82.6
+    "youtube_pv": 87.44
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -126,9 +125,126 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 5.178,
-   "pv_video_id": "t9OeVIBZtuI",
+   "lift_vs_game_baseline": null,
+   "pv_video_id": "el9TQKswVfA",
    "related_posts": [],
+   "x": {
+    "status": "데이터 없음"
+   }
+  },
+  {
+   "character_id": "genshin-danika",
+   "name": {
+    "ko": "다니카",
+    "en": null
+   },
+   "game_id": "genshin",
+   "hold": false,
+   "hold_reason": null,
+   "rank": 3,
+   "score": 83.41,
+   "reliability": 0.5,
+   "signals": {
+    "youtube_pv_views": 63944,
+    "youtube_pv_lift": null,
+    "google_trends": null,
+    "google_trends_lift": null,
+    "x": null,
+    "community": null
+   },
+   "signals_status": {
+    "youtube_pv_views": "ok",
+    "google_trends": "미연동",
+    "x": "데이터 없음",
+    "community": "데이터 없음",
+    "likes_comments": "미연동"
+   },
+   "absolute_views": 63944,
+   "growth_rate_7d": null,
+   "last_updated": "2026-12-14T17:02:39+09:00",
+   "score_raw": 83.41,
+   "coverage": 0.5,
+   "provisional": true,
+   "used_weights": {
+    "youtube_pv": 1.0
+   },
+   "present_signals": [
+    "youtube_pv"
+   ],
+   "signal_scores_0_100": {
+    "youtube_pv": 83.41
+   },
+   "weights_config": {
+    "youtube_pv": 0.35,
+    "google_trends": 0.25,
+    "x": 0.2,
+    "community": 0.2
+   },
+   "lift_vs_game_baseline": null,
+   "pv_video_id": "qnK0sqz7P8E",
+   "related_posts": [],
+   "x": {
+    "status": "데이터 없음"
+   }
+  },
+  {
+   "character_id": "nte-9f6a7d5a4b",
+   "name": {
+    "ko": "니샤",
+    "en": null,
+    "ja": null
+   },
+   "game_id": "nte",
+   "hold": false,
+   "hold_reason": null,
+   "rank": 4,
+   "score": 82.62,
+   "reliability": 0.5,
+   "signals": {
+    "youtube_pv_views": 57527,
+    "youtube_pv_lift": 5.127,
+    "google_trends": null,
+    "google_trends_lift": null,
+    "x": null,
+    "community": null
+   },
+   "signals_status": {
+    "youtube_pv_views": "ok",
+    "google_trends": "미연동",
+    "x": "데이터 없음",
+    "community": "데이터 없음",
+    "likes_comments": "미연동"
+   },
+   "absolute_views": 57527,
+   "growth_rate_7d": null,
+   "last_updated": "2026-12-14T17:02:39+09:00",
+   "score_raw": 82.62,
+   "coverage": 0.5,
+   "provisional": true,
+   "used_weights": {
+    "youtube_pv": 1.0
+   },
+   "present_signals": [
+    "youtube_pv"
+   ],
+   "signal_scores_0_100": {
+    "youtube_pv": 82.62
+   },
+   "weights_config": {
+    "youtube_pv": 0.35,
+    "google_trends": 0.25,
+    "x": 0.2,
+    "community": 0.2
+   },
+   "lift_vs_game_baseline": 5.127,
+   "pv_video_id": "t9OeVIBZtuI",
+   "related_posts": [
+    {
+     "title": "이환 기상천외 카드 뒤집기 오늘 아침 6시 시작 | 12월 23일까지, 1.5 후반기 일정 정리",
+     "url": "https://news84034.tistory.com/95",
+     "published": "Thu, 10 Dec 2026 15:09:52 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -143,12 +259,12 @@
    "game_id": "nikke",
    "hold": false,
    "hold_reason": null,
-   "rank": 3,
-   "score": 74.69,
+   "rank": 5,
+   "score": 74.7,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 22307,
-    "youtube_pv_lift": 1.072,
+    "youtube_pv_views": 22359,
+    "youtube_pv_lift": 1.07,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -166,10 +282,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 22307,
-   "growth_rate_7d": 1047,
-   "last_updated": "2026-12-14T02:55:42+09:00",
-   "score_raw": 74.69,
+   "absolute_views": 22359,
+   "growth_rate_7d": 992,
+   "last_updated": "2026-12-14T17:02:39+09:00",
+   "score_raw": 74.7,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -181,7 +297,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 75.48,
+    "youtube_pv": 75.49,
     "x": 73.32
    },
    "weights_config": {
@@ -190,7 +306,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.072,
+   "lift_vs_game_baseline": 1.07,
    "pv_video_id": "wQQ5kS5sJik",
    "related_posts": [],
    "x": {
@@ -212,11 +328,11 @@
    "game_id": "nikke",
    "hold": false,
    "hold_reason": null,
-   "rank": 4,
-   "score": 73.94,
+   "rank": 6,
+   "score": 73.96,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 20817,
+    "youtube_pv_views": 20887,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -235,10 +351,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 20817,
-   "growth_rate_7d": 2409,
-   "last_updated": "2026-12-14T02:55:42+09:00",
-   "score_raw": 73.94,
+   "absolute_views": 20887,
+   "growth_rate_7d": 2222,
+   "last_updated": "2026-12-14T17:02:39+09:00",
+   "score_raw": 73.96,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -250,7 +366,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 74.95,
+    "youtube_pv": 74.98,
     "x": 72.18
    },
    "weights_config": {
@@ -303,7 +419,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-14T02:55:42+09:00",
+   "last_updated": "2026-12-14T17:02:39+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -353,7 +469,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-14T02:55:42+09:00",
+   "last_updated": "2026-12-14T17:02:39+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -389,7 +505,7 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 577352,
-    "youtube_pv_lift": 2.66,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -408,8 +524,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 577352,
-   "growth_rate_7d": 12556,
-   "last_updated": "2026-12-14T02:55:42+09:00",
+   "growth_rate_7d": 10892,
+   "last_updated": "2026-12-14T17:02:39+09:00",
    "score_raw": 100.0,
    "coverage": 0.6667,
    "provisional": false,
@@ -431,7 +547,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 2.66,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "T1d3GwCDG8w",
    "related_posts": [],
    "x": {
@@ -444,6 +560,116 @@
    }
   },
   {
+   "character_id": "genshin-danika",
+   "name": {
+    "ko": "다니카",
+    "en": null
+   },
+   "game_id": "genshin",
+   "hold": false,
+   "hold_reason": null,
+   "rank": 3,
+   "score": 83.41,
+   "reliability": 0.5,
+   "signals": {
+    "youtube_pv_views": 63944,
+    "youtube_pv_lift": null,
+    "google_trends": null,
+    "google_trends_lift": null,
+    "x": null,
+    "community": null
+   },
+   "signals_status": {
+    "youtube_pv_views": "ok",
+    "google_trends": "미연동",
+    "x": "데이터 없음",
+    "community": "데이터 없음",
+    "likes_comments": "미연동"
+   },
+   "absolute_views": 63944,
+   "growth_rate_7d": null,
+   "last_updated": "2026-12-14T17:02:39+09:00",
+   "score_raw": 83.41,
+   "coverage": 0.5,
+   "provisional": true,
+   "used_weights": {
+    "youtube_pv": 1.0
+   },
+   "present_signals": [
+    "youtube_pv"
+   ],
+   "signal_scores_0_100": {
+    "youtube_pv": 83.41
+   },
+   "weights_config": {
+    "youtube_pv": 0.35,
+    "google_trends": 0.25,
+    "x": 0.2,
+    "community": 0.2
+   },
+   "lift_vs_game_baseline": null,
+   "pv_video_id": "qnK0sqz7P8E",
+   "related_posts": [],
+   "x": {
+    "status": "데이터 없음"
+   }
+  },
+  {
+   "character_id": "genshin-anastasia",
+   "name": {
+    "ko": "아나스타샤",
+    "en": null
+   },
+   "game_id": "genshin",
+   "hold": false,
+   "hold_reason": null,
+   "rank": 2,
+   "score": 87.44,
+   "reliability": 0.5,
+   "signals": {
+    "youtube_pv_views": 109139,
+    "youtube_pv_lift": null,
+    "google_trends": null,
+    "google_trends_lift": null,
+    "x": null,
+    "community": null
+   },
+   "signals_status": {
+    "youtube_pv_views": "ok",
+    "google_trends": "미연동",
+    "x": "데이터 없음",
+    "community": "데이터 없음",
+    "likes_comments": "미연동"
+   },
+   "absolute_views": 109139,
+   "growth_rate_7d": null,
+   "last_updated": "2026-12-14T17:02:39+09:00",
+   "score_raw": 87.44,
+   "coverage": 0.5,
+   "provisional": true,
+   "used_weights": {
+    "youtube_pv": 1.0
+   },
+   "present_signals": [
+    "youtube_pv"
+   ],
+   "signal_scores_0_100": {
+    "youtube_pv": 87.44
+   },
+   "weights_config": {
+    "youtube_pv": 0.35,
+    "google_trends": 0.25,
+    "x": 0.2,
+    "community": 0.2
+   },
+   "lift_vs_game_baseline": null,
+   "pv_video_id": "el9TQKswVfA",
+   "related_posts": [],
+   "x": {
+    "status": "데이터 없음"
+   }
+  },
+  {
    "character_id": "nikke-e4a4529585",
    "name": {
     "ko": "브래디 : 산타 슈톨렌",
@@ -453,12 +679,12 @@
    "game_id": "nikke",
    "hold": false,
    "hold_reason": null,
-   "rank": 3,
-   "score": 74.69,
+   "rank": 5,
+   "score": 74.7,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 22307,
-    "youtube_pv_lift": 1.072,
+    "youtube_pv_views": 22359,
+    "youtube_pv_lift": 1.07,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -476,10 +702,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 22307,
-   "growth_rate_7d": 1047,
-   "last_updated": "2026-12-14T02:55:42+09:00",
-   "score_raw": 74.69,
+   "absolute_views": 22359,
+   "growth_rate_7d": 992,
+   "last_updated": "2026-12-14T17:02:39+09:00",
+   "score_raw": 74.7,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -491,7 +717,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 75.48,
+    "youtube_pv": 75.49,
     "x": 73.32
    },
    "weights_config": {
@@ -500,7 +726,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.072,
+   "lift_vs_game_baseline": 1.07,
    "pv_video_id": "wQQ5kS5sJik",
    "related_posts": [],
    "x": {
@@ -522,11 +748,11 @@
    "game_id": "nikke",
    "hold": false,
    "hold_reason": null,
-   "rank": 4,
-   "score": 73.94,
+   "rank": 6,
+   "score": 73.96,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 20817,
+    "youtube_pv_views": 20887,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -545,10 +771,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 20817,
-   "growth_rate_7d": 2409,
-   "last_updated": "2026-12-14T02:55:42+09:00",
-   "score_raw": 73.94,
+   "absolute_views": 20887,
+   "growth_rate_7d": 2222,
+   "last_updated": "2026-12-14T17:02:39+09:00",
+   "score_raw": 73.96,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -560,7 +786,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 74.95,
+    "youtube_pv": 74.98,
     "x": 72.18
    },
    "weights_config": {
@@ -591,12 +817,12 @@
    "game_id": "nte",
    "hold": false,
    "hold_reason": null,
-   "rank": 2,
-   "score": 82.6,
+   "rank": 4,
+   "score": 82.62,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 57418,
-    "youtube_pv_lift": 5.178,
+    "youtube_pv_views": 57527,
+    "youtube_pv_lift": 5.127,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -609,10 +835,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 57418,
+   "absolute_views": 57527,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-14T02:55:42+09:00",
-   "score_raw": 82.6,
+   "last_updated": "2026-12-14T17:02:39+09:00",
+   "score_raw": 82.62,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -622,7 +848,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 82.6
+    "youtube_pv": 82.62
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -630,9 +856,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 5.178,
+   "lift_vs_game_baseline": 5.127,
    "pv_video_id": "t9OeVIBZtuI",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "이환 기상천외 카드 뒤집기 오늘 아침 6시 시작 | 12월 23일까지, 1.5 후반기 일정 정리",
+     "url": "https://news84034.tistory.com/95",
+     "published": "Thu, 10 Dec 2026 15:09:52 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -667,7 +899,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-14T02:55:42+09:00",
+   "last_updated": "2026-12-14T17:02:39+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -717,7 +949,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-14T02:55:42+09:00",
+   "last_updated": "2026-12-14T17:02:39+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
