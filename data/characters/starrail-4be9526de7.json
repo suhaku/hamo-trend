@@ -10,7 +10,7 @@
  "is_rerun": false,
  "reveal_date": "2026-12-13",
  "first_seen_at": "2026-12-13T10:17:23+09:00",
- "last_seen_at": "2026-12-14T17:02:39+09:00",
+ "last_seen_at": "2026-12-15T15:46:57+09:00",
  "alltime_rank": null,
  "peak_pv_views": null,
  "peak_lift": null,
@@ -63,6 +63,26 @@
    },
    "peak_pv_views": null,
    "alltime_rank": null
+  },
+  {
+   "character_id": "starrail-a5c94dbe53",
+   "name": {
+    "ko": "개척자 • 종말",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  },
+  {
+   "character_id": "starrail-a7196f495a",
+   "name": {
+    "ko": "실향객",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
   }
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
@@ -78,7 +98,7 @@
   "lift_vs_game_baseline": null,
   "growth_rate_7d": null,
   "related_posts": [],
-  "last_updated": "2026-12-14T17:02:39+09:00",
+  "last_updated": "2026-12-15T15:46:57+09:00",
   "note": "current score does not include all-time records"
  }
 }
