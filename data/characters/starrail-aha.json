@@ -9,15 +9,15 @@
  "is_rerun": false,
  "reveal_date": "2026-10-30",
  "first_seen_at": "2026-11-10T00:24:08+09:00",
- "last_seen_at": "2026-12-16T13:26:05+09:00",
+ "last_seen_at": "2026-12-17T02:21:39+09:00",
  "alltime_rank": 1,
  "peak_pv_views": 577352.0,
  "peak_lift": 7.783,
  "peak_trends": null,
  "recorded_deltas": {
   "d24h": 0.0,
-  "d7d": 5794.0,
-  "d30d": 114162.0
+  "d7d": 4165.0,
+  "d30d": 109490.0
  },
  "pv_growth_series": [
   {
@@ -1294,6 +1294,11 @@
    "at": "2026-12-16T13:26:05+09:00",
    "video_id": "T1d3GwCDG8w",
    "views": 577352.0
+  },
+  {
+   "at": "2026-12-17T02:21:39+09:00",
+   "video_id": "T1d3GwCDG8w",
+   "views": 577352.0
   }
  ],
  "pv_series_by_video": [
@@ -2338,6 +2343,10 @@
     {
      "at": "2026-12-16T13:26:05+09:00",
      "views": 577352.0
+    },
+    {
+     "at": "2026-12-17T02:21:39+09:00",
+     "views": 577352.0
     }
    ]
   }
@@ -2353,6 +2362,16 @@
    },
    "peak_pv_views": 577352.0,
    "alltime_rank": 1
+  },
+  {
+   "character_id": "starrail-bcb225e9c4",
+   "name": {
+    "ko": "엘렌",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": 18900.0,
+   "alltime_rank": 2
   },
   {
    "character_id": "starrail-castorice",
@@ -2403,16 +2422,6 @@
    },
    "peak_pv_views": null,
    "alltime_rank": null
-  },
-  {
-   "character_id": "starrail-bcb225e9c4",
-   "name": {
-    "ko": "엘렌",
-    "en": null,
-    "ja": null
-   },
-   "peak_pv_views": null,
-   "alltime_rank": null
   }
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
@@ -2425,10 +2434,10 @@
   "hold": false,
   "hold_reason": null,
   "absolute_views": 577352,
-  "lift_vs_game_baseline": null,
-  "growth_rate_7d": 5794,
+  "lift_vs_game_baseline": 5.556,
+  "growth_rate_7d": 4165,
   "related_posts": [],
-  "last_updated": "2026-12-16T13:26:05+09:00",
+  "last_updated": "2026-12-17T02:21:39+09:00",
   "note": "current score does not include all-time records"
  }
 }

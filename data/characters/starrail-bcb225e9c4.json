@@ -10,18 +10,35 @@
  "is_rerun": false,
  "reveal_date": "2026-12-16",
  "first_seen_at": "2026-12-16T13:26:05+09:00",
- "last_seen_at": "2026-12-16T13:26:05+09:00",
- "alltime_rank": null,
- "peak_pv_views": null,
- "peak_lift": null,
+ "last_seen_at": "2026-12-17T02:21:39+09:00",
+ "alltime_rank": 2,
+ "peak_pv_views": 18900.0,
+ "peak_lift": 0.182,
  "peak_trends": null,
  "recorded_deltas": {
   "d24h": null,
   "d7d": null,
   "d30d": null
  },
- "pv_growth_series": [],
- "pv_series_by_video": [],
+ "pv_growth_series": [
+  {
+   "at": "2026-12-17T02:21:39+09:00",
+   "video_id": "rE0sntJ15Tw",
+   "views": 18900.0
+  }
+ ],
+ "pv_series_by_video": [
+  {
+   "video_id": "rE0sntJ15Tw",
+   "started_at": "2026-12-17T02:21:39+09:00",
+   "points": [
+    {
+     "at": "2026-12-17T02:21:39+09:00",
+     "views": 18900.0
+    }
+   ]
+  }
+ ],
  "pv_series_note": "video_id가 바뀌면 새 시리즈. video_id=null은 video_id 기록 이전 스냅샷(다른 PV와 섞어 그리지 말 것).",
  "trends_series": [],
  "comparison_to_past_new_chars": [
@@ -33,6 +50,16 @@
    },
    "peak_pv_views": 577352.0,
    "alltime_rank": 1
+  },
+  {
+   "character_id": "starrail-bcb225e9c4",
+   "name": {
+    "ko": "엘렌",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": 18900.0,
+   "alltime_rank": 2
   },
   {
    "character_id": "starrail-castorice",
@@ -83,29 +110,19 @@
    },
    "peak_pv_views": null,
    "alltime_rank": null
-  },
-  {
-   "character_id": "starrail-bcb225e9c4",
-   "name": {
-    "ko": "엘렌",
-    "en": null,
-    "ja": null
-   },
-   "peak_pv_views": null,
-   "alltime_rank": null
   }
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
   "score": null,
-  "score_raw": null,
-  "coverage": 0.0,
-  "reliability": 0.0,
+  "score_raw": 74.23,
+  "coverage": 0.5,
+  "reliability": 0.5,
   "provisional": false,
   "hold": true,
-  "hold_reason": "실측 신호 0<1",
-  "absolute_views": null,
-  "lift_vs_game_baseline": null,
+  "hold_reason": "PV 게시 후 24시간 미만",
+  "absolute_views": 18900,
+  "lift_vs_game_baseline": 0.182,
   "growth_rate_7d": null,
   "related_posts": [
    {
@@ -114,7 +131,7 @@
     "published": "Sat, 12 Dec 2026 15:08:03 +0900"
    }
   ],
-  "last_updated": "2026-12-16T13:26:05+09:00",
+  "last_updated": "2026-12-17T02:21:39+09:00",
   "note": "current score does not include all-time records"
  }
 }
