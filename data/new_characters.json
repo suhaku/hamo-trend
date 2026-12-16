@@ -711,8 +711,33 @@
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ"
    }
+  },
+  {
+   "id": "starrail-bcb225e9c4",
+   "game_id": "starrail",
+   "name": {
+    "ko": "엘렌",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "엘렌"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2026-12-16",
+   "status": "revealed",
+   "illustration_url": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/a1c7ff0ea84400e6f8bf64a21e99a8aa_5914904343105920875.jpg",
+   "source_urls": [
+    "https://www.hoyolab.com/article/47809826"
+   ],
+   "is_new": true,
+   "active": true,
+   "verification": "auto_official_reveal: HoYoLAB 공식 캐릭터 소개"
   }
  ],
- "last_updated": "2026-12-15T15:43:22+09:00",
+ "last_updated": "2026-12-16T13:22:09+09:00",
  "purged_this_run": []
 }

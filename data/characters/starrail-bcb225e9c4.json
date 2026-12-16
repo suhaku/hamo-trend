@@ -1,0 +1,120 @@
+{
+ "character_id": "starrail-bcb225e9c4",
+ "game_id": "starrail",
+ "name": {
+  "ko": "엘렌",
+  "en": null,
+  "ja": null
+ },
+ "is_new": true,
+ "is_rerun": false,
+ "reveal_date": "2026-12-16",
+ "first_seen_at": "2026-12-16T13:26:05+09:00",
+ "last_seen_at": "2026-12-16T13:26:05+09:00",
+ "alltime_rank": null,
+ "peak_pv_views": null,
+ "peak_lift": null,
+ "peak_trends": null,
+ "recorded_deltas": {
+  "d24h": null,
+  "d7d": null,
+  "d30d": null
+ },
+ "pv_growth_series": [],
+ "pv_series_by_video": [],
+ "pv_series_note": "video_id가 바뀌면 새 시리즈. video_id=null은 video_id 기록 이전 스냅샷(다른 PV와 섞어 그리지 말 것).",
+ "trends_series": [],
+ "comparison_to_past_new_chars": [
+  {
+   "character_id": "starrail-aha",
+   "name": {
+    "ko": "에이언즈★아하",
+    "en": "Aha"
+   },
+   "peak_pv_views": 577352.0,
+   "alltime_rank": 1
+  },
+  {
+   "character_id": "starrail-castorice",
+   "name": {
+    "ko": "카스토리스",
+    "en": "Castorice",
+    "ja": "キャストリス"
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  },
+  {
+   "character_id": "starrail-char",
+   "name": {
+    "ko": "고요히 빛나는 불티",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  },
+  {
+   "character_id": "starrail-4be9526de7",
+   "name": {
+    "ko": "반디 • 끝빛",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  },
+  {
+   "character_id": "starrail-a5c94dbe53",
+   "name": {
+    "ko": "개척자 • 종말",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  },
+  {
+   "character_id": "starrail-a7196f495a",
+   "name": {
+    "ko": "실향객",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  },
+  {
+   "character_id": "starrail-bcb225e9c4",
+   "name": {
+    "ko": "엘렌",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
+  }
+ ],
+ "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
+ "current": {
+  "score": null,
+  "score_raw": null,
+  "coverage": 0.0,
+  "reliability": 0.0,
+  "provisional": false,
+  "hold": true,
+  "hold_reason": "실측 신호 0<1",
+  "absolute_views": null,
+  "lift_vs_game_baseline": null,
+  "growth_rate_7d": null,
+  "related_posts": [
+   {
+    "title": "스타레일 4.8 방송 정리 | 엘렌&middot;요한음 12월 23일, 요한음은 로그인하면 무료",
+    "url": "https://news84034.tistory.com/99",
+    "published": "Sat, 12 Dec 2026 15:08:03 +0900"
+   }
+  ],
+  "last_updated": "2026-12-16T13:26:05+09:00",
+  "note": "current score does not include all-time records"
+ }
+}
