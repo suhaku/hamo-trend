@@ -10,7 +10,7 @@
  "is_rerun": false,
  "reveal_date": "2026-12-15",
  "first_seen_at": "2026-12-15T15:46:57+09:00",
- "last_seen_at": "2026-12-17T09:13:47+09:00",
+ "last_seen_at": "2026-12-17T15:01:21+09:00",
  "alltime_rank": null,
  "peak_pv_views": null,
  "peak_lift": null,
@@ -50,8 +50,18 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 19518.0,
+   "peak_pv_views": 20004.0,
    "alltime_rank": 2
+  },
+  {
+   "character_id": "starrail-5d50328471",
+   "name": {
+    "ko": "아스트라 야오",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": 3750.0,
+   "alltime_rank": 3
   },
   {
    "character_id": "starrail-castorice",
@@ -106,18 +116,18 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 0.0,
-  "score_raw": 0.0,
-  "coverage": 0.5,
-  "reliability": 0.5,
-  "provisional": true,
-  "hold": false,
-  "hold_reason": null,
+  "score": null,
+  "score_raw": null,
+  "coverage": 0.0,
+  "reliability": 0.0,
+  "provisional": false,
+  "hold": true,
+  "hold_reason": "실측 신호 0<1",
   "absolute_views": null,
   "lift_vs_game_baseline": null,
   "growth_rate_7d": null,
   "related_posts": [],
-  "last_updated": "2026-12-17T09:13:47+09:00",
+  "last_updated": "2026-12-17T15:01:21+09:00",
   "note": "current score does not include all-time records"
  }
 }

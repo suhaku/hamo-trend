@@ -116,7 +116,7 @@
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg"
    },
    "pickup": {
-    "start": "2026-12-13 23:00:00",
+    "start": "2026-12-14 05:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -179,7 +179,7 @@
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg"
    },
    "pickup": {
-    "start": "2026-12-13 23:00:00",
+    "start": "2026-12-14 05:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -709,7 +709,7 @@
     "url": "https://www.youtube.com/shorts/nMOGop8uZVM",
     "thumb": "https://i.ytimg.com/vi/nMOGop8uZVM/hqdefault.jpg",
     "published": "2026-12-15T12:00:15+09:00",
-    "views": 35002,
+    "views": 35314,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ"
    }
@@ -745,12 +745,48 @@
     "url": "https://www.youtube.com/shorts/rE0sntJ15Tw",
     "thumb": "https://i.ytimg.com/vi/rE0sntJ15Tw/hqdefault.jpg",
     "published": "2026-12-16T12:00:00+09:00",
-    "views": 19518,
+    "views": 20004,
+    "channel_region": "Global",
+    "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
+   }
+  },
+  {
+   "id": "starrail-5d50328471",
+   "game_id": "starrail",
+   "name": {
+    "ko": "아스트라 야오",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "아스트라 야오"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2026-12-17",
+   "status": "revealed",
+   "illustration_url": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
+   "source_urls": [
+    "https://www.youtube.com/shorts/UIMRgRR0Uls",
+    "https://www.hoyolab.com/article/47838044"
+   ],
+   "is_new": true,
+   "active": true,
+   "verification": "auto_official_reveal: HoYoLAB 공식 캐릭터 소개, 공식 유튜브 캐릭터 공개 영상",
+   "pv_cache": {
+    "id": "UIMRgRR0Uls",
+    "title": "캐릭터 프리뷰 | 아스트라 야오",
+    "url": "https://www.youtube.com/shorts/UIMRgRR0Uls",
+    "thumb": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
+    "published": "2026-12-17T12:00:11+09:00",
+    "views": 3750,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
    }
   }
  ],
- "last_updated": "2026-12-17T09:09:36+09:00",
+ "last_updated": "2026-12-17T14:57:45+09:00",
  "purged_this_run": []
 }

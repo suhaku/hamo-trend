@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-17T09:09:36+09:00",
+ "generated_at": "2026-12-17T14:57:45+09:00",
  "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
  "top": {
   "character_id": "genshin-danika",
@@ -15,7 +15,7 @@
   "growth_window": "24h",
   "absolute_views": 58361,
   "hold": false,
-  "last_updated": "2026-12-17T09:09:36+09:00",
+  "last_updated": "2026-12-17T14:57:45+09:00",
   "rank": 1
  },
  "ranking": [
@@ -32,8 +32,25 @@
    "growth_window": "24h",
    "absolute_views": 58361,
    "hold": false,
-   "last_updated": "2026-12-17T09:09:36+09:00",
+   "last_updated": "2026-12-17T14:57:45+09:00",
    "rank": 1
+  },
+  {
+   "character_id": "endfield-08acc7f607",
+   "name": {
+    "ko": "미미노",
+    "en": null,
+    "ja": null
+   },
+   "game_id": "endfield",
+   "delta_24h": 25643,
+   "delta_7d": null,
+   "growth_metric": 25643,
+   "growth_window": "24h",
+   "absolute_views": 35314,
+   "hold": false,
+   "last_updated": "2026-12-17T14:57:45+09:00",
+   "rank": 2
   },
   {
    "character_id": "nte-9f6a7d5a4b",
@@ -44,29 +61,12 @@
    },
    "game_id": "nte",
    "delta_24h": 374,
-   "delta_7d": 28497,
-   "growth_metric": 28497,
+   "delta_7d": 15464,
+   "growth_metric": 15464,
    "growth_window": "7d",
    "absolute_views": 58094,
    "hold": false,
-   "last_updated": "2026-12-17T09:09:36+09:00",
-   "rank": 2
-  },
-  {
-   "character_id": "endfield-08acc7f607",
-   "name": {
-    "ko": "미미노",
-    "en": null,
-    "ja": null
-   },
-   "game_id": "endfield",
-   "delta_24h": 25331,
-   "delta_7d": null,
-   "growth_metric": 25331,
-   "growth_window": "24h",
-   "absolute_views": 35002,
-   "hold": false,
-   "last_updated": "2026-12-17T09:09:36+09:00",
+   "last_updated": "2026-12-17T14:57:45+09:00",
    "rank": 3
   },
   {
@@ -82,7 +82,7 @@
    "growth_window": "24h",
    "absolute_views": 13224,
    "hold": false,
-   "last_updated": "2026-12-17T09:09:36+09:00",
+   "last_updated": "2026-12-17T14:57:45+09:00",
    "rank": 4
   },
   {
@@ -93,12 +93,12 @@
    },
    "game_id": "starrail",
    "delta_24h": 0,
-   "delta_7d": 4165,
-   "growth_metric": 4165,
+   "delta_7d": 2427,
+   "growth_metric": 2427,
    "growth_window": "7d",
    "absolute_views": 577352,
    "hold": false,
-   "last_updated": "2026-12-17T09:09:36+09:00",
+   "last_updated": "2026-12-17T14:57:45+09:00",
    "rank": 5
   },
   {
@@ -110,12 +110,12 @@
    },
    "game_id": "nikke",
    "delta_24h": 200,
-   "delta_7d": 1599,
-   "growth_metric": 1599,
+   "delta_7d": 1397,
+   "growth_metric": 1397,
    "growth_window": "7d",
    "absolute_views": 21192,
    "hold": false,
-   "last_updated": "2026-12-17T09:09:36+09:00",
+   "last_updated": "2026-12-17T14:57:45+09:00",
    "rank": 6
   },
   {
@@ -127,12 +127,12 @@
    },
    "game_id": "nikke",
    "delta_24h": 108,
-   "delta_7d": 803,
-   "growth_metric": 803,
+   "delta_7d": 727,
+   "growth_metric": 727,
    "growth_window": "7d",
    "absolute_views": 22535,
    "hold": false,
-   "last_updated": "2026-12-17T09:09:36+09:00",
+   "last_updated": "2026-12-17T14:57:45+09:00",
    "rank": 7
   }
  ]
