@@ -10,7 +10,7 @@
  "is_rerun": false,
  "reveal_date": "2026-12-08",
  "first_seen_at": "2026-12-08T13:28:26+09:00",
- "last_seen_at": "2026-12-17T22:17:04+09:00",
+ "last_seen_at": "2026-12-18T04:49:33+09:00",
  "alltime_rank": 1,
  "peak_pv_views": 58094.0,
  "peak_lift": 21.052,
@@ -145,6 +145,11 @@
    "at": "2026-12-17T22:17:04+09:00",
    "video_id": "DtDmeDVSBdc",
    "views": 11508.0
+  },
+  {
+   "at": "2026-12-18T04:49:33+09:00",
+   "video_id": "DtDmeDVSBdc",
+   "views": 13896.0
   }
  ],
  "pv_series_by_video": [
@@ -257,6 +262,10 @@
     {
      "at": "2026-12-17T22:17:04+09:00",
      "views": 11508.0
+    },
+    {
+     "at": "2026-12-18T04:49:33+09:00",
+     "views": 13896.0
     }
    ]
   }
@@ -375,17 +384,23 @@
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
   "score": null,
-  "score_raw": 70.49,
+  "score_raw": 71.91,
   "coverage": 0.5,
   "reliability": 0.5,
   "provisional": false,
   "hold": true,
   "hold_reason": "PV 게시 후 24시간 미만",
-  "absolute_views": 11508,
-  "lift_vs_game_baseline": 14.716,
+  "absolute_views": 13896,
+  "lift_vs_game_baseline": 9.647,
   "growth_rate_7d": null,
-  "related_posts": [],
-  "last_updated": "2026-12-17T22:17:04+09:00",
+  "related_posts": [
+   {
+    "title": "이환 기상천외 카드 뒤집기 오늘 아침 6시 시작 | 12월 23일까지, 1.5 후반기 일정 정리",
+    "url": "https://news84034.tistory.com/95",
+    "published": "Thu, 10 Dec 2026 15:09:52 +0900"
+   }
+  ],
+  "last_updated": "2026-12-18T04:49:33+09:00",
   "note": "current score does not include all-time records"
  }
 }
