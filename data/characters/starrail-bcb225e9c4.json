@@ -10,11 +10,11 @@
  "is_rerun": false,
  "reveal_date": "2026-12-16",
  "first_seen_at": "2026-12-16T13:26:05+09:00",
- "last_seen_at": "2026-12-17T02:21:39+09:00",
+ "last_seen_at": "2026-12-17T09:13:47+09:00",
  "alltime_rank": 2,
- "peak_pv_views": 18900.0,
- "peak_lift": 0.182,
- "peak_trends": null,
+ "peak_pv_views": 19518.0,
+ "peak_lift": 0.187,
+ "peak_trends": 51.0,
  "recorded_deltas": {
   "d24h": null,
   "d7d": null,
@@ -25,6 +25,11 @@
    "at": "2026-12-17T02:21:39+09:00",
    "video_id": "rE0sntJ15Tw",
    "views": 18900.0
+  },
+  {
+   "at": "2026-12-17T09:13:47+09:00",
+   "video_id": "rE0sntJ15Tw",
+   "views": 19518.0
   }
  ],
  "pv_series_by_video": [
@@ -35,12 +40,25 @@
     {
      "at": "2026-12-17T02:21:39+09:00",
      "views": 18900.0
+    },
+    {
+     "at": "2026-12-17T09:13:47+09:00",
+     "views": 19518.0
     }
    ]
   }
  ],
  "pv_series_note": "video_id가 바뀌면 새 시리즈. video_id=null은 video_id 기록 이전 스냅샷(다른 PV와 섞어 그리지 말 것).",
- "trends_series": [],
+ "trends_series": [
+  {
+   "at": "2026-12-17T09:13:47+09:00",
+   "value": 51.0
+  },
+  {
+   "at": "2026-12-17T09:13:47+09:00",
+   "value": 51.0
+  }
+ ],
  "comparison_to_past_new_chars": [
   {
    "character_id": "starrail-aha",
@@ -58,7 +76,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 18900.0,
+   "peak_pv_views": 19518.0,
    "alltime_rank": 2
   },
   {
@@ -115,14 +133,14 @@
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
   "score": null,
-  "score_raw": 74.23,
-  "coverage": 0.5,
-  "reliability": 0.5,
+  "score_raw": 85.11,
+  "coverage": 1.0,
+  "reliability": 1.0,
   "provisional": false,
   "hold": true,
   "hold_reason": "PV 게시 후 24시간 미만",
-  "absolute_views": 18900,
-  "lift_vs_game_baseline": 0.182,
+  "absolute_views": 19518,
+  "lift_vs_game_baseline": 0.187,
   "growth_rate_7d": null,
   "related_posts": [
    {
@@ -131,7 +149,7 @@
     "published": "Sat, 12 Dec 2026 15:08:03 +0900"
    }
   ],
-  "last_updated": "2026-12-17T02:21:39+09:00",
+  "last_updated": "2026-12-17T09:13:47+09:00",
   "note": "current score does not include all-time records"
  }
 }

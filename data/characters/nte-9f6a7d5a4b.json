@@ -10,14 +10,14 @@
  "is_rerun": false,
  "reveal_date": "2026-12-08",
  "first_seen_at": "2026-12-08T13:28:26+09:00",
- "last_seen_at": "2026-12-17T02:21:39+09:00",
+ "last_seen_at": "2026-12-17T09:13:47+09:00",
  "alltime_rank": 1,
- "peak_pv_views": 58058.0,
+ "peak_pv_views": 58094.0,
  "peak_lift": 21.052,
- "peak_trends": null,
+ "peak_trends": 41.857142857142854,
  "recorded_deltas": {
-  "d24h": 338.0,
-  "d7d": 28461.0,
+  "d24h": 374.0,
+  "d7d": 28497.0,
   "d30d": null
  },
  "pv_growth_series": [
@@ -130,6 +130,11 @@
    "at": "2026-12-17T02:21:39+09:00",
    "video_id": "t9OeVIBZtuI",
    "views": 58058.0
+  },
+  {
+   "at": "2026-12-17T09:13:47+09:00",
+   "video_id": "t9OeVIBZtuI",
+   "views": 58094.0
   }
  ],
  "pv_series_by_video": [
@@ -224,12 +229,25 @@
     {
      "at": "2026-12-17T02:21:39+09:00",
      "views": 58058.0
+    },
+    {
+     "at": "2026-12-17T09:13:47+09:00",
+     "views": 58094.0
     }
    ]
   }
  ],
  "pv_series_note": "video_id가 바뀌면 새 시리즈. video_id=null은 video_id 기록 이전 스냅샷(다른 PV와 섞어 그리지 말 것).",
- "trends_series": [],
+ "trends_series": [
+  {
+   "at": "2026-12-17T09:13:47+09:00",
+   "value": 41.857142857142854
+  },
+  {
+   "at": "2026-12-17T09:13:47+09:00",
+   "value": 41.857142857142854
+  }
+ ],
  "comparison_to_past_new_chars": [
   {
    "character_id": "nte-9f6a7d5a4b",
@@ -238,7 +256,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 58058.0,
+   "peak_pv_views": 58094.0,
    "alltime_rank": 1
   },
   {
@@ -332,16 +350,16 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 82.69,
-  "score_raw": 82.69,
-  "coverage": 0.5,
-  "reliability": 0.5,
-  "provisional": true,
+  "score": 87.87,
+  "score_raw": 87.87,
+  "coverage": 1.0,
+  "reliability": 1.0,
+  "provisional": false,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 58058,
-  "lift_vs_game_baseline": 4.878,
-  "growth_rate_7d": 28461,
+  "absolute_views": 58094,
+  "lift_vs_game_baseline": 4.857,
+  "growth_rate_7d": 28497,
   "related_posts": [
    {
     "title": "이환 기상천외 카드 뒤집기 오늘 아침 6시 시작 | 12월 23일까지, 1.5 후반기 일정 정리",
@@ -349,7 +367,7 @@
     "published": "Thu, 10 Dec 2026 15:09:52 +0900"
    }
   ],
-  "last_updated": "2026-12-17T02:21:39+09:00",
+  "last_updated": "2026-12-17T09:13:47+09:00",
   "note": "current score does not include all-time records"
  }
 }

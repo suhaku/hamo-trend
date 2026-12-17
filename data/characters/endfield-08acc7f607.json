@@ -10,13 +10,13 @@
  "is_rerun": false,
  "reveal_date": "2026-12-15",
  "first_seen_at": "2026-12-15T15:46:57+09:00",
- "last_seen_at": "2026-12-17T02:21:39+09:00",
+ "last_seen_at": "2026-12-17T09:13:47+09:00",
  "alltime_rank": 3,
- "peak_pv_views": 34531.0,
- "peak_lift": 0.997,
- "peak_trends": null,
+ "peak_pv_views": 35002.0,
+ "peak_lift": 0.999,
+ "peak_trends": 20.428571428571427,
  "recorded_deltas": {
-  "d24h": 24860.0,
+  "d24h": 25331.0,
   "d7d": null,
   "d30d": null
  },
@@ -35,6 +35,11 @@
    "at": "2026-12-17T02:21:39+09:00",
    "video_id": "nMOGop8uZVM",
    "views": 34531.0
+  },
+  {
+   "at": "2026-12-17T09:13:47+09:00",
+   "video_id": "nMOGop8uZVM",
+   "views": 35002.0
   }
  ],
  "pv_series_by_video": [
@@ -53,12 +58,25 @@
     {
      "at": "2026-12-17T02:21:39+09:00",
      "views": 34531.0
+    },
+    {
+     "at": "2026-12-17T09:13:47+09:00",
+     "views": 35002.0
     }
    ]
   }
  ],
  "pv_series_note": "video_id가 바뀌면 새 시리즈. video_id=null은 video_id 기록 이전 스냅샷(다른 PV와 섞어 그리지 말 것).",
- "trends_series": [],
+ "trends_series": [
+  {
+   "at": "2026-12-17T09:13:47+09:00",
+   "value": 20.428571428571427
+  },
+  {
+   "at": "2026-12-17T09:13:47+09:00",
+   "value": 20.428571428571427
+  }
+ ],
  "comparison_to_past_new_chars": [
   {
    "character_id": "endfield-642fd4bcd2",
@@ -86,7 +104,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 34531.0,
+   "peak_pv_views": 35002.0,
    "alltime_rank": 3
   },
   {
@@ -102,18 +120,18 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 78.77,
-  "score_raw": 78.77,
-  "coverage": 0.5,
-  "reliability": 0.5,
-  "provisional": true,
+  "score": 78.32,
+  "score_raw": 78.32,
+  "coverage": 1.0,
+  "reliability": 1.0,
+  "provisional": false,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 34531,
-  "lift_vs_game_baseline": 0.997,
+  "absolute_views": 35002,
+  "lift_vs_game_baseline": 0.999,
   "growth_rate_7d": null,
   "related_posts": [],
-  "last_updated": "2026-12-17T02:21:39+09:00",
+  "last_updated": "2026-12-17T09:13:47+09:00",
   "note": "current score does not include all-time records"
  }
 }
