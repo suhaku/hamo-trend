@@ -1,24 +1,42 @@
 {
  "status": "ok",
- "generated_at": "2026-12-18T18:41:47+09:00",
+ "generated_at": "2026-12-19T02:44:12+09:00",
  "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
  "top": {
-  "character_id": "genshin-danika",
+  "character_id": "nte-9f6a7d5a4b",
   "name": {
-   "ko": "다니카",
-   "en": null
+   "ko": "니샤",
+   "en": null,
+   "ja": null
   },
-  "game_id": "genshin",
-  "delta_24h": 6313,
+  "game_id": "nte",
+  "delta_24h": 14398,
   "delta_7d": null,
-  "growth_metric": 6313,
+  "growth_metric": 14398,
   "growth_window": "24h",
-  "absolute_views": 64674,
+  "absolute_views": 25906,
   "hold": false,
-  "last_updated": "2026-12-18T18:41:47+09:00",
+  "last_updated": "2026-12-19T02:44:12+09:00",
   "rank": 1
  },
  "ranking": [
+  {
+   "character_id": "nte-9f6a7d5a4b",
+   "name": {
+    "ko": "니샤",
+    "en": null,
+    "ja": null
+   },
+   "game_id": "nte",
+   "delta_24h": 14398,
+   "delta_7d": null,
+   "growth_metric": 14398,
+   "growth_window": "24h",
+   "absolute_views": 25906,
+   "hold": false,
+   "last_updated": "2026-12-19T02:44:12+09:00",
+   "rank": 1
+  },
   {
    "character_id": "genshin-danika",
    "name": {
@@ -26,14 +44,14 @@
     "en": null
    },
    "game_id": "genshin",
-   "delta_24h": 6313,
+   "delta_24h": 6678,
    "delta_7d": null,
-   "growth_metric": 6313,
+   "growth_metric": 6678,
    "growth_window": "24h",
-   "absolute_views": 64674,
+   "absolute_views": 67280,
    "hold": false,
-   "last_updated": "2026-12-18T18:41:47+09:00",
-   "rank": 1
+   "last_updated": "2026-12-19T02:44:12+09:00",
+   "rank": 2
   },
   {
    "character_id": "starrail-5d50328471",
@@ -43,14 +61,14 @@
     "ja": null
    },
    "game_id": "starrail",
-   "delta_24h": 5904,
+   "delta_24h": 2991,
    "delta_7d": null,
-   "growth_metric": 5904,
+   "growth_metric": 2991,
    "growth_window": "24h",
-   "absolute_views": 9654,
+   "absolute_views": 10072,
    "hold": false,
-   "last_updated": "2026-12-18T18:41:47+09:00",
-   "rank": 2
+   "last_updated": "2026-12-19T02:44:12+09:00",
+   "rank": 3
   },
   {
    "character_id": "genshin-anastasia",
@@ -59,14 +77,14 @@
     "en": null
    },
    "game_id": "genshin",
-   "delta_24h": 1580,
+   "delta_24h": 1235,
    "delta_7d": null,
-   "growth_metric": 1580,
+   "growth_metric": 1235,
    "growth_window": "24h",
-   "absolute_views": 14804,
+   "absolute_views": 15252,
    "hold": false,
-   "last_updated": "2026-12-18T18:41:47+09:00",
-   "rank": 3
+   "last_updated": "2026-12-19T02:44:12+09:00",
+   "rank": 4
   },
   {
    "character_id": "starrail-bcb225e9c4",
@@ -76,14 +94,14 @@
     "ja": null
    },
    "game_id": "starrail",
-   "delta_24h": 1317,
+   "delta_24h": 1090,
    "delta_7d": null,
-   "growth_metric": 1317,
+   "growth_metric": 1090,
    "growth_window": "24h",
-   "absolute_views": 21321,
+   "absolute_views": 21646,
    "hold": false,
-   "last_updated": "2026-12-18T18:41:47+09:00",
-   "rank": 4
+   "last_updated": "2026-12-19T02:44:12+09:00",
+   "rank": 5
   },
   {
    "character_id": "nikke-5bca381411",
@@ -93,14 +111,14 @@
     "ja": null
    },
    "game_id": "nikke",
-   "delta_24h": 128,
-   "delta_7d": 1203,
-   "growth_metric": 1203,
+   "delta_24h": 77,
+   "delta_7d": 991,
+   "growth_metric": 991,
    "growth_window": "7d",
-   "absolute_views": 21320,
+   "absolute_views": 21333,
    "hold": false,
-   "last_updated": "2026-12-18T18:41:47+09:00",
-   "rank": 5
+   "last_updated": "2026-12-19T02:44:12+09:00",
+   "rank": 6
   },
   {
    "character_id": "endfield-08acc7f607",
@@ -110,14 +128,14 @@
     "ja": null
    },
    "game_id": "endfield",
-   "delta_24h": 832,
+   "delta_24h": 734,
    "delta_7d": null,
-   "growth_metric": 832,
+   "growth_metric": 734,
    "growth_window": "24h",
-   "absolute_views": 36146,
+   "absolute_views": 36296,
    "hold": false,
-   "last_updated": "2026-12-18T18:41:47+09:00",
-   "rank": 6
+   "last_updated": "2026-12-19T02:44:12+09:00",
+   "rank": 7
   },
   {
    "character_id": "nikke-e4a4529585",
@@ -127,14 +145,14 @@
     "ja": null
    },
    "game_id": "nikke",
-   "delta_24h": 50,
-   "delta_7d": 651,
-   "growth_metric": 651,
+   "delta_24h": 42,
+   "delta_7d": 595,
+   "growth_metric": 595,
    "growth_window": "7d",
-   "absolute_views": 22585,
+   "absolute_views": 22601,
    "hold": false,
-   "last_updated": "2026-12-18T18:41:47+09:00",
-   "rank": 7
+   "last_updated": "2026-12-19T02:44:12+09:00",
+   "rank": 8
   },
   {
    "character_id": "starrail-aha",
@@ -149,8 +167,8 @@
    "growth_window": "7d",
    "absolute_views": 577352,
    "hold": false,
-   "last_updated": "2026-12-18T18:41:47+09:00",
-   "rank": 8
+   "last_updated": "2026-12-19T02:44:12+09:00",
+   "rank": 9
   }
  ]
 }
