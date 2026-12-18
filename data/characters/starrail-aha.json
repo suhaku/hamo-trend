@@ -9,15 +9,15 @@
  "is_rerun": false,
  "reveal_date": "2026-10-30",
  "first_seen_at": "2026-11-10T00:24:08+09:00",
- "last_seen_at": "2026-12-18T04:49:33+09:00",
+ "last_seen_at": "2026-12-18T09:43:19+09:00",
  "alltime_rank": 1,
  "peak_pv_views": 577352.0,
  "peak_lift": 28.862,
- "peak_trends": null,
+ "peak_trends": 0.7142857142857143,
  "recorded_deltas": {
   "d24h": 0.0,
-  "d7d": 2427.0,
-  "d30d": 102261.0
+  "d7d": 0.0,
+  "d30d": 101867.0
  },
  "pv_growth_series": [
   {
@@ -1319,6 +1319,11 @@
    "at": "2026-12-18T04:49:33+09:00",
    "video_id": "T1d3GwCDG8w",
    "views": 577352.0
+  },
+  {
+   "at": "2026-12-18T09:43:19+09:00",
+   "video_id": "T1d3GwCDG8w",
+   "views": 577352.0
   }
  ],
  "pv_series_by_video": [
@@ -2383,12 +2388,25 @@
     {
      "at": "2026-12-18T04:49:33+09:00",
      "views": 577352.0
+    },
+    {
+     "at": "2026-12-18T09:43:19+09:00",
+     "views": 577352.0
     }
    ]
   }
  ],
  "pv_series_note": "video_id가 바뀌면 새 시리즈. video_id=null은 video_id 기록 이전 스냅샷(다른 PV와 섞어 그리지 말 것).",
- "trends_series": [],
+ "trends_series": [
+  {
+   "at": "2026-12-18T09:43:19+09:00",
+   "value": 0.7142857142857143
+  },
+  {
+   "at": "2026-12-18T09:43:19+09:00",
+   "value": 0.7142857142857143
+  }
+ ],
  "comparison_to_past_new_chars": [
   {
    "character_id": "starrail-aha",
@@ -2406,7 +2424,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 20875.0,
+   "peak_pv_views": 20988.0,
    "alltime_rank": 2
   },
   {
@@ -2416,7 +2434,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 8427.0,
+   "peak_pv_views": 8851.0,
    "alltime_rank": 3
   },
   {
@@ -2472,18 +2490,18 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 100.0,
-  "score_raw": 100.0,
-  "coverage": 0.6667,
-  "reliability": 0.6667,
+  "score": 73.09,
+  "score_raw": 73.09,
+  "coverage": 1.0,
+  "reliability": 1.0,
   "provisional": false,
   "hold": false,
   "hold_reason": null,
   "absolute_views": 577352,
-  "lift_vs_game_baseline": 27.658,
-  "growth_rate_7d": 2427,
+  "lift_vs_game_baseline": 27.509,
+  "growth_rate_7d": 0,
   "related_posts": [],
-  "last_updated": "2026-12-18T04:49:33+09:00",
+  "last_updated": "2026-12-18T09:43:19+09:00",
   "note": "current score does not include all-time records"
  }
 }

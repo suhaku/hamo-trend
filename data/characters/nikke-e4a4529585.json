@@ -10,14 +10,14 @@
  "is_rerun": false,
  "reveal_date": "2026-12-02",
  "first_seen_at": "2026-12-02T17:49:51+09:00",
- "last_seen_at": "2026-12-18T04:49:33+09:00",
+ "last_seen_at": "2026-12-18T09:43:19+09:00",
  "alltime_rank": 2,
- "peak_pv_views": 22573.0,
+ "peak_pv_views": 22578.0,
  "peak_lift": 1.207,
- "peak_trends": null,
+ "peak_trends": 0.0,
  "recorded_deltas": {
-  "d24h": 49.0,
-  "d7d": 765.0,
+  "d24h": 43.0,
+  "d7d": 644.0,
   "d30d": null
  },
  "pv_growth_series": [
@@ -385,6 +385,11 @@
    "at": "2026-12-18T04:49:33+09:00",
    "video_id": "wQQ5kS5sJik",
    "views": 22573.0
+  },
+  {
+   "at": "2026-12-18T09:43:19+09:00",
+   "video_id": "wQQ5kS5sJik",
+   "views": 22578.0
   }
  ],
  "pv_series_by_video": [
@@ -683,12 +688,25 @@
     {
      "at": "2026-12-18T04:49:33+09:00",
      "views": 22573.0
+    },
+    {
+     "at": "2026-12-18T09:43:19+09:00",
+     "views": 22578.0
     }
    ]
   }
  ],
  "pv_series_note": "video_id가 바뀌면 새 시리즈. video_id=null은 video_id 기록 이전 스냅샷(다른 PV와 섞어 그리지 말 것).",
- "trends_series": [],
+ "trends_series": [
+  {
+   "at": "2026-12-18T09:43:19+09:00",
+   "value": 0.0
+  },
+  {
+   "at": "2026-12-18T09:43:19+09:00",
+   "value": 0.0
+  }
+ ],
  "comparison_to_past_new_chars": [
   {
    "character_id": "nikke-5be22bee4d",
@@ -707,7 +725,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 22573.0,
+   "peak_pv_views": 22578.0,
    "alltime_rank": 2
   },
   {
@@ -717,24 +735,24 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 21298.0,
+   "peak_pv_views": 21307.0,
    "alltime_rank": 3
   }
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 74.75,
-  "score_raw": 74.75,
-  "coverage": 0.6667,
-  "reliability": 0.6667,
+  "score": 51.39,
+  "score_raw": 51.39,
+  "coverage": 1.0,
+  "reliability": 1.0,
   "provisional": false,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 22573,
+  "absolute_views": 22578,
   "lift_vs_game_baseline": 1.06,
-  "growth_rate_7d": 765,
+  "growth_rate_7d": 644,
   "related_posts": [],
-  "last_updated": "2026-12-18T04:49:33+09:00",
+  "last_updated": "2026-12-18T09:43:19+09:00",
   "note": "current score does not include all-time records"
  }
 }
