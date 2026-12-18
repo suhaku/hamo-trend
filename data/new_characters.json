@@ -111,12 +111,12 @@
     "url": "https://www.youtube.com/watch?v=Lalbs5x1JR4",
     "thumb": "https://i.ytimg.com/vi/Lalbs5x1JR4/hqdefault.jpg",
     "published": "2026-12-15T13:00:03+09:00",
-    "views": 62498,
+    "views": 64674,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg"
    },
    "pickup": {
-    "start": "2026-12-13 23:00:00",
+    "start": "2026-12-14 05:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -174,12 +174,12 @@
     "url": "https://www.youtube.com/shorts/WQ5557TmCZk",
     "thumb": "https://i.ytimg.com/vi/WQ5557TmCZk/hqdefault.jpg",
     "published": "2026-12-14T21:05:34+09:00",
-    "views": 14516,
+    "views": 14804,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg"
    },
    "pickup": {
-    "start": "2026-12-13 23:00:00",
+    "start": "2026-12-14 05:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -225,7 +225,7 @@
     "url": "https://www.youtube.com/watch?v=4ttdcxb97n0",
     "thumb": "https://i.ytimg.com/vi/4ttdcxb97n0/hqdefault.jpg",
     "published": "2026-11-30T13:00:01+09:00",
-    "views": 256799,
+    "views": 256929,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmry1hfaRHI_iTfxUMhC8mA"
    },
@@ -491,7 +491,7 @@
     "url": "https://www.youtube.com/watch?v=wQQ5kS5sJik",
     "thumb": "https://i.ytimg.com/vi/wQQ5kS5sJik/hqdefault.jpg",
     "published": "2026-12-02T17:00:02+09:00",
-    "views": 22578,
+    "views": 22585,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw"
    }
@@ -527,7 +527,7 @@
     "url": "https://www.youtube.com/watch?v=5TNvcxf6k4w",
     "thumb": "https://i.ytimg.com/vi/5TNvcxf6k4w/hqdefault.jpg",
     "published": "2026-12-02T18:00:04+09:00",
-    "views": 21307,
+    "views": 21320,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw"
    }
@@ -563,7 +563,7 @@
     "url": "https://www.youtube.com/watch?v=DtDmeDVSBdc",
     "thumb": "https://i.ytimg.com/vi/DtDmeDVSBdc/hqdefault.jpg",
     "published": "2026-12-17T12:00:01+09:00",
-    "views": 17688,
+    "views": 22644,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0042GfGERAl0AzXR0j8TPA"
    }
@@ -710,7 +710,7 @@
     "url": "https://www.youtube.com/shorts/nMOGop8uZVM",
     "thumb": "https://i.ytimg.com/vi/nMOGop8uZVM/hqdefault.jpg",
     "published": "2026-12-15T12:00:15+09:00",
-    "views": 35973,
+    "views": 36146,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ"
    }
@@ -746,7 +746,7 @@
     "url": "https://www.youtube.com/shorts/rE0sntJ15Tw",
     "thumb": "https://i.ytimg.com/vi/rE0sntJ15Tw/hqdefault.jpg",
     "published": "2026-12-16T12:00:00+09:00",
-    "views": 20988,
+    "views": 21321,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
    }
@@ -782,7 +782,7 @@
     "url": "https://www.youtube.com/shorts/UIMRgRR0Uls",
     "thumb": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
     "published": "2026-12-17T12:00:11+09:00",
-    "views": 8851,
+    "views": 9654,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
    }
@@ -806,23 +806,24 @@
    "status": "revealed",
    "illustration_url": "https://i.ytimg.com/vi/DviYKt0k60U/hqdefault.jpg",
    "source_urls": [
-    "https://www.youtube.com/shorts/DviYKt0k60U"
+    "https://www.youtube.com/shorts/DviYKt0k60U",
+    "https://www.youtube.com/watch?v=nzz8byxf1fk"
    ],
    "is_new": true,
    "active": true,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "pv_cache": {
-    "id": "DviYKt0k60U",
-    "title": "공명자 화면 | 안나 #명조 #명조워더링웨이브 #안나",
-    "url": "https://www.youtube.com/shorts/DviYKt0k60U",
-    "thumb": "https://i.ytimg.com/vi/DviYKt0k60U/hqdefault.jpg",
-    "published": "2026-12-17T12:00:29+09:00",
-    "views": 27331,
+    "id": "nzz8byxf1fk",
+    "title": "공명자 전투 모션 | 안나",
+    "url": "https://www.youtube.com/watch?v=nzz8byxf1fk",
+    "thumb": "https://i.ytimg.com/vi/nzz8byxf1fk/hqdefault.jpg",
+    "published": "2026-12-18T12:00:34+09:00",
+    "views": 45491,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKuq0c-RXYaulECSuu5hFug"
    }
   }
  ],
- "last_updated": "2026-12-18T09:39:25+09:00",
+ "last_updated": "2026-12-18T18:41:47+09:00",
  "purged_this_run": []
 }
