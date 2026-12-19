@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-20T02:12:13+09:00",
+ "generated_at": "2026-12-20T06:23:41+09:00",
  "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
  "top": {
   "character_id": "wuwa-547a465836",
@@ -10,13 +10,13 @@
    "ja": null
   },
   "game_id": "wuwa",
-  "delta_24h": 37057,
+  "delta_24h": 15306,
   "delta_7d": null,
-  "growth_metric": 37057,
+  "growth_metric": 15306,
   "growth_window": "24h",
-  "absolute_views": 82548,
+  "absolute_views": 83360,
   "hold": false,
-  "last_updated": "2026-12-20T02:12:13+09:00",
+  "last_updated": "2026-12-20T06:23:41+09:00",
   "rank": 1
  },
  "ranking": [
@@ -28,13 +28,13 @@
     "ja": null
    },
    "game_id": "wuwa",
-   "delta_24h": 37057,
+   "delta_24h": 15306,
    "delta_7d": null,
-   "growth_metric": 37057,
+   "growth_metric": 15306,
    "growth_window": "24h",
-   "absolute_views": 82548,
+   "absolute_views": 83360,
    "hold": false,
-   "last_updated": "2026-12-20T02:12:13+09:00",
+   "last_updated": "2026-12-20T06:23:41+09:00",
    "rank": 1
   },
   {
@@ -45,13 +45,13 @@
     "ja": null
    },
    "game_id": "nte",
-   "delta_24h": 9239,
+   "delta_24h": 6037,
    "delta_7d": null,
-   "growth_metric": 9239,
+   "growth_metric": 6037,
    "growth_window": "24h",
-   "absolute_views": 31883,
+   "absolute_views": 31943,
    "hold": false,
-   "last_updated": "2026-12-20T02:12:13+09:00",
+   "last_updated": "2026-12-20T06:23:41+09:00",
    "rank": 2
   },
   {
@@ -61,30 +61,14 @@
     "en": null
    },
    "game_id": "genshin",
-   "delta_24h": 6835,
+   "delta_24h": 4978,
    "delta_7d": null,
-   "growth_metric": 6835,
+   "growth_metric": 4978,
    "growth_window": "24h",
-   "absolute_views": 71509,
+   "absolute_views": 72258,
    "hold": false,
-   "last_updated": "2026-12-20T02:12:13+09:00",
+   "last_updated": "2026-12-20T06:23:41+09:00",
    "rank": 3
-  },
-  {
-   "character_id": "genshin-anastasia",
-   "name": {
-    "ko": "아나스타샤",
-    "en": null
-   },
-   "game_id": "genshin",
-   "delta_24h": 1240,
-   "delta_7d": null,
-   "growth_metric": 1240,
-   "growth_window": "24h",
-   "absolute_views": 16044,
-   "hold": false,
-   "last_updated": "2026-12-20T02:12:13+09:00",
-   "rank": 4
   },
   {
    "character_id": "nikke-5bca381411",
@@ -94,48 +78,30 @@
     "ja": null
    },
    "game_id": "nikke",
-   "delta_24h": 88,
-   "delta_7d": 1066,
-   "growth_metric": 1066,
+   "delta_24h": 85,
+   "delta_7d": 1076,
+   "growth_metric": 1076,
    "growth_window": "7d",
-   "absolute_views": 21408,
+   "absolute_views": 21418,
    "hold": false,
-   "last_updated": "2026-12-20T02:12:13+09:00",
+   "last_updated": "2026-12-20T06:23:41+09:00",
+   "rank": 4
+  },
+  {
+   "character_id": "genshin-anastasia",
+   "name": {
+    "ko": "아나스타샤",
+    "en": null
+   },
+   "game_id": "genshin",
+   "delta_24h": 869,
+   "delta_7d": null,
+   "growth_metric": 869,
+   "growth_window": "24h",
+   "absolute_views": 16121,
+   "hold": false,
+   "last_updated": "2026-12-20T06:23:41+09:00",
    "rank": 5
-  },
-  {
-   "character_id": "starrail-5d50328471",
-   "name": {
-    "ko": "아스트라 야오",
-    "en": null,
-    "ja": null
-   },
-   "game_id": "starrail",
-   "delta_24h": 878,
-   "delta_7d": null,
-   "growth_metric": 878,
-   "growth_window": "24h",
-   "absolute_views": 10532,
-   "hold": false,
-   "last_updated": "2026-12-20T02:12:13+09:00",
-   "rank": 6
-  },
-  {
-   "character_id": "starrail-bcb225e9c4",
-   "name": {
-    "ko": "엘렌",
-    "en": null,
-    "ja": null
-   },
-   "game_id": "starrail",
-   "delta_24h": 720,
-   "delta_7d": null,
-   "growth_metric": 720,
-   "growth_window": "24h",
-   "absolute_views": 22041,
-   "hold": false,
-   "last_updated": "2026-12-20T02:12:13+09:00",
-   "rank": 7
   },
   {
    "character_id": "nikke-e4a4529585",
@@ -145,13 +111,47 @@
     "ja": null
    },
    "game_id": "nikke",
-   "delta_24h": 51,
-   "delta_7d": 630,
-   "growth_metric": 630,
+   "delta_24h": 41,
+   "delta_7d": 636,
+   "growth_metric": 636,
    "growth_window": "7d",
-   "absolute_views": 22636,
+   "absolute_views": 22642,
    "hold": false,
-   "last_updated": "2026-12-20T02:12:13+09:00",
+   "last_updated": "2026-12-20T06:23:41+09:00",
+   "rank": 6
+  },
+  {
+   "character_id": "starrail-5d50328471",
+   "name": {
+    "ko": "아스트라 야오",
+    "en": null,
+    "ja": null
+   },
+   "game_id": "starrail",
+   "delta_24h": 533,
+   "delta_7d": null,
+   "growth_metric": 533,
+   "growth_window": "24h",
+   "absolute_views": 10605,
+   "hold": false,
+   "last_updated": "2026-12-20T06:23:41+09:00",
+   "rank": 7
+  },
+  {
+   "character_id": "starrail-bcb225e9c4",
+   "name": {
+    "ko": "엘렌",
+    "en": null,
+    "ja": null
+   },
+   "game_id": "starrail",
+   "delta_24h": 441,
+   "delta_7d": null,
+   "growth_metric": 441,
+   "growth_window": "24h",
+   "absolute_views": 22087,
+   "hold": false,
+   "last_updated": "2026-12-20T06:23:41+09:00",
    "rank": 8
   },
   {
@@ -162,13 +162,13 @@
     "ja": null
    },
    "game_id": "endfield",
-   "delta_24h": 474,
+   "delta_24h": 381,
    "delta_7d": null,
-   "growth_metric": 474,
+   "growth_metric": 381,
    "growth_window": "24h",
-   "absolute_views": 36620,
+   "absolute_views": 36677,
    "hold": false,
-   "last_updated": "2026-12-20T02:12:13+09:00",
+   "last_updated": "2026-12-20T06:23:41+09:00",
    "rank": 9
   },
   {
@@ -184,7 +184,7 @@
    "growth_window": "7d",
    "absolute_views": 577352,
    "hold": false,
-   "last_updated": "2026-12-20T02:12:13+09:00",
+   "last_updated": "2026-12-20T06:23:41+09:00",
    "rank": 10
   }
  ]
