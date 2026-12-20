@@ -10,13 +10,13 @@
  "is_rerun": false,
  "reveal_date": "2026-12-15",
  "first_seen_at": "2026-12-15T15:46:57+09:00",
- "last_seen_at": "2026-12-20T06:27:39+09:00",
+ "last_seen_at": "2026-12-20T14:12:01+09:00",
  "alltime_rank": 3,
- "peak_pv_views": 36677.0,
+ "peak_pv_views": 36711.0,
  "peak_lift": 0.999,
  "peak_trends": 26.571428571428573,
  "recorded_deltas": {
-  "d24h": 381.0,
+  "d24h": 333.0,
   "d7d": null,
   "d30d": null
  },
@@ -95,6 +95,11 @@
    "at": "2026-12-20T06:27:39+09:00",
    "video_id": "nMOGop8uZVM",
    "views": 36677.0
+  },
+  {
+   "at": "2026-12-20T14:12:01+09:00",
+   "video_id": "nMOGop8uZVM",
+   "views": 36711.0
   }
  ],
  "pv_series_by_video": [
@@ -161,6 +166,10 @@
     {
      "at": "2026-12-20T06:27:39+09:00",
      "views": 36677.0
+    },
+    {
+     "at": "2026-12-20T14:12:01+09:00",
+     "views": 36711.0
     }
    ]
   }
@@ -211,7 +220,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 36677.0,
+   "peak_pv_views": 36711.0,
    "alltime_rank": 3
   },
   {
@@ -227,24 +236,18 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 79.22,
-  "score_raw": 79.22,
+  "score": 79.23,
+  "score_raw": 79.23,
   "coverage": 0.5,
   "reliability": 0.5,
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 36677,
-  "lift_vs_game_baseline": 0.99,
+  "absolute_views": 36711,
+  "lift_vs_game_baseline": 0.988,
   "growth_rate_7d": null,
-  "related_posts": [
-   {
-    "title": "엔드필드 12월 16일 로시 복각&middot;미미노 무료 시작 | 케르는 12월 23일까지, 미미노부터 받자",
-    "url": "https://news84034.tistory.com/101",
-    "published": "Sat, 19 Dec 2026 21:49:32 +0900"
-   }
-  ],
-  "last_updated": "2026-12-20T06:27:39+09:00",
+  "related_posts": [],
+  "last_updated": "2026-12-20T14:12:01+09:00",
   "note": "current score does not include all-time records"
  }
 }
