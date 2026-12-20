@@ -10,13 +10,13 @@
  "is_rerun": false,
  "reveal_date": "2026-12-08",
  "first_seen_at": "2026-12-08T13:28:26+09:00",
- "last_seen_at": "2026-12-20T14:12:01+09:00",
+ "last_seen_at": "2026-12-20T21:29:02+09:00",
  "alltime_rank": 1,
  "peak_pv_views": 58094.0,
  "peak_lift": 21.052,
  "peak_trends": 41.857142857142854,
  "recorded_deltas": {
-  "d24h": 3167.0,
+  "d24h": 289.0,
   "d7d": 15464.0,
   "d30d": null
  },
@@ -195,6 +195,11 @@
    "at": "2026-12-20T14:12:01+09:00",
    "video_id": "DtDmeDVSBdc",
    "views": 31997.0
+  },
+  {
+   "at": "2026-12-20T21:29:02+09:00",
+   "video_id": "DtDmeDVSBdc",
+   "views": 32173.0
   }
  ],
  "pv_series_by_video": [
@@ -347,6 +352,10 @@
     {
      "at": "2026-12-20T14:12:01+09:00",
      "views": 31997.0
+    },
+    {
+     "at": "2026-12-20T21:29:02+09:00",
+     "views": 32173.0
     }
    ]
   }
@@ -472,18 +481,29 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 78.19,
-  "score_raw": 78.19,
+  "score": 78.24,
+  "score_raw": 78.24,
   "coverage": 0.5,
   "reliability": 0.5,
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 31997,
-  "lift_vs_game_baseline": 18.877,
+  "absolute_views": 32173,
+  "lift_vs_game_baseline": 18.853,
   "growth_rate_7d": null,
-  "related_posts": [],
-  "last_updated": "2026-12-20T14:12:01+09:00",
+  "related_posts": [
+   {
+    "title": "이환 1.6 방송 정리 | 12월 23일 니샤 전반&middot;앨리 후반, 출석 주사위 10개까지",
+    "url": "https://news84034.tistory.com/103",
+    "published": "Sun, 20 Dec 2026 13:13:00 +0900"
+   },
+   {
+    "title": "이환 기상천외 카드 뒤집기 오늘 아침 6시 시작 | 12월 23일까지, 1.5 후반기 일정 정리",
+    "url": "https://news84034.tistory.com/95",
+    "published": "Thu, 10 Dec 2026 15:09:52 +0900"
+   }
+  ],
+  "last_updated": "2026-12-20T21:29:02+09:00",
   "note": "current score does not include all-time records"
  }
 }
