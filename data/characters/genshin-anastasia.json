@@ -9,13 +9,13 @@
  "is_rerun": false,
  "reveal_date": "2026-11-06",
  "first_seen_at": "2026-11-10T00:24:08+09:00",
- "last_seen_at": "2026-12-20T21:29:02+09:00",
+ "last_seen_at": "2026-12-21T04:25:06+09:00",
  "alltime_rank": 2,
  "peak_pv_views": 109139.0,
  "peak_lift": 19.023,
  "peak_trends": 30.0,
  "recorded_deltas": {
-  "d24h": 558.0,
+  "d24h": 761.0,
   "d7d": null,
   "d30d": null
  },
@@ -109,6 +109,11 @@
    "at": "2026-12-20T21:29:02+09:00",
    "video_id": "WQ5557TmCZk",
    "views": 16424.0
+  },
+  {
+   "at": "2026-12-21T04:25:06+09:00",
+   "video_id": "WQ5557TmCZk",
+   "views": 16805.0
   }
  ],
  "pv_series_by_video": [
@@ -199,6 +204,10 @@
     {
      "at": "2026-12-20T21:29:02+09:00",
      "views": 16424.0
+    },
+    {
+     "at": "2026-12-21T04:25:06+09:00",
+     "views": 16805.0
     }
    ]
   }
@@ -240,7 +249,7 @@
     "ko": "다니카",
     "en": null
    },
-   "peak_pv_views": 74233.0,
+   "peak_pv_views": 75545.0,
    "alltime_rank": 3
   },
   {
@@ -326,15 +335,15 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 73.17,
-  "score_raw": 73.17,
+  "score": 73.34,
+  "score_raw": 73.34,
   "coverage": 0.5,
   "reliability": 0.5,
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 16424,
-  "lift_vs_game_baseline": 0.474,
+  "absolute_views": 16805,
+  "lift_vs_game_baseline": 0.478,
   "growth_rate_7d": null,
   "related_posts": [
    {
@@ -343,7 +352,7 @@
     "published": "Sun, 20 Dec 2026 10:43:59 +0900"
    }
   ],
-  "last_updated": "2026-12-20T21:29:02+09:00",
+  "last_updated": "2026-12-21T04:25:06+09:00",
   "note": "current score does not include all-time records"
  }
 }
