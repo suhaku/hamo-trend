@@ -10,13 +10,13 @@
  "is_rerun": false,
  "reveal_date": "2026-12-17",
  "first_seen_at": "2026-12-17T22:17:04+09:00",
- "last_seen_at": "2026-12-21T09:29:31+09:00",
+ "last_seen_at": "2026-12-21T19:45:46+09:00",
  "alltime_rank": 2,
- "peak_pv_views": 87732.0,
+ "peak_pv_views": 88617.0,
  "peak_lift": 1.464,
  "peak_trends": null,
  "recorded_deltas": {
-  "d24h": 4372.0,
+  "d24h": 4388.0,
   "d7d": null,
   "d30d": null
  },
@@ -90,6 +90,11 @@
    "at": "2026-12-21T09:29:31+09:00",
    "video_id": "nzz8byxf1fk",
    "views": 87732.0
+  },
+  {
+   "at": "2026-12-21T19:45:46+09:00",
+   "video_id": "nzz8byxf1fk",
+   "views": 88617.0
   }
  ],
  "pv_series_by_video": [
@@ -158,6 +163,10 @@
     {
      "at": "2026-12-21T09:29:31+09:00",
      "views": 87732.0
+    },
+    {
+     "at": "2026-12-21T19:45:46+09:00",
+     "views": 88617.0
     }
    ]
   }
@@ -181,24 +190,35 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 87732.0,
+   "peak_pv_views": 88617.0,
    "alltime_rank": 2
   }
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 85.8,
-  "score_raw": 85.8,
+  "score": 85.87,
+  "score_raw": 85.87,
   "coverage": 0.5,
   "reliability": 0.5,
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 87732,
-  "lift_vs_game_baseline": 1.09,
+  "absolute_views": 88617,
+  "lift_vs_game_baseline": 1.077,
   "growth_rate_7d": null,
-  "related_posts": [],
-  "last_updated": "2026-12-21T09:29:31+09:00",
+  "related_posts": [
+   {
+    "title": "명조 안나 트레일러 판돈 공개 | 내일 12월 22일 4.0 점검 오전 5시부터 낮 12시까지",
+    "url": "https://news84034.tistory.com/106",
+    "published": "Mon, 21 Dec 2026 13:54:21 +0900"
+   },
+   {
+    "title": "명조 4.0 방송 정리 | 안나 전반&middot;루시엘 후반, 코드 3개는 12월 14일 새벽 1시까지",
+    "url": "https://news84034.tistory.com/98",
+    "published": "Sat, 12 Dec 2026 11:35:14 +0900"
+   }
+  ],
+  "last_updated": "2026-12-21T19:45:46+09:00",
   "note": "current score does not include all-time records"
  }
 }
