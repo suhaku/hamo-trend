@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-21T19:41:41+09:00",
+ "generated_at": "2026-12-22T06:06:15+09:00",
  "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
  "top": {
   "character_id": "wuwa-547a465836",
@@ -10,13 +10,13 @@
    "ja": null
   },
   "game_id": "wuwa",
-  "delta_24h": 4388,
+  "delta_24h": 37938,
   "delta_7d": null,
-  "growth_metric": 4388,
+  "growth_metric": 37938,
   "growth_window": "24h",
-  "absolute_views": 88617,
+  "absolute_views": 125110,
   "hold": false,
-  "last_updated": "2026-12-21T19:41:41+09:00",
+  "last_updated": "2026-12-22T06:06:15+09:00",
   "rank": 1
  },
  "ranking": [
@@ -28,13 +28,13 @@
     "ja": null
    },
    "game_id": "wuwa",
-   "delta_24h": 4388,
+   "delta_24h": 37938,
    "delta_7d": null,
-   "growth_metric": 4388,
+   "growth_metric": 37938,
    "growth_window": "24h",
-   "absolute_views": 88617,
+   "absolute_views": 125110,
    "hold": false,
-   "last_updated": "2026-12-21T19:41:41+09:00",
+   "last_updated": "2026-12-22T06:06:15+09:00",
    "rank": 1
   },
   {
@@ -44,29 +44,30 @@
     "en": null
    },
    "game_id": "genshin",
-   "delta_24h": 4117,
+   "delta_24h": 2706,
    "delta_7d": null,
-   "growth_metric": 4117,
+   "growth_metric": 2706,
    "growth_window": "24h",
-   "absolute_views": 77003,
+   "absolute_views": 78251,
    "hold": false,
-   "last_updated": "2026-12-21T19:41:41+09:00",
+   "last_updated": "2026-12-22T06:06:15+09:00",
    "rank": 2
   },
   {
-   "character_id": "genshin-anastasia",
+   "character_id": "nikke-5bca381411",
    "name": {
-    "ko": "아나스타샤",
-    "en": null
+    "ko": "키리 : 블라인드 루돌프",
+    "en": null,
+    "ja": null
    },
-   "game_id": "genshin",
-   "delta_24h": 706,
-   "delta_7d": null,
-   "growth_metric": 706,
-   "growth_window": "24h",
-   "absolute_views": 16914,
+   "game_id": "nikke",
+   "delta_24h": 54,
+   "delta_7d": 613,
+   "growth_metric": 613,
+   "growth_window": "7d",
+   "absolute_views": 21500,
    "hold": false,
-   "last_updated": "2026-12-21T19:41:41+09:00",
+   "last_updated": "2026-12-22T06:06:15+09:00",
    "rank": 3
   },
   {
@@ -77,30 +78,30 @@
     "ja": null
    },
    "game_id": "starrail",
-   "delta_24h": 628,
+   "delta_24h": 431,
    "delta_7d": null,
-   "growth_metric": 628,
+   "growth_metric": 431,
    "growth_window": "24h",
-   "absolute_views": 22771,
+   "absolute_views": 22974,
    "hold": false,
-   "last_updated": "2026-12-21T19:41:41+09:00",
+   "last_updated": "2026-12-22T06:06:15+09:00",
    "rank": 4
   },
   {
-   "character_id": "nikke-5bca381411",
+   "character_id": "nikke-e4a4529585",
    "name": {
-    "ko": "키리 : 블라인드 루돌프",
+    "ko": "브래디 : 산타 슈톨렌",
     "en": null,
     "ja": null
    },
    "game_id": "nikke",
-   "delta_24h": 55,
-   "delta_7d": 586,
-   "growth_metric": 586,
+   "delta_24h": 61,
+   "delta_7d": 383,
+   "growth_metric": 383,
    "growth_window": "7d",
-   "absolute_views": 21473,
+   "absolute_views": 22742,
    "hold": false,
-   "last_updated": "2026-12-21T19:41:41+09:00",
+   "last_updated": "2026-12-22T06:06:15+09:00",
    "rank": 5
   },
   {
@@ -111,13 +112,13 @@
     "ja": null
    },
    "game_id": "starrail",
-   "delta_24h": 447,
+   "delta_24h": 363,
    "delta_7d": null,
-   "growth_metric": 447,
+   "growth_metric": 363,
    "growth_window": "24h",
-   "absolute_views": 11124,
+   "absolute_views": 11274,
    "hold": false,
-   "last_updated": "2026-12-21T19:41:41+09:00",
+   "last_updated": "2026-12-22T06:06:15+09:00",
    "rank": 6
   },
   {
@@ -128,31 +129,14 @@
     "ja": null
    },
    "game_id": "nte",
-   "delta_24h": 431,
+   "delta_24h": 285,
    "delta_7d": null,
-   "growth_metric": 431,
+   "growth_metric": 285,
    "growth_window": "24h",
-   "absolute_views": 32428,
+   "absolute_views": 32532,
    "hold": false,
-   "last_updated": "2026-12-21T19:41:41+09:00",
+   "last_updated": "2026-12-22T06:06:15+09:00",
    "rank": 7
-  },
-  {
-   "character_id": "nikke-e4a4529585",
-   "name": {
-    "ko": "브래디 : 산타 슈톨렌",
-    "en": null,
-    "ja": null
-   },
-   "game_id": "nikke",
-   "delta_24h": 80,
-   "delta_7d": 363,
-   "growth_metric": 363,
-   "growth_window": "7d",
-   "absolute_views": 22722,
-   "hold": false,
-   "last_updated": "2026-12-21T19:41:41+09:00",
-   "rank": 8
   },
   {
    "character_id": "endfield-08acc7f607",
@@ -162,13 +146,29 @@
     "ja": null
    },
    "game_id": "endfield",
-   "delta_24h": 244,
+   "delta_24h": 185,
    "delta_7d": null,
-   "growth_metric": 244,
+   "growth_metric": 185,
    "growth_window": "24h",
-   "absolute_views": 36955,
+   "absolute_views": 37056,
    "hold": false,
-   "last_updated": "2026-12-21T19:41:41+09:00",
+   "last_updated": "2026-12-22T06:06:15+09:00",
+   "rank": 8
+  },
+  {
+   "character_id": "genshin-anastasia",
+   "name": {
+    "ko": "아나스타샤",
+    "en": null
+   },
+   "game_id": "genshin",
+   "delta_24h": 109,
+   "delta_7d": null,
+   "growth_metric": 109,
+   "growth_window": "24h",
+   "absolute_views": 16914,
+   "hold": false,
+   "last_updated": "2026-12-22T06:06:15+09:00",
    "rank": 9
   },
   {
@@ -184,7 +184,7 @@
    "growth_window": "7d",
    "absolute_views": 577352,
    "hold": false,
-   "last_updated": "2026-12-21T19:41:41+09:00",
+   "last_updated": "2026-12-22T06:06:15+09:00",
    "rank": 10
   }
  ]

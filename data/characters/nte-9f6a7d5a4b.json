@@ -10,13 +10,13 @@
  "is_rerun": false,
  "reveal_date": "2026-12-08",
  "first_seen_at": "2026-12-08T13:28:26+09:00",
- "last_seen_at": "2026-12-21T19:45:46+09:00",
+ "last_seen_at": "2026-12-22T06:10:16+09:00",
  "alltime_rank": 1,
  "peak_pv_views": 58094.0,
  "peak_lift": 21.052,
  "peak_trends": 41.857142857142854,
  "recorded_deltas": {
-  "d24h": 431.0,
+  "d24h": 285.0,
   "d7d": 15464.0,
   "d30d": null
  },
@@ -215,6 +215,11 @@
    "at": "2026-12-21T19:45:46+09:00",
    "video_id": "DtDmeDVSBdc",
    "views": 32428.0
+  },
+  {
+   "at": "2026-12-22T06:10:16+09:00",
+   "video_id": "DtDmeDVSBdc",
+   "views": 32532.0
   }
  ],
  "pv_series_by_video": [
@@ -383,6 +388,10 @@
     {
      "at": "2026-12-21T19:45:46+09:00",
      "views": 32428.0
+    },
+    {
+     "at": "2026-12-22T06:10:16+09:00",
+     "views": 32532.0
     }
    ]
   }
@@ -508,15 +517,15 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 78.3,
-  "score_raw": 78.3,
+  "score": 78.32,
+  "score_raw": 78.32,
   "coverage": 0.5,
   "reliability": 0.5,
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 32428,
-  "lift_vs_game_baseline": 17.3,
+  "absolute_views": 32532,
+  "lift_vs_game_baseline": 16.598,
   "growth_rate_7d": null,
   "related_posts": [
    {
@@ -525,7 +534,7 @@
     "published": "Sun, 20 Dec 2026 13:13:00 +0900"
    }
   ],
-  "last_updated": "2026-12-21T19:45:46+09:00",
+  "last_updated": "2026-12-22T06:10:16+09:00",
   "note": "current score does not include all-time records"
  }
 }
