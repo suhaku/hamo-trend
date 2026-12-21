@@ -10,13 +10,13 @@
  "is_rerun": false,
  "reveal_date": "2026-12-16",
  "first_seen_at": "2026-12-16T13:26:05+09:00",
- "last_seen_at": "2026-12-21T04:25:06+09:00",
+ "last_seen_at": "2026-12-21T09:29:31+09:00",
  "alltime_rank": 2,
- "peak_pv_views": 22543.0,
+ "peak_pv_views": 22635.0,
  "peak_lift": 1.349,
  "peak_trends": 51.0,
  "recorded_deltas": {
-  "d24h": 502.0,
+  "d24h": 548.0,
   "d7d": null,
   "d30d": null
  },
@@ -100,6 +100,11 @@
    "at": "2026-12-21T04:25:06+09:00",
    "video_id": "rE0sntJ15Tw",
    "views": 22543.0
+  },
+  {
+   "at": "2026-12-21T09:29:31+09:00",
+   "video_id": "rE0sntJ15Tw",
+   "views": 22635.0
   }
  ],
  "pv_series_by_video": [
@@ -170,6 +175,10 @@
     {
      "at": "2026-12-21T04:25:06+09:00",
      "views": 22543.0
+    },
+    {
+     "at": "2026-12-21T09:29:31+09:00",
+     "views": 22635.0
     }
    ]
   }
@@ -210,7 +219,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 22543.0,
+   "peak_pv_views": 22635.0,
    "alltime_rank": 2
   },
   {
@@ -220,7 +229,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 10911.0,
+   "peak_pv_views": 10991.0,
    "alltime_rank": 3
   },
   {
@@ -276,24 +285,18 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 75.55,
-  "score_raw": 75.55,
+  "score": 75.59,
+  "score_raw": 75.59,
   "coverage": 0.5,
   "reliability": 0.5,
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 22543,
-  "lift_vs_game_baseline": 0.298,
+  "absolute_views": 22635,
+  "lift_vs_game_baseline": 0.277,
   "growth_rate_7d": null,
-  "related_posts": [
-   {
-    "title": "스타레일 4.8 방송 정리 | 엘렌&middot;요한음 12월 23일, 요한음은 로그인하면 무료",
-    "url": "https://news84034.tistory.com/99",
-    "published": "Sat, 12 Dec 2026 15:08:03 +0900"
-   }
-  ],
-  "last_updated": "2026-12-21T04:25:06+09:00",
+  "related_posts": [],
+  "last_updated": "2026-12-21T09:29:31+09:00",
   "note": "current score does not include all-time records"
  }
 }

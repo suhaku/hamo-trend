@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-21T04:25:06+09:00",
+ "last_updated": "2026-12-21T09:29:31+09:00",
  "timezone": "Asia/Seoul",
  "sources": [
   {
@@ -19,7 +19,7 @@
   },
   {
    "id": "google_trends",
-   "status": "데이터 없음",
+   "status": "ok",
    "desc": "캐릭터명 Trends"
   },
   {
@@ -80,5 +80,5 @@
   "Same-game past-new-char window comparison densifies as history accrues",
   "Tistory main-page analytics area (skin) — not in this repo"
  ],
- "errors_count": 6
+ "errors_count": 9
 }
