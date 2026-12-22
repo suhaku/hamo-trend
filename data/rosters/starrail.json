@@ -1,7 +1,7 @@
 {
  "game_id": "starrail",
  "note": "Existing playable roster (released before 2026-11). Seeded from official HoYoWiki (wiki.hoyolab.com) character catalog + manual. Names here are never NEW. revealed_unreleased = revealed earlier but not yet released (not rerun, not new this month). Collector auto-appends debuts after their debut month (auto_added).",
- "updated": "2026-11-10",
+ "updated": "2026-12-22",
  "names": {
   "ko": [
    "펄",
@@ -107,5 +107,7 @@
  ],
  "aliases": {},
  "source": "https://wiki.hoyolab.com/pc/hsr/aggregate/character",
- "auto_added": []
+ "auto_added": [
+  "에이언즈★아하"
+ ]
 }

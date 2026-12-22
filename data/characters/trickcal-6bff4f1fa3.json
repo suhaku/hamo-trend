@@ -10,7 +10,7 @@
  "is_rerun": false,
  "reveal_date": "2026-12-08",
  "first_seen_at": "2026-12-08T19:28:20+09:00",
- "last_seen_at": "2026-12-22T11:45:39+09:00",
+ "last_seen_at": "2026-12-22T19:24:42+09:00",
  "alltime_rank": null,
  "peak_pv_views": null,
  "peak_lift": null,
@@ -70,6 +70,16 @@
    },
    "peak_pv_views": null,
    "alltime_rank": null
+  },
+  {
+   "character_id": "trickcal-1dc87b3c3e",
+   "name": {
+    "ko": "크레페",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
   }
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
@@ -85,7 +95,7 @@
   "lift_vs_game_baseline": null,
   "growth_rate_7d": null,
   "related_posts": [],
-  "last_updated": "2026-12-22T11:45:39+09:00",
+  "last_updated": "2026-12-22T19:24:42+09:00",
   "note": "current score does not include all-time records"
  }
 }

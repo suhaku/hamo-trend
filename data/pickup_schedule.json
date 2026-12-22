@@ -1,54 +1,9 @@
 {
  "status": "ok",
- "generated_at": "2026-12-22T11:41:48+09:00",
+ "generated_at": "2026-12-22T19:20:22+09:00",
  "month": "2026-12",
  "rule": "공식 공지만 · 시작/종료/출처 필수 · 신규 중심, 복각은 따로 표시",
  "items": [
-  {
-   "game_id": "starrail",
-   "game_name": "붕괴: 스타레일",
-   "title": "4.7 버전 이벤트 워프 (2)",
-   "characters": [
-    "에이언즈★아하",
-    "아스타",
-    "링스",
-    "어공",
-    "아케론",
-    "단항•음월",
-    "경원"
-   ],
-   "new_characters": [
-    "에이언즈★아하"
-   ],
-   "rerun_characters": [
-    "아스타",
-    "링스",
-    "어공",
-    "아케론",
-    "단항•음월",
-    "경원"
-   ],
-   "featured_character": "에이언즈★아하",
-   "featured_character_id": "starrail-aha",
-   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/starrail-aha-face.png",
-   "portrait_focus": {
-    "x": 50.0,
-    "y": 50.0
-   },
-   "portrait_zoom": 1.0,
-   "start": "2026-12-01 12:00:00",
-   "end": "2026-12-22 15:00:00",
-   "tz": "UTC+8",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
-   "image": null,
-   "source": "호요버스 공식 인게임 공지",
-   "source_label": "호요버스 공식 인게임 공지",
-   "source_url": "https://www.hoyolab.com/article/47618004",
-   "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-22T11:41:48+09:00"
-  },
   {
    "game_id": "trickcal",
    "game_name": "트릭컬 리바이브",
@@ -76,7 +31,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8560498",
    "api_source": null,
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
   },
   {
    "game_id": "genshin",
@@ -115,7 +70,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47788145",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
   },
   {
    "game_id": "genshin",
@@ -154,7 +109,105 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47788145",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
+  },
+  {
+   "game_id": "starrail",
+   "game_name": "붕괴: 스타레일",
+   "title": "4.8 버전 이벤트 워프 (1)",
+   "characters": [
+    "엘렌",
+    "아스트라 야오",
+    "나타샤",
+    "페라",
+    "한아",
+    "로빈•서머레토"
+   ],
+   "new_characters": [
+    "엘렌",
+    "아스트라 야오"
+   ],
+   "rerun_characters": [
+    "나타샤",
+    "페라",
+    "한아",
+    "로빈•서머레토"
+   ],
+   "featured_character": "엘렌",
+   "featured_character_id": "starrail-bcb225e9c4",
+   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/a1c7ff0ea84400e6f8bf64a21e99a8aa_5914904343105920875.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-12-22 14:00:00",
+   "end": "2027-01-13 11:59:00",
+   "tz": "UTC+8",
+   "is_new": true,
+   "is_rerun": false,
+   "type": "신규",
+   "image": null,
+   "source": "호요버스 공식 인게임 공지",
+   "source_label": "호요버스 공식 인게임 공지",
+   "source_url": "https://www.hoyolab.com/article/47904098",
+   "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
+   "last_updated": "2026-12-22T19:20:22+09:00"
+  },
+  {
+   "game_id": "starrail",
+   "game_name": "붕괴: 스타레일",
+   "title": "신규 캐릭터 「아스트라 야오」 픽업",
+   "characters": [
+    "아스트라 야오"
+   ],
+   "new_characters": [
+    "아스트라 야오"
+   ],
+   "rerun_characters": null,
+   "featured_character": "아스트라 야오",
+   "featured_character_id": "starrail-5d50328471",
+   "portrait_url": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-12-22 14:00:00",
+   "end": "2027-01-13 11:59:00",
+   "tz": "UTC+8",
+   "is_new": true,
+   "is_rerun": false,
+   "type": "신규",
+   "image": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
+   "source": "호요버스 공식 인게임 공지",
+   "source_label": "호요버스 공식 인게임 공지",
+   "source_url": "https://www.hoyolab.com/article/47904098",
+   "api_source": null,
+   "last_updated": "2026-12-22T19:20:22+09:00"
+  },
+  {
+   "game_id": "trickcal",
+   "game_name": "트릭컬 리바이브",
+   "title": "[이벤트] [테마 사복] 5종 할인&특별 픽업 사도 모집 진행 안내(~12월 31일)",
+   "characters": [
+    "크레페"
+   ],
+   "new_characters": [
+    "크레페"
+   ],
+   "rerun_characters": null,
+   "featured_character": "크레페",
+   "featured_character_id": "trickcal-1dc87b3c3e",
+   "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-12-24",
+   "end": "2026-12-31",
+   "tz": "KST",
+   "is_new": true,
+   "is_rerun": false,
+   "type": "신규",
+   "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
+   "source": "네이버 게임 라운지 공식 GM 공지",
+   "source_label": "네이버 게임 라운지 공식 공지",
+   "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
+   "api_source": null,
+   "last_updated": "2026-12-22T19:20:22+09:00"
   }
  ],
  "reruns": [
@@ -189,7 +242,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
    "api_source": null,
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
   },
   {
    "game_id": "trickcal",
@@ -221,7 +274,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8503277",
    "api_source": null,
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
   },
   {
    "game_id": "zzz",
@@ -252,7 +305,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47607045",
    "api_source": null,
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
   },
   {
    "game_id": "nte",
@@ -287,7 +340,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
    "api_source": null,
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
   },
   {
    "game_id": "nte",
@@ -320,7 +373,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8608972",
    "api_source": null,
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
   }
  ],
  "all": [
@@ -355,7 +408,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
    "api_source": null,
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
   },
   {
    "game_id": "trickcal",
@@ -387,7 +440,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8503277",
    "api_source": null,
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
   },
   {
    "game_id": "zzz",
@@ -418,52 +471,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47607045",
    "api_source": null,
-   "last_updated": "2026-12-22T11:41:48+09:00"
-  },
-  {
-   "game_id": "starrail",
-   "game_name": "붕괴: 스타레일",
-   "title": "4.7 버전 이벤트 워프 (2)",
-   "characters": [
-    "에이언즈★아하",
-    "아스타",
-    "링스",
-    "어공",
-    "아케론",
-    "단항•음월",
-    "경원"
-   ],
-   "new_characters": [
-    "에이언즈★아하"
-   ],
-   "rerun_characters": [
-    "아스타",
-    "링스",
-    "어공",
-    "아케론",
-    "단항•음월",
-    "경원"
-   ],
-   "featured_character": "에이언즈★아하",
-   "featured_character_id": "starrail-aha",
-   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/starrail-aha-face.png",
-   "portrait_focus": {
-    "x": 50.0,
-    "y": 50.0
-   },
-   "portrait_zoom": 1.0,
-   "start": "2026-12-01 12:00:00",
-   "end": "2026-12-22 15:00:00",
-   "tz": "UTC+8",
-   "is_new": true,
-   "is_rerun": false,
-   "type": "신규",
-   "image": null,
-   "source": "호요버스 공식 인게임 공지",
-   "source_label": "호요버스 공식 인게임 공지",
-   "source_url": "https://www.hoyolab.com/article/47618004",
-   "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
   },
   {
    "game_id": "nte",
@@ -498,7 +506,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
    "api_source": null,
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
   },
   {
    "game_id": "trickcal",
@@ -527,7 +535,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8560498",
    "api_source": null,
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
   },
   {
    "game_id": "genshin",
@@ -566,7 +574,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47788145",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
   },
   {
    "game_id": "genshin",
@@ -605,7 +613,76 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47788145",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
+  },
+  {
+   "game_id": "starrail",
+   "game_name": "붕괴: 스타레일",
+   "title": "4.8 버전 이벤트 워프 (1)",
+   "characters": [
+    "엘렌",
+    "아스트라 야오",
+    "나타샤",
+    "페라",
+    "한아",
+    "로빈•서머레토"
+   ],
+   "new_characters": [
+    "엘렌",
+    "아스트라 야오"
+   ],
+   "rerun_characters": [
+    "나타샤",
+    "페라",
+    "한아",
+    "로빈•서머레토"
+   ],
+   "featured_character": "엘렌",
+   "featured_character_id": "starrail-bcb225e9c4",
+   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/a1c7ff0ea84400e6f8bf64a21e99a8aa_5914904343105920875.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-12-22 14:00:00",
+   "end": "2027-01-13 11:59:00",
+   "tz": "UTC+8",
+   "is_new": true,
+   "is_rerun": false,
+   "type": "신규",
+   "image": null,
+   "source": "호요버스 공식 인게임 공지",
+   "source_label": "호요버스 공식 인게임 공지",
+   "source_url": "https://www.hoyolab.com/article/47904098",
+   "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
+   "last_updated": "2026-12-22T19:20:22+09:00"
+  },
+  {
+   "game_id": "starrail",
+   "game_name": "붕괴: 스타레일",
+   "title": "신규 캐릭터 「아스트라 야오」 픽업",
+   "characters": [
+    "아스트라 야오"
+   ],
+   "new_characters": [
+    "아스트라 야오"
+   ],
+   "rerun_characters": null,
+   "featured_character": "아스트라 야오",
+   "featured_character_id": "starrail-5d50328471",
+   "portrait_url": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-12-22 14:00:00",
+   "end": "2027-01-13 11:59:00",
+   "tz": "UTC+8",
+   "is_new": true,
+   "is_rerun": false,
+   "type": "신규",
+   "image": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
+   "source": "호요버스 공식 인게임 공지",
+   "source_label": "호요버스 공식 인게임 공지",
+   "source_url": "https://www.hoyolab.com/article/47904098",
+   "api_source": null,
+   "last_updated": "2026-12-22T19:20:22+09:00"
   },
   {
    "game_id": "nte",
@@ -638,7 +715,36 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8608972",
    "api_source": null,
-   "last_updated": "2026-12-22T11:41:48+09:00"
+   "last_updated": "2026-12-22T19:20:22+09:00"
+  },
+  {
+   "game_id": "trickcal",
+   "game_name": "트릭컬 리바이브",
+   "title": "[이벤트] [테마 사복] 5종 할인&특별 픽업 사도 모집 진행 안내(~12월 31일)",
+   "characters": [
+    "크레페"
+   ],
+   "new_characters": [
+    "크레페"
+   ],
+   "rerun_characters": null,
+   "featured_character": "크레페",
+   "featured_character_id": "trickcal-1dc87b3c3e",
+   "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2026-12-24",
+   "end": "2026-12-31",
+   "tz": "KST",
+   "is_new": true,
+   "is_rerun": false,
+   "type": "신규",
+   "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
+   "source": "네이버 게임 라운지 공식 GM 공지",
+   "source_label": "네이버 게임 라운지 공식 공지",
+   "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
+   "api_source": null,
+   "last_updated": "2026-12-22T19:20:22+09:00"
   }
  ]
 }

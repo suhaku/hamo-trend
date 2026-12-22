@@ -2,71 +2,6 @@
  "note": "Verified NEW characters only. Known-roster / junk purged each run.",
  "characters": [
   {
-   "id": "starrail-aha",
-   "game_id": "starrail",
-   "name": {
-    "ko": "에이언즈★아하",
-    "en": "Aha"
-   },
-   "aliases": {
-    "ko": [
-     "에이언즈★아하",
-     "아하"
-    ],
-    "en": [
-     "Aha"
-    ]
-   },
-   "reveal_date": "2026-10-30",
-   "release_date": "2026-11-11",
-   "release_note": "4.7 버전 업데이트일(워프 일정 공지는 업데이트 후 수집)",
-   "illustration_url": "https://i.ytimg.com/vi/T1d3GwCDG8w/hqdefault.jpg",
-   "evidence": "공식 KR 유튜브 '캐릭터 프리뷰 | 에이언즈★아하'(11/04)·HoYoLAB '에이언즈 프리뷰'(환락•양자)·4.7 PV(10/30)·4.7 점검 공지(11/11)",
-   "source_urls": [
-    "https://www.youtube.com/watch?v=hcwRWe0UyKI",
-    "https://www.hoyolab.com/article/47307963",
-    "https://www.youtube.com/watch?v=2sUF2R9FtjE",
-    "https://www.hoyolab.com/article/47375930",
-    "https://www.youtube.com/shorts/HlTwjTz3NPs",
-    "https://www.youtube.com/shorts/ipfNqwKOGXQ",
-    "https://www.youtube.com/watch?v=T1d3GwCDG8w",
-    "https://www.youtube.com/shorts/hcwRWe0UyKI",
-    "https://www.hoyolab.com/article/47363694",
-    "https://www.youtube.com/watch?v=OzL48iFuq8E"
-   ],
-   "status": "pickup_live",
-   "is_new": true,
-   "active": true,
-   "verification": "manual_verified_official_source",
-   "pv_cache": {
-    "id": "T1d3GwCDG8w",
-    "title": "캐릭터 PV 에이언즈★아하——「주사위를 날려라」|〈붕괴: 스타레일〉",
-    "url": "https://www.youtube.com/watch?v=T1d3GwCDG8w",
-    "thumb": "https://i.ytimg.com/vi/T1d3GwCDG8w/hqdefault.jpg",
-    "published": "2026-11-08T13:00:19+09:00",
-    "views": 577352,
-    "channel_region": "Global",
-    "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
-   },
-   "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/starrail-aha-face.png",
-   "portrait_focus": {
-    "x": 50.0,
-    "y": 50.0
-   },
-   "portrait_zoom": 1.0,
-   "pickup": {
-    "start": "2026-12-01 12:00:00",
-    "end": "2026-12-22 15:00:00",
-    "tz": "UTC+8",
-    "source_url": "https://www.hoyolab.com/article/47618004",
-    "source_label": "호요버스 공식 인게임 공지",
-    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-    "source": "호요버스 공식 인게임 공지",
-    "is_rerun": false,
-    "is_new": true
-   }
-  },
-  {
    "id": "genshin-danika",
    "game_id": "genshin",
    "name": {
@@ -93,7 +28,8 @@
     "https://www.youtube.com/watch?v=qnK0sqz7P8E",
     "https://www.hoyolab.com/article/47733884",
     "https://www.youtube.com/watch?v=Lalbs5x1JR4",
-    "https://www.hoyolab.com/article/47798916"
+    "https://www.hoyolab.com/article/47798916",
+    "https://www.youtube.com/shorts/HLoQ07-SQ_s"
    ],
    "status": "pickup_live",
    "is_new": true,
@@ -106,12 +42,12 @@
    },
    "portrait_zoom": 1.0,
    "pv_cache": {
-    "id": "Lalbs5x1JR4",
-    "title": "원신 | 캐릭터 트레일러-「다니카: 춤추는 닻」",
-    "url": "https://www.youtube.com/watch?v=Lalbs5x1JR4",
-    "thumb": "https://i.ytimg.com/vi/Lalbs5x1JR4/hqdefault.jpg",
-    "published": "2026-12-15T13:00:03+09:00",
-    "views": 78528,
+    "id": "HLoQ07-SQ_s",
+    "title": "원신 | 캐릭터 트레일러-다니카(No.4) #원신 #다니카 #티바트vs파네스",
+    "url": "https://www.youtube.com/shorts/HLoQ07-SQ_s",
+    "thumb": "https://i.ytimg.com/vi/HLoQ07-SQ_s/hqdefault.jpg",
+    "published": "2026-12-15T13:04:01+09:00",
+    "views": 15734,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg"
    },
@@ -225,7 +161,7 @@
     "url": "https://www.youtube.com/watch?v=4ttdcxb97n0",
     "thumb": "https://i.ytimg.com/vi/4ttdcxb97n0/hqdefault.jpg",
     "published": "2026-11-30T13:00:01+09:00",
-    "views": 258621,
+    "views": 258702,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmry1hfaRHI_iTfxUMhC8mA"
    },
@@ -491,7 +427,7 @@
     "url": "https://www.youtube.com/watch?v=wQQ5kS5sJik",
     "thumb": "https://i.ytimg.com/vi/wQQ5kS5sJik/hqdefault.jpg",
     "published": "2026-12-02T17:00:02+09:00",
-    "views": 22745,
+    "views": 22751,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw"
    }
@@ -527,7 +463,7 @@
     "url": "https://www.youtube.com/watch?v=5TNvcxf6k4w",
     "thumb": "https://i.ytimg.com/vi/5TNvcxf6k4w/hqdefault.jpg",
     "published": "2026-12-02T18:00:04+09:00",
-    "views": 21505,
+    "views": 21510,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw"
    }
@@ -567,7 +503,7 @@
     "url": "https://www.youtube.com/watch?v=DtDmeDVSBdc",
     "thumb": "https://i.ytimg.com/vi/DtDmeDVSBdc/hqdefault.jpg",
     "published": "2026-12-17T12:00:01+09:00",
-    "views": 32518,
+    "views": 32605,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0042GfGERAl0AzXR0j8TPA"
    }
@@ -714,7 +650,7 @@
     "url": "https://www.youtube.com/shorts/nMOGop8uZVM",
     "thumb": "https://i.ytimg.com/vi/nMOGop8uZVM/hqdefault.jpg",
     "published": "2026-12-15T12:00:15+09:00",
-    "views": 37104,
+    "views": 37141,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ"
    }
@@ -735,7 +671,7 @@
     "ja": []
    },
    "reveal_date": "2026-12-16",
-   "status": "revealed",
+   "status": "pickup_live",
    "illustration_url": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/a1c7ff0ea84400e6f8bf64a21e99a8aa_5914904343105920875.jpg",
    "source_urls": [
     "https://www.hoyolab.com/article/47809826",
@@ -750,9 +686,20 @@
     "url": "https://www.youtube.com/shorts/rE0sntJ15Tw",
     "thumb": "https://i.ytimg.com/vi/rE0sntJ15Tw/hqdefault.jpg",
     "published": "2026-12-16T12:00:00+09:00",
-    "views": 23022,
+    "views": 23229,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
+   },
+   "pickup": {
+    "start": "2026-12-22 14:00:00",
+    "end": "2027-01-13 11:59:00",
+    "tz": "UTC+8",
+    "source_url": "https://www.hoyolab.com/article/47904098",
+    "source_label": "호요버스 공식 인게임 공지",
+    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
+    "source": "호요버스 공식 인게임 공지",
+    "is_rerun": false,
+    "is_new": true
    }
   },
   {
@@ -771,7 +718,7 @@
     "ja": []
    },
    "reveal_date": "2026-12-17",
-   "status": "revealed",
+   "status": "pickup_live",
    "illustration_url": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
    "source_urls": [
     "https://www.youtube.com/shorts/UIMRgRR0Uls",
@@ -786,9 +733,20 @@
     "url": "https://www.youtube.com/shorts/UIMRgRR0Uls",
     "thumb": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
     "published": "2026-12-17T12:00:11+09:00",
-    "views": 11300,
+    "views": 11382,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
+   },
+   "pickup": {
+    "start": "2026-12-22 14:00:00",
+    "end": "2027-01-13 11:59:00",
+    "tz": "UTC+8",
+    "source_url": "https://www.hoyolab.com/article/47904098",
+    "source_label": "호요버스 공식 인게임 공지",
+    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
+    "source": "호요버스 공식 인게임 공지",
+    "is_rerun": false,
+    "is_new": true
    }
   },
   {
@@ -822,12 +780,54 @@
     "url": "https://www.youtube.com/watch?v=nzz8byxf1fk",
     "thumb": "https://i.ytimg.com/vi/nzz8byxf1fk/hqdefault.jpg",
     "published": "2026-12-18T12:00:34+09:00",
-    "views": 170267,
+    "views": 226078,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKuq0c-RXYaulECSuu5hFug"
    }
+  },
+  {
+   "id": "trickcal-1dc87b3c3e",
+   "game_id": "trickcal",
+   "name": {
+    "ko": "크레페",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "크레페"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2026-12-22",
+   "status": "revealed",
+   "illustration_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
+   "source_urls": [
+    "https://game.naver.com/lounge/trickcal/board/detail/8613173"
+   ],
+   "is_new": true,
+   "active": true,
+   "verification": "auto_official_reveal: 공식 픽업 공지 신규 표기",
+   "pickup": {
+    "start": "2026-12-24",
+    "end": "2026-12-31",
+    "tz": null,
+    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
+    "source_label": "네이버 게임 라운지 공식 공지",
+    "api_source": null,
+    "source": "네이버 게임 라운지 공식 GM 공지",
+    "is_rerun": false,
+    "is_new": true
+   }
   }
  ],
- "last_updated": "2026-12-22T11:41:48+09:00",
- "purged_this_run": []
+ "last_updated": "2026-12-22T19:20:22+09:00",
+ "purged_this_run": [
+  {
+   "id": "starrail-aha",
+   "name": "에이언즈★아하",
+   "reason": "aged_out_to_roster"
+  }
+ ]
 }
