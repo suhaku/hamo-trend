@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-22T19:20:22+09:00",
+ "generated_at": "2026-12-23T04:23:02+09:00",
  "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
  "top": {
   "character_id": "wuwa-547a465836",
@@ -10,13 +10,13 @@
    "ja": null
   },
   "game_id": "wuwa",
-  "delta_24h": 138346,
+  "delta_24h": 148951,
   "delta_7d": null,
-  "growth_metric": 138346,
+  "growth_metric": 148951,
   "growth_window": "24h",
-  "absolute_views": 226078,
+  "absolute_views": 237568,
   "hold": false,
-  "last_updated": "2026-12-22T19:20:22+09:00",
+  "last_updated": "2026-12-23T04:23:02+09:00",
   "rank": 1
  },
  "ranking": [
@@ -28,13 +28,13 @@
     "ja": null
    },
    "game_id": "wuwa",
-   "delta_24h": 138346,
+   "delta_24h": 148951,
    "delta_7d": null,
-   "growth_metric": 138346,
+   "growth_metric": 148951,
    "growth_window": "24h",
-   "absolute_views": 226078,
+   "absolute_views": 237568,
    "hold": false,
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "rank": 1
   },
   {
@@ -45,13 +45,13 @@
     "ja": null
    },
    "game_id": "endfield",
-   "delta_24h": 247,
-   "delta_7d": 27470,
-   "growth_metric": 27470,
+   "delta_24h": 265,
+   "delta_7d": 27549,
+   "growth_metric": 27549,
    "growth_window": "7d",
-   "absolute_views": 37141,
+   "absolute_views": 37220,
    "hold": false,
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "rank": 2
   },
   {
@@ -61,13 +61,13 @@
     "en": null
    },
    "game_id": "genshin",
-   "delta_24h": 949,
+   "delta_24h": 805,
    "delta_7d": 14296,
    "growth_metric": 14296,
    "growth_window": "7d",
    "absolute_views": 15734,
    "hold": false,
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "rank": 3
   },
   {
@@ -83,7 +83,7 @@
    "growth_window": "7d",
    "absolute_views": 16914,
    "hold": false,
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "rank": 4
   },
   {
@@ -94,13 +94,13 @@
     "ja": null
    },
    "game_id": "starrail",
-   "delta_24h": 594,
+   "delta_24h": 704,
    "delta_7d": null,
-   "growth_metric": 594,
+   "growth_metric": 704,
    "growth_window": "24h",
-   "absolute_views": 23229,
+   "absolute_views": 23475,
    "hold": false,
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "rank": 5
   },
   {
@@ -111,31 +111,14 @@
     "ja": null
    },
    "game_id": "nikke",
-   "delta_24h": 46,
-   "delta_7d": 518,
-   "growth_metric": 518,
+   "delta_24h": 61,
+   "delta_7d": 542,
+   "growth_metric": 542,
    "growth_window": "7d",
-   "absolute_views": 21510,
+   "absolute_views": 21534,
    "hold": false,
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "rank": 6
-  },
-  {
-   "character_id": "starrail-5d50328471",
-   "name": {
-    "ko": "아스트라 야오",
-    "en": null,
-    "ja": null
-   },
-   "game_id": "starrail",
-   "delta_24h": 391,
-   "delta_7d": null,
-   "growth_metric": 391,
-   "growth_window": "24h",
-   "absolute_views": 11382,
-   "hold": false,
-   "last_updated": "2026-12-22T19:20:22+09:00",
-   "rank": 7
   },
   {
    "character_id": "nikke-e4a4529585",
@@ -145,13 +128,30 @@
     "ja": null
    },
    "game_id": "nikke",
-   "delta_24h": 45,
-   "delta_7d": 324,
-   "growth_metric": 324,
+   "delta_24h": 42,
+   "delta_7d": 337,
+   "growth_metric": 337,
    "growth_window": "7d",
-   "absolute_views": 22751,
+   "absolute_views": 22764,
    "hold": false,
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
+   "rank": 7
+  },
+  {
+   "character_id": "starrail-5d50328471",
+   "name": {
+    "ko": "아스트라 야오",
+    "en": null,
+    "ja": null
+   },
+   "game_id": "starrail",
+   "delta_24h": 330,
+   "delta_7d": null,
+   "growth_metric": 330,
+   "growth_window": "24h",
+   "absolute_views": 11454,
+   "hold": false,
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "rank": 8
   },
   {
@@ -162,13 +162,13 @@
     "ja": null
    },
    "game_id": "nte",
-   "delta_24h": 278,
+   "delta_24h": 235,
    "delta_7d": null,
-   "growth_metric": 278,
+   "growth_metric": 235,
    "growth_window": "24h",
-   "absolute_views": 32605,
+   "absolute_views": 32663,
    "hold": false,
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "rank": 9
   }
  ]

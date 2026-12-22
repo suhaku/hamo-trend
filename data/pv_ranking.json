@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-22T19:20:22+09:00",
+ "generated_at": "2026-12-23T04:23:02+09:00",
  "rule": "공식 채널 PV 실측 조회수 · 절대 조회수와 성장 순위 분리 · 같은 게임 과거 신캐 대비 보정",
  "hold_policy": "PV 게시 후 24시간 미만이거나 조회수 없으면 순위 보류",
  "absolute_ranking": [
@@ -18,11 +18,11 @@
    "rank_absolute": 1,
    "rank_growth": null,
    "absolute": {
-    "views": 226078,
-    "lift_vs_game_baseline": 1.271
+    "views": 237568,
+    "lift_vs_game_baseline": 1.099
    },
    "growth": {
-    "delta_24h": 138346,
+    "delta_24h": 148951,
     "delta_7d": null,
     "delta_30d": null,
     "since_publish_24h": 32445,
@@ -36,26 +36,26 @@
     "thumb": "https://i.ytimg.com/vi/nzz8byxf1fk/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-18T12:00:34+09:00",
-    "age_hours": 103.3,
-    "views_absolute": 226078,
+    "age_hours": 112.4,
+    "views_absolute": 237568,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 226078,
-     "delta_24h": 138346,
+     "views_now": 237568,
+     "delta_24h": 148951,
      "delta_7d": null,
      "delta_30d": null,
      "since_publish_24h": 32445,
      "since_publish_7d": null,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 177885,
-    "lift_vs_game_baseline": 1.271,
+    "game_baseline_median_views": 216112,
+    "lift_vs_game_baseline": 1.099,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKuq0c-RXYaulECSuu5hFug",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   },
   {
    "character_id": "endfield-08acc7f607",
@@ -71,12 +71,12 @@
    "rank_absolute": 2,
    "rank_growth": 1,
    "absolute": {
-    "views": 37141,
-    "lift_vs_game_baseline": 0.978
+    "views": 37220,
+    "lift_vs_game_baseline": 0.977
    },
    "growth": {
-    "delta_24h": 247,
-    "delta_7d": 27470,
+    "delta_24h": 265,
+    "delta_7d": 27549,
     "delta_30d": null,
     "since_publish_24h": 0,
     "since_publish_7d": 27470,
@@ -89,26 +89,26 @@
     "thumb": "https://i.ytimg.com/vi/nMOGop8uZVM/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-15T12:00:15+09:00",
-    "age_hours": 175.3,
-    "views_absolute": 37141,
+    "age_hours": 184.4,
+    "views_absolute": 37220,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 37141,
-     "delta_24h": 247,
-     "delta_7d": 27470,
+     "views_now": 37220,
+     "delta_24h": 265,
+     "delta_7d": 27549,
      "delta_30d": null,
      "since_publish_24h": 0,
      "since_publish_7d": 27470,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 37964.0,
-    "lift_vs_game_baseline": 0.978,
+    "game_baseline_median_views": 38108.5,
+    "lift_vs_game_baseline": 0.977,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   },
   {
    "character_id": "nte-9f6a7d5a4b",
@@ -124,11 +124,11 @@
    "rank_absolute": 3,
    "rank_growth": null,
    "absolute": {
-    "views": 32605,
-    "lift_vs_game_baseline": 16.141
+    "views": 32663,
+    "lift_vs_game_baseline": 15.561
    },
    "growth": {
-    "delta_24h": 278,
+    "delta_24h": 235,
     "delta_7d": null,
     "delta_30d": null,
     "since_publish_24h": 11136,
@@ -142,26 +142,26 @@
     "thumb": "https://i.ytimg.com/vi/DtDmeDVSBdc/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-17T12:00:01+09:00",
-    "age_hours": 127.3,
-    "views_absolute": 32605,
+    "age_hours": 136.4,
+    "views_absolute": 32663,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 32605,
-     "delta_24h": 278,
+     "views_now": 32663,
+     "delta_24h": 235,
      "delta_7d": null,
      "delta_30d": null,
      "since_publish_24h": 11136,
      "since_publish_7d": null,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 2020.0,
-    "lift_vs_game_baseline": 16.141,
+    "game_baseline_median_views": 2099.0,
+    "lift_vs_game_baseline": 15.561,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0042GfGERAl0AzXR0j8TPA",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   },
   {
    "character_id": "starrail-bcb225e9c4",
@@ -177,11 +177,11 @@
    "rank_absolute": 4,
    "rank_growth": null,
    "absolute": {
-    "views": 23229,
-    "lift_vs_game_baseline": 0.231
+    "views": 23475,
+    "lift_vs_game_baseline": 0.205
    },
    "growth": {
-    "delta_24h": 594,
+    "delta_24h": 704,
     "delta_7d": null,
     "delta_30d": null,
     "since_publish_24h": 1104,
@@ -195,26 +195,26 @@
     "thumb": "https://i.ytimg.com/vi/rE0sntJ15Tw/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-16T12:00:00+09:00",
-    "age_hours": 151.3,
-    "views_absolute": 23229,
+    "age_hours": 160.4,
+    "views_absolute": 23475,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 23229,
-     "delta_24h": 594,
+     "views_now": 23475,
+     "delta_24h": 704,
      "delta_7d": null,
      "delta_30d": null,
      "since_publish_24h": 1104,
      "since_publish_7d": null,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 100470.5,
-    "lift_vs_game_baseline": 0.231,
+    "game_baseline_median_views": 114746.0,
+    "lift_vs_game_baseline": 0.205,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   },
   {
    "character_id": "nikke-e4a4529585",
@@ -230,12 +230,12 @@
    "rank_absolute": 5,
    "rank_growth": 5,
    "absolute": {
-    "views": 22751,
-    "lift_vs_game_baseline": 1.058
+    "views": 22764,
+    "lift_vs_game_baseline": 1.057
    },
    "growth": {
-    "delta_24h": 45,
-    "delta_7d": 324,
+    "delta_24h": 42,
+    "delta_7d": 337,
     "delta_30d": null,
     "since_publish_24h": 16061,
     "since_publish_7d": 19827,
@@ -248,26 +248,26 @@
     "thumb": "https://i.ytimg.com/vi/wQQ5kS5sJik/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-02T17:00:02+09:00",
-    "age_hours": 482.3,
-    "views_absolute": 22751,
+    "age_hours": 491.4,
+    "views_absolute": 22764,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 22751,
-     "delta_24h": 45,
-     "delta_7d": 324,
+     "views_now": 22764,
+     "delta_24h": 42,
+     "delta_7d": 337,
      "delta_30d": null,
      "since_publish_24h": 16061,
      "since_publish_7d": 19827,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 21510,
-    "lift_vs_game_baseline": 1.058,
+    "game_baseline_median_views": 21534,
+    "lift_vs_game_baseline": 1.057,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   },
   {
    "character_id": "nikke-5bca381411",
@@ -283,12 +283,12 @@
    "rank_absolute": 6,
    "rank_growth": 4,
    "absolute": {
-    "views": 21510,
+    "views": 21534,
     "lift_vs_game_baseline": 1.0
    },
    "growth": {
-    "delta_24h": 46,
-    "delta_7d": 518,
+    "delta_24h": 61,
+    "delta_7d": 542,
     "delta_30d": null,
     "since_publish_24h": 11483,
     "since_publish_7d": 15389,
@@ -301,26 +301,26 @@
     "thumb": "https://i.ytimg.com/vi/5TNvcxf6k4w/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-02T18:00:04+09:00",
-    "age_hours": 481.3,
-    "views_absolute": 21510,
+    "age_hours": 490.4,
+    "views_absolute": 21534,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 21510,
-     "delta_24h": 46,
-     "delta_7d": 518,
+     "views_now": 21534,
+     "delta_24h": 61,
+     "delta_7d": 542,
      "delta_30d": null,
      "since_publish_24h": 11483,
      "since_publish_7d": 15389,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 21510,
+    "game_baseline_median_views": 21534,
     "lift_vs_game_baseline": 1.0,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   },
   {
    "character_id": "genshin-anastasia",
@@ -336,7 +336,7 @@
    "rank_growth": 3,
    "absolute": {
     "views": 16914,
-    "lift_vs_game_baseline": 0.892
+    "lift_vs_game_baseline": 0.652
    },
    "growth": {
     "delta_24h": 0,
@@ -353,7 +353,7 @@
     "thumb": "https://i.ytimg.com/vi/WQ5557TmCZk/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-14T21:05:34+09:00",
-    "age_hours": 190.2,
+    "age_hours": 199.3,
     "views_absolute": 16914,
     "likes": null,
     "comments": null,
@@ -367,12 +367,12 @@
      "since_publish_7d": 8748,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 18955,
-    "lift_vs_game_baseline": 0.892,
+    "game_baseline_median_views": 25944,
+    "lift_vs_game_baseline": 0.652,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   },
   {
    "character_id": "genshin-danika",
@@ -388,10 +388,10 @@
    "rank_growth": 2,
    "absolute": {
     "views": 15734,
-    "lift_vs_game_baseline": 0.83
+    "lift_vs_game_baseline": 0.606
    },
    "growth": {
-    "delta_24h": 949,
+    "delta_24h": 805,
     "delta_7d": 14296,
     "delta_30d": null,
     "since_publish_24h": 9679,
@@ -405,26 +405,26 @@
     "thumb": "https://i.ytimg.com/vi/HLoQ07-SQ_s/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-15T13:04:01+09:00",
-    "age_hours": 174.3,
+    "age_hours": 183.3,
     "views_absolute": 15734,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
      "views_now": 15734,
-     "delta_24h": 949,
+     "delta_24h": 805,
      "delta_7d": 14296,
      "delta_30d": null,
      "since_publish_24h": 9679,
      "since_publish_7d": 14296,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 18955,
-    "lift_vs_game_baseline": 0.83,
+    "game_baseline_median_views": 25944,
+    "lift_vs_game_baseline": 0.606,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   },
   {
    "character_id": "starrail-5d50328471",
@@ -440,11 +440,11 @@
    "rank_absolute": 9,
    "rank_growth": null,
    "absolute": {
-    "views": 11382,
-    "lift_vs_game_baseline": 0.113
+    "views": 11454,
+    "lift_vs_game_baseline": 0.1
    },
    "growth": {
-    "delta_24h": 391,
+    "delta_24h": 330,
     "delta_7d": null,
     "delta_30d": null,
     "since_publish_24h": 5904,
@@ -458,26 +458,26 @@
     "thumb": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-17T12:00:11+09:00",
-    "age_hours": 127.3,
-    "views_absolute": 11382,
+    "age_hours": 136.4,
+    "views_absolute": 11454,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 11382,
-     "delta_24h": 391,
+     "views_now": 11454,
+     "delta_24h": 330,
      "delta_7d": null,
      "delta_30d": null,
      "since_publish_24h": 5904,
      "since_publish_7d": null,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 100470.5,
-    "lift_vs_game_baseline": 0.113,
+    "game_baseline_median_views": 114746.0,
+    "lift_vs_game_baseline": 0.1,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   }
  ],
  "growth_ranking": [
@@ -495,12 +495,12 @@
    "rank_absolute": 2,
    "rank_growth": 1,
    "absolute": {
-    "views": 37141,
-    "lift_vs_game_baseline": 0.978
+    "views": 37220,
+    "lift_vs_game_baseline": 0.977
    },
    "growth": {
-    "delta_24h": 247,
-    "delta_7d": 27470,
+    "delta_24h": 265,
+    "delta_7d": 27549,
     "delta_30d": null,
     "since_publish_24h": 0,
     "since_publish_7d": 27470,
@@ -513,26 +513,26 @@
     "thumb": "https://i.ytimg.com/vi/nMOGop8uZVM/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-15T12:00:15+09:00",
-    "age_hours": 175.3,
-    "views_absolute": 37141,
+    "age_hours": 184.4,
+    "views_absolute": 37220,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 37141,
-     "delta_24h": 247,
-     "delta_7d": 27470,
+     "views_now": 37220,
+     "delta_24h": 265,
+     "delta_7d": 27549,
      "delta_30d": null,
      "since_publish_24h": 0,
      "since_publish_7d": 27470,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 37964.0,
-    "lift_vs_game_baseline": 0.978,
+    "game_baseline_median_views": 38108.5,
+    "lift_vs_game_baseline": 0.977,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   },
   {
    "character_id": "genshin-danika",
@@ -548,10 +548,10 @@
    "rank_growth": 2,
    "absolute": {
     "views": 15734,
-    "lift_vs_game_baseline": 0.83
+    "lift_vs_game_baseline": 0.606
    },
    "growth": {
-    "delta_24h": 949,
+    "delta_24h": 805,
     "delta_7d": 14296,
     "delta_30d": null,
     "since_publish_24h": 9679,
@@ -565,26 +565,26 @@
     "thumb": "https://i.ytimg.com/vi/HLoQ07-SQ_s/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-15T13:04:01+09:00",
-    "age_hours": 174.3,
+    "age_hours": 183.3,
     "views_absolute": 15734,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
      "views_now": 15734,
-     "delta_24h": 949,
+     "delta_24h": 805,
      "delta_7d": 14296,
      "delta_30d": null,
      "since_publish_24h": 9679,
      "since_publish_7d": 14296,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 18955,
-    "lift_vs_game_baseline": 0.83,
+    "game_baseline_median_views": 25944,
+    "lift_vs_game_baseline": 0.606,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   },
   {
    "character_id": "genshin-anastasia",
@@ -600,7 +600,7 @@
    "rank_growth": 3,
    "absolute": {
     "views": 16914,
-    "lift_vs_game_baseline": 0.892
+    "lift_vs_game_baseline": 0.652
    },
    "growth": {
     "delta_24h": 0,
@@ -617,7 +617,7 @@
     "thumb": "https://i.ytimg.com/vi/WQ5557TmCZk/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-14T21:05:34+09:00",
-    "age_hours": 190.2,
+    "age_hours": 199.3,
     "views_absolute": 16914,
     "likes": null,
     "comments": null,
@@ -631,12 +631,12 @@
      "since_publish_7d": 8748,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 18955,
-    "lift_vs_game_baseline": 0.892,
+    "game_baseline_median_views": 25944,
+    "lift_vs_game_baseline": 0.652,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   },
   {
    "character_id": "nikke-5bca381411",
@@ -652,12 +652,12 @@
    "rank_absolute": 6,
    "rank_growth": 4,
    "absolute": {
-    "views": 21510,
+    "views": 21534,
     "lift_vs_game_baseline": 1.0
    },
    "growth": {
-    "delta_24h": 46,
-    "delta_7d": 518,
+    "delta_24h": 61,
+    "delta_7d": 542,
     "delta_30d": null,
     "since_publish_24h": 11483,
     "since_publish_7d": 15389,
@@ -670,26 +670,26 @@
     "thumb": "https://i.ytimg.com/vi/5TNvcxf6k4w/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-02T18:00:04+09:00",
-    "age_hours": 481.3,
-    "views_absolute": 21510,
+    "age_hours": 490.4,
+    "views_absolute": 21534,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 21510,
-     "delta_24h": 46,
-     "delta_7d": 518,
+     "views_now": 21534,
+     "delta_24h": 61,
+     "delta_7d": 542,
      "delta_30d": null,
      "since_publish_24h": 11483,
      "since_publish_7d": 15389,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 21510,
+    "game_baseline_median_views": 21534,
     "lift_vs_game_baseline": 1.0,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   },
   {
    "character_id": "nikke-e4a4529585",
@@ -705,12 +705,12 @@
    "rank_absolute": 5,
    "rank_growth": 5,
    "absolute": {
-    "views": 22751,
-    "lift_vs_game_baseline": 1.058
+    "views": 22764,
+    "lift_vs_game_baseline": 1.057
    },
    "growth": {
-    "delta_24h": 45,
-    "delta_7d": 324,
+    "delta_24h": 42,
+    "delta_7d": 337,
     "delta_30d": null,
     "since_publish_24h": 16061,
     "since_publish_7d": 19827,
@@ -723,26 +723,26 @@
     "thumb": "https://i.ytimg.com/vi/wQQ5kS5sJik/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-02T17:00:02+09:00",
-    "age_hours": 482.3,
-    "views_absolute": 22751,
+    "age_hours": 491.4,
+    "views_absolute": 22764,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 22751,
-     "delta_24h": 45,
-     "delta_7d": 324,
+     "views_now": 22764,
+     "delta_24h": 42,
+     "delta_7d": 337,
      "delta_30d": null,
      "since_publish_24h": 16061,
      "since_publish_7d": 19827,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 21510,
-    "lift_vs_game_baseline": 1.058,
+    "game_baseline_median_views": 21534,
+    "lift_vs_game_baseline": 1.057,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00"
+   "last_updated": "2026-12-23T04:23:02+09:00"
   }
  ],
  "all": [
@@ -760,10 +760,10 @@
    "rank_growth": 2,
    "absolute": {
     "views": 15734,
-    "lift_vs_game_baseline": 0.83
+    "lift_vs_game_baseline": 0.606
    },
    "growth": {
-    "delta_24h": 949,
+    "delta_24h": 805,
     "delta_7d": 14296,
     "delta_30d": null,
     "since_publish_24h": 9679,
@@ -777,27 +777,33 @@
     "thumb": "https://i.ytimg.com/vi/HLoQ07-SQ_s/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-15T13:04:01+09:00",
-    "age_hours": 174.3,
+    "age_hours": 183.3,
     "views_absolute": 15734,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
      "views_now": 15734,
-     "delta_24h": 949,
+     "delta_24h": 805,
      "delta_7d": 14296,
      "delta_30d": null,
      "since_publish_24h": 9679,
      "since_publish_7d": 14296,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 18955,
-    "lift_vs_game_baseline": 0.83,
+    "game_baseline_median_views": 25944,
+    "lift_vs_game_baseline": 0.606,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00",
-   "related_posts": []
+   "last_updated": "2026-12-23T04:23:02+09:00",
+   "related_posts": [
+    {
+     "title": "원신 7.3 12월 16일 오픈 | 아나스타샤&middot;다니카 전반 기원 1월 5일까지, 알료샤는 임무로 무료",
+     "url": "https://news84034.tistory.com/102",
+     "published": "Sun, 20 Dec 2026 10:43:59 +0900"
+    }
+   ]
   },
   {
    "character_id": "genshin-anastasia",
@@ -813,7 +819,7 @@
    "rank_growth": 3,
    "absolute": {
     "views": 16914,
-    "lift_vs_game_baseline": 0.892
+    "lift_vs_game_baseline": 0.652
    },
    "growth": {
     "delta_24h": 0,
@@ -830,7 +836,7 @@
     "thumb": "https://i.ytimg.com/vi/WQ5557TmCZk/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-14T21:05:34+09:00",
-    "age_hours": 190.2,
+    "age_hours": 199.3,
     "views_absolute": 16914,
     "likes": null,
     "comments": null,
@@ -844,13 +850,19 @@
      "since_publish_7d": 8748,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 18955,
-    "lift_vs_game_baseline": 0.892,
+    "game_baseline_median_views": 25944,
+    "lift_vs_game_baseline": 0.652,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00",
-   "related_posts": []
+   "last_updated": "2026-12-23T04:23:02+09:00",
+   "related_posts": [
+    {
+     "title": "원신 7.3 12월 16일 오픈 | 아나스타샤&middot;다니카 전반 기원 1월 5일까지, 알료샤는 임무로 무료",
+     "url": "https://news84034.tistory.com/102",
+     "published": "Sun, 20 Dec 2026 10:43:59 +0900"
+    }
+   ]
   },
   {
    "character_id": "nikke-e4a4529585",
@@ -866,12 +878,12 @@
    "rank_absolute": 5,
    "rank_growth": 5,
    "absolute": {
-    "views": 22751,
-    "lift_vs_game_baseline": 1.058
+    "views": 22764,
+    "lift_vs_game_baseline": 1.057
    },
    "growth": {
-    "delta_24h": 45,
-    "delta_7d": 324,
+    "delta_24h": 42,
+    "delta_7d": 337,
     "delta_30d": null,
     "since_publish_24h": 16061,
     "since_publish_7d": 19827,
@@ -884,26 +896,26 @@
     "thumb": "https://i.ytimg.com/vi/wQQ5kS5sJik/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-02T17:00:02+09:00",
-    "age_hours": 482.3,
-    "views_absolute": 22751,
+    "age_hours": 491.4,
+    "views_absolute": 22764,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 22751,
-     "delta_24h": 45,
-     "delta_7d": 324,
+     "views_now": 22764,
+     "delta_24h": 42,
+     "delta_7d": 337,
      "delta_30d": null,
      "since_publish_24h": 16061,
      "since_publish_7d": 19827,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 21510,
-    "lift_vs_game_baseline": 1.058,
+    "game_baseline_median_views": 21534,
+    "lift_vs_game_baseline": 1.057,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "related_posts": []
   },
   {
@@ -920,12 +932,12 @@
    "rank_absolute": 6,
    "rank_growth": 4,
    "absolute": {
-    "views": 21510,
+    "views": 21534,
     "lift_vs_game_baseline": 1.0
    },
    "growth": {
-    "delta_24h": 46,
-    "delta_7d": 518,
+    "delta_24h": 61,
+    "delta_7d": 542,
     "delta_30d": null,
     "since_publish_24h": 11483,
     "since_publish_7d": 15389,
@@ -938,26 +950,26 @@
     "thumb": "https://i.ytimg.com/vi/5TNvcxf6k4w/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-02T18:00:04+09:00",
-    "age_hours": 481.3,
-    "views_absolute": 21510,
+    "age_hours": 490.4,
+    "views_absolute": 21534,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 21510,
-     "delta_24h": 46,
-     "delta_7d": 518,
+     "views_now": 21534,
+     "delta_24h": 61,
+     "delta_7d": 542,
      "delta_30d": null,
      "since_publish_24h": 11483,
      "since_publish_7d": 15389,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 21510,
+    "game_baseline_median_views": 21534,
     "lift_vs_game_baseline": 1.0,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "related_posts": []
   },
   {
@@ -974,11 +986,11 @@
    "rank_absolute": 3,
    "rank_growth": null,
    "absolute": {
-    "views": 32605,
-    "lift_vs_game_baseline": 16.141
+    "views": 32663,
+    "lift_vs_game_baseline": 15.561
    },
    "growth": {
-    "delta_24h": 278,
+    "delta_24h": 235,
     "delta_7d": null,
     "delta_30d": null,
     "since_publish_24h": 11136,
@@ -992,27 +1004,33 @@
     "thumb": "https://i.ytimg.com/vi/DtDmeDVSBdc/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-17T12:00:01+09:00",
-    "age_hours": 127.3,
-    "views_absolute": 32605,
+    "age_hours": 136.4,
+    "views_absolute": 32663,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 32605,
-     "delta_24h": 278,
+     "views_now": 32663,
+     "delta_24h": 235,
      "delta_7d": null,
      "delta_30d": null,
      "since_publish_24h": 11136,
      "since_publish_7d": null,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 2020.0,
-    "lift_vs_game_baseline": 16.141,
+    "game_baseline_median_views": 2099.0,
+    "lift_vs_game_baseline": 15.561,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0042GfGERAl0AzXR0j8TPA",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00",
-   "related_posts": []
+   "last_updated": "2026-12-23T04:23:02+09:00",
+   "related_posts": [
+    {
+     "title": "이환 1.6 방송 정리 | 12월 23일 니샤 전반&middot;앨리 후반, 출석 주사위 10개까지",
+     "url": "https://news84034.tistory.com/103",
+     "published": "Sun, 20 Dec 2026 13:13:00 +0900"
+    }
+   ]
   },
   {
    "character_id": "trickcal-6bff4f1fa3",
@@ -1040,7 +1058,7 @@
     "since_publish_30d": null
    },
    "pv": null,
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "related_posts": []
   },
   {
@@ -1069,7 +1087,7 @@
     "since_publish_30d": null
    },
    "pv": null,
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "related_posts": []
   },
   {
@@ -1098,7 +1116,7 @@
     "since_publish_30d": null
    },
    "pv": null,
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "related_posts": []
   },
   {
@@ -1127,7 +1145,7 @@
     "since_publish_30d": null
    },
    "pv": null,
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "related_posts": []
   },
   {
@@ -1144,12 +1162,12 @@
    "rank_absolute": 2,
    "rank_growth": 1,
    "absolute": {
-    "views": 37141,
-    "lift_vs_game_baseline": 0.978
+    "views": 37220,
+    "lift_vs_game_baseline": 0.977
    },
    "growth": {
-    "delta_24h": 247,
-    "delta_7d": 27470,
+    "delta_24h": 265,
+    "delta_7d": 27549,
     "delta_30d": null,
     "since_publish_24h": 0,
     "since_publish_7d": 27470,
@@ -1162,27 +1180,33 @@
     "thumb": "https://i.ytimg.com/vi/nMOGop8uZVM/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-15T12:00:15+09:00",
-    "age_hours": 175.3,
-    "views_absolute": 37141,
+    "age_hours": 184.4,
+    "views_absolute": 37220,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 37141,
-     "delta_24h": 247,
-     "delta_7d": 27470,
+     "views_now": 37220,
+     "delta_24h": 265,
+     "delta_7d": 27549,
      "delta_30d": null,
      "since_publish_24h": 0,
      "since_publish_7d": 27470,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 37964.0,
-    "lift_vs_game_baseline": 0.978,
+    "game_baseline_median_views": 38108.5,
+    "lift_vs_game_baseline": 0.977,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00",
-   "related_posts": []
+   "last_updated": "2026-12-23T04:23:02+09:00",
+   "related_posts": [
+    {
+     "title": "엔드필드 12월 16일 로시 복각&middot;미미노 무료 시작 | 케르는 12월 23일까지, 미미노부터 받자",
+     "url": "https://news84034.tistory.com/101",
+     "published": "Sat, 19 Dec 2026 21:49:32 +0900"
+    }
+   ]
   },
   {
    "character_id": "starrail-bcb225e9c4",
@@ -1198,11 +1222,11 @@
    "rank_absolute": 4,
    "rank_growth": null,
    "absolute": {
-    "views": 23229,
-    "lift_vs_game_baseline": 0.231
+    "views": 23475,
+    "lift_vs_game_baseline": 0.205
    },
    "growth": {
-    "delta_24h": 594,
+    "delta_24h": 704,
     "delta_7d": null,
     "delta_30d": null,
     "since_publish_24h": 1104,
@@ -1216,26 +1240,26 @@
     "thumb": "https://i.ytimg.com/vi/rE0sntJ15Tw/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-16T12:00:00+09:00",
-    "age_hours": 151.3,
-    "views_absolute": 23229,
+    "age_hours": 160.4,
+    "views_absolute": 23475,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 23229,
-     "delta_24h": 594,
+     "views_now": 23475,
+     "delta_24h": 704,
      "delta_7d": null,
      "delta_30d": null,
      "since_publish_24h": 1104,
      "since_publish_7d": null,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 100470.5,
-    "lift_vs_game_baseline": 0.231,
+    "game_baseline_median_views": 114746.0,
+    "lift_vs_game_baseline": 0.205,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "related_posts": []
   },
   {
@@ -1252,11 +1276,11 @@
    "rank_absolute": 9,
    "rank_growth": null,
    "absolute": {
-    "views": 11382,
-    "lift_vs_game_baseline": 0.113
+    "views": 11454,
+    "lift_vs_game_baseline": 0.1
    },
    "growth": {
-    "delta_24h": 391,
+    "delta_24h": 330,
     "delta_7d": null,
     "delta_30d": null,
     "since_publish_24h": 5904,
@@ -1270,26 +1294,26 @@
     "thumb": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-17T12:00:11+09:00",
-    "age_hours": 127.3,
-    "views_absolute": 11382,
+    "age_hours": 136.4,
+    "views_absolute": 11454,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 11382,
-     "delta_24h": 391,
+     "views_now": 11454,
+     "delta_24h": 330,
      "delta_7d": null,
      "delta_30d": null,
      "since_publish_24h": 5904,
      "since_publish_7d": null,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 100470.5,
-    "lift_vs_game_baseline": 0.113,
+    "game_baseline_median_views": 114746.0,
+    "lift_vs_game_baseline": 0.1,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "related_posts": []
   },
   {
@@ -1306,11 +1330,11 @@
    "rank_absolute": 1,
    "rank_growth": null,
    "absolute": {
-    "views": 226078,
-    "lift_vs_game_baseline": 1.271
+    "views": 237568,
+    "lift_vs_game_baseline": 1.099
    },
    "growth": {
-    "delta_24h": 138346,
+    "delta_24h": 148951,
     "delta_7d": null,
     "delta_30d": null,
     "since_publish_24h": 32445,
@@ -1324,27 +1348,33 @@
     "thumb": "https://i.ytimg.com/vi/nzz8byxf1fk/hqdefault.jpg",
     "channel_region": "Global",
     "published": "2026-12-18T12:00:34+09:00",
-    "age_hours": 103.3,
-    "views_absolute": 226078,
+    "age_hours": 112.4,
+    "views_absolute": 237568,
     "likes": null,
     "comments": null,
     "likes_comments_status": "미연동",
     "deltas": {
-     "views_now": 226078,
-     "delta_24h": 138346,
+     "views_now": 237568,
+     "delta_24h": 148951,
      "delta_7d": null,
      "delta_30d": null,
      "since_publish_24h": 32445,
      "since_publish_7d": null,
      "since_publish_30d": null
     },
-    "game_baseline_median_views": 177885,
-    "lift_vs_game_baseline": 1.271,
+    "game_baseline_median_views": 216112,
+    "lift_vs_game_baseline": 1.099,
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKuq0c-RXYaulECSuu5hFug",
-    "fetched_at": "2026-12-22T19:20:22+09:00"
+    "fetched_at": "2026-12-23T04:23:02+09:00"
    },
-   "last_updated": "2026-12-22T19:20:22+09:00",
-   "related_posts": []
+   "last_updated": "2026-12-23T04:23:02+09:00",
+   "related_posts": [
+    {
+     "title": "명조 안나 트레일러 판돈 공개 | 내일 12월 22일 4.0 점검 오전 5시부터 낮 12시까지",
+     "url": "https://news84034.tistory.com/106",
+     "published": "Mon, 21 Dec 2026 13:54:21 +0900"
+    }
+   ]
   },
   {
    "character_id": "trickcal-1dc87b3c3e",
@@ -1372,7 +1402,7 @@
     "since_publish_30d": null
    },
    "pv": null,
-   "last_updated": "2026-12-22T19:20:22+09:00",
+   "last_updated": "2026-12-23T04:23:02+09:00",
    "related_posts": []
   }
  ],

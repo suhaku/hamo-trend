@@ -10,13 +10,13 @@
  "is_rerun": false,
  "reveal_date": "2026-12-17",
  "first_seen_at": "2026-12-17T22:17:04+09:00",
- "last_seen_at": "2026-12-22T19:24:42+09:00",
+ "last_seen_at": "2026-12-23T04:27:02+09:00",
  "alltime_rank": 2,
- "peak_pv_views": 226078.0,
+ "peak_pv_views": 237568.0,
  "peak_lift": 1.464,
  "peak_trends": null,
  "recorded_deltas": {
-  "d24h": 138346.0,
+  "d24h": 148951.0,
   "d7d": null,
   "d30d": null
  },
@@ -110,6 +110,11 @@
    "at": "2026-12-22T19:24:42+09:00",
    "video_id": "nzz8byxf1fk",
    "views": 226078.0
+  },
+  {
+   "at": "2026-12-23T04:27:02+09:00",
+   "video_id": "nzz8byxf1fk",
+   "views": 237568.0
   }
  ],
  "pv_series_by_video": [
@@ -194,6 +199,10 @@
     {
      "at": "2026-12-22T19:24:42+09:00",
      "views": 226078.0
+    },
+    {
+     "at": "2026-12-23T04:27:02+09:00",
+     "views": 237568.0
     }
    ]
   }
@@ -217,7 +226,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 226078.0,
+   "peak_pv_views": 237568.0,
    "alltime_rank": 2
   }
  ],
@@ -230,11 +239,17 @@
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 226078,
-  "lift_vs_game_baseline": 1.271,
+  "absolute_views": 237568,
+  "lift_vs_game_baseline": 1.099,
   "growth_rate_7d": null,
-  "related_posts": [],
-  "last_updated": "2026-12-22T19:24:42+09:00",
+  "related_posts": [
+   {
+    "title": "명조 안나 트레일러 판돈 공개 | 내일 12월 22일 4.0 점검 오전 5시부터 낮 12시까지",
+    "url": "https://news84034.tistory.com/106",
+    "published": "Mon, 21 Dec 2026 13:54:21 +0900"
+   }
+  ],
+  "last_updated": "2026-12-23T04:27:02+09:00",
   "note": "current score does not include all-time records"
  }
 }
