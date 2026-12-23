@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-23T04:27:02+09:00",
+ "generated_at": "2026-12-23T10:30:38+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -23,8 +23,8 @@
    "score": 100.0,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 237568,
-    "youtube_pv_lift": 1.099,
+    "youtube_pv_views": 287765,
+    "youtube_pv_lift": 1.053,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -37,9 +37,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 237568,
+   "absolute_views": 287765,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
+   "last_updated": "2026-12-23T10:30:38+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -58,15 +58,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.099,
-   "pv_video_id": "nzz8byxf1fk",
-   "related_posts": [
-    {
-     "title": "명조 안나 트레일러 판돈 공개 | 내일 12월 22일 4.0 점검 오전 5시부터 낮 12시까지",
-     "url": "https://news84034.tistory.com/106",
-     "published": "Mon, 21 Dec 2026 13:54:21 +0900"
-    }
-   ],
+   "lift_vs_game_baseline": 1.053,
+   "pv_video_id": "GRsT64gha6s",
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -82,11 +76,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 2,
-   "score": 85.03,
+   "score": 83.73,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 37220,
-    "youtube_pv_lift": 0.977,
+    "youtube_pv_views": 37233,
+    "youtube_pv_lift": 0.976,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -99,10 +93,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 37220,
-   "growth_rate_7d": 27549,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 85.03,
+   "absolute_views": 37233,
+   "growth_rate_7d": 27562,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 83.73,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -112,7 +106,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 85.03
+    "youtube_pv": 83.73
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -120,15 +114,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.977,
+   "lift_vs_game_baseline": 0.976,
    "pv_video_id": "nMOGop8uZVM",
-   "related_posts": [
-    {
-     "title": "엔드필드 12월 16일 로시 복각&middot;미미노 무료 시작 | 케르는 12월 23일까지, 미미노부터 받자",
-     "url": "https://news84034.tistory.com/101",
-     "published": "Sat, 19 Dec 2026 21:49:32 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -144,11 +132,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 3,
-   "score": 83.97,
+   "score": 82.7,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 32663,
-    "youtube_pv_lift": 15.561,
+    "youtube_pv_views": 32720,
+    "youtube_pv_lift": 15.336,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -161,10 +149,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 32663,
+   "absolute_views": 32720,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 83.97,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 82.7,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -174,7 +162,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 83.97
+    "youtube_pv": 82.7
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -182,15 +170,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 15.561,
+   "lift_vs_game_baseline": 15.336,
    "pv_video_id": "DtDmeDVSBdc",
-   "related_posts": [
-    {
-     "title": "이환 1.6 방송 정리 | 12월 23일 니샤 전반&middot;앨리 후반, 출석 주사위 10개까지",
-     "url": "https://news84034.tistory.com/103",
-     "published": "Sun, 20 Dec 2026 13:13:00 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -206,11 +188,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 4,
-   "score": 81.3,
+   "score": 80.08,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 23475,
-    "youtube_pv_lift": 0.205,
+    "youtube_pv_views": 23536,
+    "youtube_pv_lift": 0.2,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -223,10 +205,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 23475,
+   "absolute_views": 23536,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 81.3,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 80.08,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -236,7 +218,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 81.3
+    "youtube_pv": 80.08
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -244,70 +226,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.205,
+   "lift_vs_game_baseline": 0.2,
    "pv_video_id": "rE0sntJ15Tw",
    "related_posts": [],
-   "x": {
-    "status": "데이터 없음"
-   }
-  },
-  {
-   "character_id": "genshin-anastasia",
-   "name": {
-    "ko": "아나스타샤",
-    "en": null
-   },
-   "game_id": "genshin",
-   "hold": false,
-   "hold_reason": null,
-   "rank": 5,
-   "score": 78.65,
-   "reliability": 0.5,
-   "signals": {
-    "youtube_pv_views": 16914,
-    "youtube_pv_lift": 0.652,
-    "google_trends": null,
-    "google_trends_lift": null,
-    "x": null,
-    "community": null
-   },
-   "signals_status": {
-    "youtube_pv_views": "ok",
-    "google_trends": "미연동",
-    "x": "데이터 없음",
-    "community": "데이터 없음",
-    "likes_comments": "미연동"
-   },
-   "absolute_views": 16914,
-   "growth_rate_7d": 8748,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 78.65,
-   "coverage": 0.5,
-   "provisional": true,
-   "used_weights": {
-    "youtube_pv": 1.0
-   },
-   "present_signals": [
-    "youtube_pv"
-   ],
-   "signal_scores_0_100": {
-    "youtube_pv": 78.65
-   },
-   "weights_config": {
-    "youtube_pv": 0.35,
-    "google_trends": 0.25,
-    "x": 0.2,
-    "community": 0.2
-   },
-   "lift_vs_game_baseline": 0.652,
-   "pv_video_id": "WQ5557TmCZk",
-   "related_posts": [
-    {
-     "title": "원신 7.3 12월 16일 오픈 | 아나스타샤&middot;다니카 전반 기원 1월 5일까지, 알료샤는 임무로 무료",
-     "url": "https://news84034.tistory.com/102",
-     "published": "Sun, 20 Dec 2026 10:43:59 +0900"
-    }
-   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -322,11 +243,11 @@
    "game_id": "nikke",
    "hold": false,
    "hold_reason": null,
-   "rank": 6,
-   "score": 78.24,
+   "rank": 5,
+   "score": 77.46,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 22764,
+    "youtube_pv_views": 22765,
     "youtube_pv_lift": 1.057,
     "google_trends": null,
     "google_trends_lift": null,
@@ -345,10 +266,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 22764,
-   "growth_rate_7d": 337,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 78.24,
+   "absolute_views": 22765,
+   "growth_rate_7d": 338,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 77.46,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -360,7 +281,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 81.05,
+    "youtube_pv": 79.82,
     "x": 73.32
    },
    "weights_config": {
@@ -382,6 +303,61 @@
    }
   },
   {
+   "character_id": "genshin-anastasia",
+   "name": {
+    "ko": "아나스타샤",
+    "en": null
+   },
+   "game_id": "genshin",
+   "hold": false,
+   "hold_reason": null,
+   "rank": 6,
+   "score": 77.45,
+   "reliability": 0.5,
+   "signals": {
+    "youtube_pv_views": 16914,
+    "youtube_pv_lift": 0.642,
+    "google_trends": null,
+    "google_trends_lift": null,
+    "x": null,
+    "community": null
+   },
+   "signals_status": {
+    "youtube_pv_views": "ok",
+    "google_trends": "미연동",
+    "x": "데이터 없음",
+    "community": "데이터 없음",
+    "likes_comments": "미연동"
+   },
+   "absolute_views": 16914,
+   "growth_rate_7d": 8748,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 77.45,
+   "coverage": 0.5,
+   "provisional": true,
+   "used_weights": {
+    "youtube_pv": 1.0
+   },
+   "present_signals": [
+    "youtube_pv"
+   ],
+   "signal_scores_0_100": {
+    "youtube_pv": 77.45
+   },
+   "weights_config": {
+    "youtube_pv": 0.35,
+    "google_trends": 0.25,
+    "x": 0.2,
+    "community": 0.2
+   },
+   "lift_vs_game_baseline": 0.642,
+   "pv_video_id": "WQ5557TmCZk",
+   "related_posts": [],
+   "x": {
+    "status": "데이터 없음"
+   }
+  },
+  {
    "character_id": "genshin-danika",
    "name": {
     "ko": "다니카",
@@ -391,11 +367,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 7,
-   "score": 78.07,
+   "score": 76.88,
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 15734,
-    "youtube_pv_lift": 0.606,
+    "youtube_pv_lift": 0.597,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -410,8 +386,8 @@
    },
    "absolute_views": 15734,
    "growth_rate_7d": 14296,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 78.07,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 76.88,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -421,7 +397,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 78.07
+    "youtube_pv": 76.88
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -429,15 +405,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.606,
+   "lift_vs_game_baseline": 0.597,
    "pv_video_id": "HLoQ07-SQ_s",
-   "related_posts": [
-    {
-     "title": "원신 7.3 12월 16일 오픈 | 아나스타샤&middot;다니카 전반 기원 1월 5일까지, 알료샤는 임무로 무료",
-     "url": "https://news84034.tistory.com/102",
-     "published": "Sun, 20 Dec 2026 10:43:59 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -453,10 +423,10 @@
    "hold": false,
    "hold_reason": null,
    "rank": 8,
-   "score": 77.54,
+   "score": 76.76,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 21534,
+    "youtube_pv_views": 21537,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -475,10 +445,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 21534,
-   "growth_rate_7d": 542,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 77.54,
+   "absolute_views": 21537,
+   "growth_rate_7d": 545,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 76.76,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -490,7 +460,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 80.6,
+    "youtube_pv": 79.38,
     "x": 72.18
    },
    "weights_config": {
@@ -522,11 +492,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 9,
-   "score": 75.51,
+   "score": 74.41,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 11454,
-    "youtube_pv_lift": 0.1,
+    "youtube_pv_views": 11529,
+    "youtube_pv_lift": 0.098,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -539,10 +509,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 11454,
+   "absolute_views": 11529,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 75.51,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 74.41,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -552,7 +522,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 75.51
+    "youtube_pv": 74.41
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -560,7 +530,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.1,
+   "lift_vs_game_baseline": 0.098,
    "pv_video_id": "UIMRgRR0Uls",
    "related_posts": [],
    "x": {
@@ -599,7 +569,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
+   "last_updated": "2026-12-23T10:30:38+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -649,7 +619,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
+   "last_updated": "2026-12-23T10:30:38+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -699,7 +669,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
+   "last_updated": "2026-12-23T10:30:38+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -749,7 +719,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
+   "last_updated": "2026-12-23T10:30:38+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -799,7 +769,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
+   "last_updated": "2026-12-23T10:30:38+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -831,11 +801,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 7,
-   "score": 78.07,
+   "score": 76.88,
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 15734,
-    "youtube_pv_lift": 0.606,
+    "youtube_pv_lift": 0.597,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -850,8 +820,8 @@
    },
    "absolute_views": 15734,
    "growth_rate_7d": 14296,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 78.07,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 76.88,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -861,7 +831,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 78.07
+    "youtube_pv": 76.88
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -869,15 +839,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.606,
+   "lift_vs_game_baseline": 0.597,
    "pv_video_id": "HLoQ07-SQ_s",
-   "related_posts": [
-    {
-     "title": "원신 7.3 12월 16일 오픈 | 아나스타샤&middot;다니카 전반 기원 1월 5일까지, 알료샤는 임무로 무료",
-     "url": "https://news84034.tistory.com/102",
-     "published": "Sun, 20 Dec 2026 10:43:59 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -891,12 +855,12 @@
    "game_id": "genshin",
    "hold": false,
    "hold_reason": null,
-   "rank": 5,
-   "score": 78.65,
+   "rank": 6,
+   "score": 77.45,
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 16914,
-    "youtube_pv_lift": 0.652,
+    "youtube_pv_lift": 0.642,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -911,8 +875,8 @@
    },
    "absolute_views": 16914,
    "growth_rate_7d": 8748,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 78.65,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 77.45,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -922,7 +886,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 78.65
+    "youtube_pv": 77.45
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -930,15 +894,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.652,
+   "lift_vs_game_baseline": 0.642,
    "pv_video_id": "WQ5557TmCZk",
-   "related_posts": [
-    {
-     "title": "원신 7.3 12월 16일 오픈 | 아나스타샤&middot;다니카 전반 기원 1월 5일까지, 알료샤는 임무로 무료",
-     "url": "https://news84034.tistory.com/102",
-     "published": "Sun, 20 Dec 2026 10:43:59 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -953,11 +911,11 @@
    "game_id": "nikke",
    "hold": false,
    "hold_reason": null,
-   "rank": 6,
-   "score": 78.24,
+   "rank": 5,
+   "score": 77.46,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 22764,
+    "youtube_pv_views": 22765,
     "youtube_pv_lift": 1.057,
     "google_trends": null,
     "google_trends_lift": null,
@@ -976,10 +934,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 22764,
-   "growth_rate_7d": 337,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 78.24,
+   "absolute_views": 22765,
+   "growth_rate_7d": 338,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 77.46,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -991,7 +949,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 81.05,
+    "youtube_pv": 79.82,
     "x": 73.32
    },
    "weights_config": {
@@ -1023,10 +981,10 @@
    "hold": false,
    "hold_reason": null,
    "rank": 8,
-   "score": 77.54,
+   "score": 76.76,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 21534,
+    "youtube_pv_views": 21537,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -1045,10 +1003,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 21534,
-   "growth_rate_7d": 542,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 77.54,
+   "absolute_views": 21537,
+   "growth_rate_7d": 545,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 76.76,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -1060,7 +1018,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 80.6,
+    "youtube_pv": 79.38,
     "x": 72.18
    },
    "weights_config": {
@@ -1092,11 +1050,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 3,
-   "score": 83.97,
+   "score": 82.7,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 32663,
-    "youtube_pv_lift": 15.561,
+    "youtube_pv_views": 32720,
+    "youtube_pv_lift": 15.336,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1109,10 +1067,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 32663,
+   "absolute_views": 32720,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 83.97,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 82.7,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1122,7 +1080,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 83.97
+    "youtube_pv": 82.7
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1130,15 +1088,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 15.561,
+   "lift_vs_game_baseline": 15.336,
    "pv_video_id": "DtDmeDVSBdc",
-   "related_posts": [
-    {
-     "title": "이환 1.6 방송 정리 | 12월 23일 니샤 전반&middot;앨리 후반, 출석 주사위 10개까지",
-     "url": "https://news84034.tistory.com/103",
-     "published": "Sun, 20 Dec 2026 13:13:00 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -1173,7 +1125,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
+   "last_updated": "2026-12-23T10:30:38+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1223,7 +1175,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
+   "last_updated": "2026-12-23T10:30:38+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1273,7 +1225,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
+   "last_updated": "2026-12-23T10:30:38+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1323,7 +1275,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
+   "last_updated": "2026-12-23T10:30:38+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1354,11 +1306,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 2,
-   "score": 85.03,
+   "score": 83.73,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 37220,
-    "youtube_pv_lift": 0.977,
+    "youtube_pv_views": 37233,
+    "youtube_pv_lift": 0.976,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1371,10 +1323,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 37220,
-   "growth_rate_7d": 27549,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 85.03,
+   "absolute_views": 37233,
+   "growth_rate_7d": 27562,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 83.73,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1384,7 +1336,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 85.03
+    "youtube_pv": 83.73
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1392,15 +1344,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.977,
+   "lift_vs_game_baseline": 0.976,
    "pv_video_id": "nMOGop8uZVM",
-   "related_posts": [
-    {
-     "title": "엔드필드 12월 16일 로시 복각&middot;미미노 무료 시작 | 케르는 12월 23일까지, 미미노부터 받자",
-     "url": "https://news84034.tistory.com/101",
-     "published": "Sat, 19 Dec 2026 21:49:32 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -1416,11 +1362,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 4,
-   "score": 81.3,
+   "score": 80.08,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 23475,
-    "youtube_pv_lift": 0.205,
+    "youtube_pv_views": 23536,
+    "youtube_pv_lift": 0.2,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1433,10 +1379,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 23475,
+   "absolute_views": 23536,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 81.3,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 80.08,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1446,7 +1392,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 81.3
+    "youtube_pv": 80.08
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1454,7 +1400,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.205,
+   "lift_vs_game_baseline": 0.2,
    "pv_video_id": "rE0sntJ15Tw",
    "related_posts": [],
    "x": {
@@ -1472,11 +1418,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 9,
-   "score": 75.51,
+   "score": 74.41,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 11454,
-    "youtube_pv_lift": 0.1,
+    "youtube_pv_views": 11529,
+    "youtube_pv_lift": 0.098,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1489,10 +1435,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 11454,
+   "absolute_views": 11529,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
-   "score_raw": 75.51,
+   "last_updated": "2026-12-23T10:30:38+09:00",
+   "score_raw": 74.41,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1502,7 +1448,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 75.51
+    "youtube_pv": 74.41
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1510,7 +1456,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.1,
+   "lift_vs_game_baseline": 0.098,
    "pv_video_id": "UIMRgRR0Uls",
    "related_posts": [],
    "x": {
@@ -1531,8 +1477,8 @@
    "score": 100.0,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 237568,
-    "youtube_pv_lift": 1.099,
+    "youtube_pv_views": 287765,
+    "youtube_pv_lift": 1.053,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1545,9 +1491,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 237568,
+   "absolute_views": 287765,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
+   "last_updated": "2026-12-23T10:30:38+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -1566,15 +1512,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.099,
-   "pv_video_id": "nzz8byxf1fk",
-   "related_posts": [
-    {
-     "title": "명조 안나 트레일러 판돈 공개 | 내일 12월 22일 4.0 점검 오전 5시부터 낮 12시까지",
-     "url": "https://news84034.tistory.com/106",
-     "published": "Mon, 21 Dec 2026 13:54:21 +0900"
-    }
-   ],
+   "lift_vs_game_baseline": 1.053,
+   "pv_video_id": "GRsT64gha6s",
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -1609,7 +1549,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-23T04:27:02+09:00",
+   "last_updated": "2026-12-23T10:30:38+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,

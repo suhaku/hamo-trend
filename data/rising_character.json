@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-23T04:23:02+09:00",
+ "generated_at": "2026-12-23T10:26:18+09:00",
  "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
  "top": {
   "character_id": "wuwa-547a465836",
@@ -10,13 +10,13 @@
    "ja": null
   },
   "game_id": "wuwa",
-  "delta_24h": 148951,
+  "delta_24h": 172963,
   "delta_7d": null,
-  "growth_metric": 148951,
+  "growth_metric": 172963,
   "growth_window": "24h",
-  "absolute_views": 237568,
+  "absolute_views": 287765,
   "hold": false,
-  "last_updated": "2026-12-23T04:23:02+09:00",
+  "last_updated": "2026-12-23T10:26:18+09:00",
   "rank": 1
  },
  "ranking": [
@@ -28,13 +28,13 @@
     "ja": null
    },
    "game_id": "wuwa",
-   "delta_24h": 148951,
+   "delta_24h": 172963,
    "delta_7d": null,
-   "growth_metric": 148951,
+   "growth_metric": 172963,
    "growth_window": "24h",
-   "absolute_views": 237568,
+   "absolute_views": 287765,
    "hold": false,
-   "last_updated": "2026-12-23T04:23:02+09:00",
+   "last_updated": "2026-12-23T10:26:18+09:00",
    "rank": 1
   },
   {
@@ -45,13 +45,13 @@
     "ja": null
    },
    "game_id": "endfield",
-   "delta_24h": 265,
-   "delta_7d": 27549,
-   "growth_metric": 27549,
+   "delta_24h": 177,
+   "delta_7d": 27562,
+   "growth_metric": 27562,
    "growth_window": "7d",
-   "absolute_views": 37220,
+   "absolute_views": 37233,
    "hold": false,
-   "last_updated": "2026-12-23T04:23:02+09:00",
+   "last_updated": "2026-12-23T10:26:18+09:00",
    "rank": 2
   },
   {
@@ -61,13 +61,13 @@
     "en": null
    },
    "game_id": "genshin",
-   "delta_24h": 805,
+   "delta_24h": 404,
    "delta_7d": 14296,
    "growth_metric": 14296,
    "growth_window": "7d",
    "absolute_views": 15734,
    "hold": false,
-   "last_updated": "2026-12-23T04:23:02+09:00",
+   "last_updated": "2026-12-23T10:26:18+09:00",
    "rank": 3
   },
   {
@@ -83,7 +83,7 @@
    "growth_window": "7d",
    "absolute_views": 16914,
    "hold": false,
-   "last_updated": "2026-12-23T04:23:02+09:00",
+   "last_updated": "2026-12-23T10:26:18+09:00",
    "rank": 4
   },
   {
@@ -94,13 +94,13 @@
     "ja": null
    },
    "game_id": "starrail",
-   "delta_24h": 704,
+   "delta_24h": 562,
    "delta_7d": null,
-   "growth_metric": 704,
+   "growth_metric": 562,
    "growth_window": "24h",
-   "absolute_views": 23475,
+   "absolute_views": 23536,
    "hold": false,
-   "last_updated": "2026-12-23T04:23:02+09:00",
+   "last_updated": "2026-12-23T10:26:18+09:00",
    "rank": 5
   },
   {
@@ -111,13 +111,13 @@
     "ja": null
    },
    "game_id": "nikke",
-   "delta_24h": 61,
-   "delta_7d": 542,
-   "growth_metric": 542,
+   "delta_24h": 37,
+   "delta_7d": 545,
+   "growth_metric": 545,
    "growth_window": "7d",
-   "absolute_views": 21534,
+   "absolute_views": 21537,
    "hold": false,
-   "last_updated": "2026-12-23T04:23:02+09:00",
+   "last_updated": "2026-12-23T10:26:18+09:00",
    "rank": 6
   },
   {
@@ -128,13 +128,13 @@
     "ja": null
    },
    "game_id": "nikke",
-   "delta_24h": 42,
-   "delta_7d": 337,
-   "growth_metric": 337,
+   "delta_24h": 23,
+   "delta_7d": 338,
+   "growth_metric": 338,
    "growth_window": "7d",
-   "absolute_views": 22764,
+   "absolute_views": 22765,
    "hold": false,
-   "last_updated": "2026-12-23T04:23:02+09:00",
+   "last_updated": "2026-12-23T10:26:18+09:00",
    "rank": 7
   },
   {
@@ -145,13 +145,13 @@
     "ja": null
    },
    "game_id": "starrail",
-   "delta_24h": 330,
+   "delta_24h": 255,
    "delta_7d": null,
-   "growth_metric": 330,
+   "growth_metric": 255,
    "growth_window": "24h",
-   "absolute_views": 11454,
+   "absolute_views": 11529,
    "hold": false,
-   "last_updated": "2026-12-23T04:23:02+09:00",
+   "last_updated": "2026-12-23T10:26:18+09:00",
    "rank": 8
   },
   {
@@ -162,13 +162,13 @@
     "ja": null
    },
    "game_id": "nte",
-   "delta_24h": 235,
+   "delta_24h": 188,
    "delta_7d": null,
-   "growth_metric": 235,
+   "growth_metric": 188,
    "growth_window": "24h",
-   "absolute_views": 32663,
+   "absolute_views": 32720,
    "hold": false,
-   "last_updated": "2026-12-23T04:23:02+09:00",
+   "last_updated": "2026-12-23T10:26:18+09:00",
    "rank": 9
   }
  ]

@@ -10,13 +10,13 @@
  "is_rerun": false,
  "reveal_date": "2026-12-08",
  "first_seen_at": "2026-12-08T13:28:26+09:00",
- "last_seen_at": "2026-12-23T04:27:02+09:00",
+ "last_seen_at": "2026-12-23T10:30:38+09:00",
  "alltime_rank": 1,
  "peak_pv_views": 58094.0,
  "peak_lift": 21.052,
  "peak_trends": 41.857142857142854,
  "recorded_deltas": {
-  "d24h": 235.0,
+  "d24h": 188.0,
   "d7d": 15464.0,
   "d30d": null
  },
@@ -235,6 +235,11 @@
    "at": "2026-12-23T04:27:02+09:00",
    "video_id": "DtDmeDVSBdc",
    "views": 32663.0
+  },
+  {
+   "at": "2026-12-23T10:30:38+09:00",
+   "video_id": "DtDmeDVSBdc",
+   "views": 32720.0
   }
  ],
  "pv_series_by_video": [
@@ -419,6 +424,10 @@
     {
      "at": "2026-12-23T04:27:02+09:00",
      "views": 32663.0
+    },
+    {
+     "at": "2026-12-23T10:30:38+09:00",
+     "views": 32720.0
     }
    ]
   }
@@ -544,24 +553,18 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 83.97,
-  "score_raw": 83.97,
+  "score": 82.7,
+  "score_raw": 82.7,
   "coverage": 0.5,
   "reliability": 0.5,
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 32663,
-  "lift_vs_game_baseline": 15.561,
+  "absolute_views": 32720,
+  "lift_vs_game_baseline": 15.336,
   "growth_rate_7d": null,
-  "related_posts": [
-   {
-    "title": "이환 1.6 방송 정리 | 12월 23일 니샤 전반&middot;앨리 후반, 출석 주사위 10개까지",
-    "url": "https://news84034.tistory.com/103",
-    "published": "Sun, 20 Dec 2026 13:13:00 +0900"
-   }
-  ],
-  "last_updated": "2026-12-23T04:27:02+09:00",
+  "related_posts": [],
+  "last_updated": "2026-12-23T10:30:38+09:00",
   "note": "current score does not include all-time records"
  }
 }
