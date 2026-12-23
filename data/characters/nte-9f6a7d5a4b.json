@@ -10,13 +10,13 @@
  "is_rerun": false,
  "reveal_date": "2026-12-08",
  "first_seen_at": "2026-12-08T13:28:26+09:00",
- "last_seen_at": "2026-12-23T10:30:38+09:00",
+ "last_seen_at": "2026-12-23T19:16:02+09:00",
  "alltime_rank": 1,
  "peak_pv_views": 58094.0,
  "peak_lift": 21.052,
  "peak_trends": 41.857142857142854,
  "recorded_deltas": {
-  "d24h": 188.0,
+  "d24h": 1459.0,
   "d7d": 15464.0,
   "d30d": null
  },
@@ -240,6 +240,11 @@
    "at": "2026-12-23T10:30:38+09:00",
    "video_id": "DtDmeDVSBdc",
    "views": 32720.0
+  },
+  {
+   "at": "2026-12-23T19:16:02+09:00",
+   "video_id": "AaElGTa9j2c",
+   "views": 33313.0
   }
  ],
  "pv_series_by_video": [
@@ -430,6 +435,16 @@
      "views": 32720.0
     }
    ]
+  },
+  {
+   "video_id": "AaElGTa9j2c",
+   "started_at": "2026-12-23T19:16:02+09:00",
+   "points": [
+    {
+     "at": "2026-12-23T19:16:02+09:00",
+     "views": 33313.0
+    }
+   ]
   }
  ],
  "pv_series_note": "video_id가 바뀌면 새 시리즈. video_id=null은 video_id 기록 이전 스냅샷(다른 PV와 섞어 그리지 말 것).",
@@ -553,18 +568,18 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 82.7,
-  "score_raw": 82.7,
+  "score": 81.88,
+  "score_raw": 81.88,
   "coverage": 0.5,
   "reliability": 0.5,
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 32720,
-  "lift_vs_game_baseline": 15.336,
+  "absolute_views": 33313,
+  "lift_vs_game_baseline": 14.918,
   "growth_rate_7d": null,
   "related_posts": [],
-  "last_updated": "2026-12-23T10:30:38+09:00",
+  "last_updated": "2026-12-23T19:16:02+09:00",
   "note": "current score does not include all-time records"
  }
 }
