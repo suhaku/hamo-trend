@@ -10,14 +10,14 @@
  "is_rerun": false,
  "reveal_date": "2026-12-16",
  "first_seen_at": "2026-12-16T13:26:05+09:00",
- "last_seen_at": "2026-12-24T04:06:08+09:00",
+ "last_seen_at": "2026-12-24T10:34:33+09:00",
  "alltime_rank": 2,
- "peak_pv_views": 23838.0,
+ "peak_pv_views": 23865.0,
  "peak_lift": 1.349,
  "peak_trends": 51.0,
  "recorded_deltas": {
-  "d24h": 609.0,
-  "d7d": 4938.0,
+  "d24h": 329.0,
+  "d7d": 4347.0,
   "d30d": null
  },
  "pv_growth_series": [
@@ -145,6 +145,11 @@
    "at": "2026-12-24T04:06:08+09:00",
    "video_id": "rE0sntJ15Tw",
    "views": 23838.0
+  },
+  {
+   "at": "2026-12-24T10:34:33+09:00",
+   "video_id": "rE0sntJ15Tw",
+   "views": 23865.0
   }
  ],
  "pv_series_by_video": [
@@ -251,6 +256,10 @@
     {
      "at": "2026-12-24T04:06:08+09:00",
      "views": 23838.0
+    },
+    {
+     "at": "2026-12-24T10:34:33+09:00",
+     "views": 23865.0
     }
    ]
   }
@@ -291,7 +300,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 23838.0,
+   "peak_pv_views": 23865.0,
    "alltime_rank": 2
   },
   {
@@ -301,7 +310,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 11855.0,
+   "peak_pv_views": 11885.0,
    "alltime_rank": 3
   },
   {
@@ -357,16 +366,16 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 77.58,
-  "score_raw": 77.58,
+  "score": 77.14,
+  "score_raw": 77.14,
   "coverage": 0.5,
   "reliability": 0.5,
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 23838,
-  "lift_vs_game_baseline": 0.187,
-  "growth_rate_7d": 4938,
+  "absolute_views": 23865,
+  "lift_vs_game_baseline": 0.183,
+  "growth_rate_7d": 4347,
   "related_posts": [
    {
     "title": "스타레일 4.8 오늘 오픈 | 아스트라 야오는 로그인 무료, 엘렌 픽업은 2월 1일 새벽까지",
@@ -374,7 +383,7 @@
     "published": "Wed, 23 Dec 2026 11:46:45 +0900"
    }
   ],
-  "last_updated": "2026-12-24T04:06:08+09:00",
+  "last_updated": "2026-12-24T10:34:33+09:00",
   "note": "current score does not include all-time records"
  }
 }
