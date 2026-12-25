@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-25T03:52:05+09:00",
+ "generated_at": "2026-12-25T10:26:52+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -23,8 +23,8 @@
    "score": 100.0,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 621390,
-    "youtube_pv_lift": 19.798,
+    "youtube_pv_views": 652205,
+    "youtube_pv_lift": 20.708,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -37,9 +37,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 621390,
+   "absolute_views": 652205,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
+   "last_updated": "2026-12-25T10:26:52+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -58,15 +58,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 19.798,
+   "lift_vs_game_baseline": 20.708,
    "pv_video_id": "GRsT64gha6s",
-   "related_posts": [
-    {
-     "title": "명조 4.0 안나 픽업 진행 중 | 1월 14일 오전 10시 59분까지, 루시&middot;레베카는 마지막 복각",
-     "url": "https://news84034.tistory.com/117",
-     "published": "Thu, 24 Dec 2026 18:04:47 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -82,11 +76,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 2,
-   "score": 78.93,
+   "score": 78.65,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 37379,
-    "youtube_pv_lift": 0.969,
+    "youtube_pv_views": 37415,
+    "youtube_pv_lift": 0.968,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -99,10 +93,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 37379,
-   "growth_rate_7d": 1817,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 78.93,
+   "absolute_views": 37415,
+   "growth_rate_7d": 1442,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 78.65,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -112,7 +106,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 78.93
+    "youtube_pv": 78.65
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -120,7 +114,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.969,
+   "lift_vs_game_baseline": 0.968,
    "pv_video_id": "nMOGop8uZVM",
    "related_posts": [],
    "x": {
@@ -138,11 +132,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 3,
-   "score": 78.4,
+   "score": 78.14,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 34852,
-    "youtube_pv_lift": 13.921,
+    "youtube_pv_views": 34920,
+    "youtube_pv_lift": 13.802,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -155,10 +149,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 34852,
+   "absolute_views": 34920,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 78.4,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 78.14,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -168,7 +162,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 78.4
+    "youtube_pv": 78.14
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -176,15 +170,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 13.921,
+   "lift_vs_game_baseline": 13.802,
    "pv_video_id": "AaElGTa9j2c",
-   "related_posts": [
-    {
-     "title": "이환 1.6 오늘 오픈, 니샤 한정 보드 시작 | 1월 13일 새벽까지, 90회째 확정",
-     "url": "https://news84034.tistory.com/113",
-     "published": "Wed, 23 Dec 2026 16:32:39 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -200,10 +188,10 @@
    "hold": false,
    "hold_reason": null,
    "rank": 4,
-   "score": 75.6,
+   "score": 75.34,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 23977,
+    "youtube_pv_views": 24027,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -217,10 +205,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 23977,
-   "growth_rate_7d": 3421,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 75.6,
+   "absolute_views": 24027,
+   "growth_rate_7d": 3039,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 75.34,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -230,7 +218,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 75.6
+    "youtube_pv": 75.34
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -240,13 +228,7 @@
    },
    "lift_vs_game_baseline": 1.0,
    "pv_video_id": "rE0sntJ15Tw",
-   "related_posts": [
-    {
-     "title": "스타레일 4.8 오늘 오픈 | 아스트라 야오는 로그인 무료, 엘렌 픽업은 2월 1일 새벽까지",
-     "url": "https://news84034.tistory.com/111",
-     "published": "Wed, 23 Dec 2026 11:46:45 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -262,11 +244,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 5,
-   "score": 74.54,
+   "score": 74.36,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 22821,
-    "youtube_pv_lift": 1.218,
+    "youtube_pv_views": 22823,
+    "youtube_pv_lift": 1.217,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -284,10 +266,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 22821,
-   "growth_rate_7d": 262,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 74.54,
+   "absolute_views": 22823,
+   "growth_rate_7d": 245,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 74.36,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -299,7 +281,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 75.23,
+    "youtube_pv": 74.96,
     "x": 73.32
    },
    "weights_config": {
@@ -308,7 +290,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.218,
+   "lift_vs_game_baseline": 1.217,
    "pv_video_id": "wQQ5kS5sJik",
    "related_posts": [],
    "x": {
@@ -331,11 +313,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 6,
-   "score": 73.85,
+   "score": 73.69,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 21591,
-    "youtube_pv_lift": 1.152,
+    "youtube_pv_views": 21601,
+    "youtube_pv_lift": 1.151,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -353,10 +335,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 21591,
-   "growth_rate_7d": 335,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 73.85,
+   "absolute_views": 21601,
+   "growth_rate_7d": 294,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 73.69,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -368,7 +350,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 74.81,
+    "youtube_pv": 74.55,
     "x": 72.18
    },
    "weights_config": {
@@ -377,7 +359,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.152,
+   "lift_vs_game_baseline": 1.151,
    "pv_video_id": "5TNvcxf6k4w",
    "related_posts": [],
    "x": {
@@ -399,11 +381,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 7,
-   "score": 72.98,
+   "score": 72.72,
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 16914,
-    "youtube_pv_lift": 0.679,
+    "youtube_pv_lift": 0.615,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -417,9 +399,9 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 16914,
-   "growth_rate_7d": 2897,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 72.98,
+   "growth_rate_7d": 2398,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 72.72,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -429,7 +411,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 72.98
+    "youtube_pv": 72.72
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -437,7 +419,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.679,
+   "lift_vs_game_baseline": 0.615,
    "pv_video_id": "WQ5557TmCZk",
    "related_posts": [],
    "x": {
@@ -454,11 +436,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 8,
-   "score": 72.44,
+   "score": 72.18,
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 15734,
-    "youtube_pv_lift": 0.631,
+    "youtube_pv_lift": 0.572,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -472,9 +454,9 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 15734,
-   "growth_rate_7d": 3568,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 72.44,
+   "growth_rate_7d": 3187,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 72.18,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -484,7 +466,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 72.44
+    "youtube_pv": 72.18
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -492,7 +474,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.631,
+   "lift_vs_game_baseline": 0.572,
    "pv_video_id": "HLoQ07-SQ_s",
    "related_posts": [],
    "x": {
@@ -510,11 +492,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 9,
-   "score": 70.43,
+   "score": 70.22,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 12029,
-    "youtube_pv_lift": 0.502,
+    "youtube_pv_views": 12107,
+    "youtube_pv_lift": 0.504,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -527,10 +509,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 12029,
-   "growth_rate_7d": 4948,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 70.43,
+   "absolute_views": 12107,
+   "growth_rate_7d": 3256,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 70.22,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -540,7 +522,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 70.43
+    "youtube_pv": 70.22
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -548,15 +530,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.502,
+   "lift_vs_game_baseline": 0.504,
    "pv_video_id": "UIMRgRR0Uls",
-   "related_posts": [
-    {
-     "title": "스타레일 4.8 오늘 오픈 | 아스트라 야오는 로그인 무료, 엘렌 픽업은 2월 1일 새벽까지",
-     "url": "https://news84034.tistory.com/111",
-     "published": "Wed, 23 Dec 2026 11:46:45 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -593,7 +569,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
+   "last_updated": "2026-12-25T10:26:52+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -643,7 +619,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
+   "last_updated": "2026-12-25T10:26:52+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -693,7 +669,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
+   "last_updated": "2026-12-25T10:26:52+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -743,7 +719,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
+   "last_updated": "2026-12-25T10:26:52+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -793,7 +769,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
+   "last_updated": "2026-12-25T10:26:52+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -825,11 +801,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 8,
-   "score": 72.44,
+   "score": 72.18,
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 15734,
-    "youtube_pv_lift": 0.631,
+    "youtube_pv_lift": 0.572,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -843,9 +819,9 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 15734,
-   "growth_rate_7d": 3568,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 72.44,
+   "growth_rate_7d": 3187,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 72.18,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -855,7 +831,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 72.44
+    "youtube_pv": 72.18
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -863,7 +839,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.631,
+   "lift_vs_game_baseline": 0.572,
    "pv_video_id": "HLoQ07-SQ_s",
    "related_posts": [],
    "x": {
@@ -880,11 +856,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 7,
-   "score": 72.98,
+   "score": 72.72,
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 16914,
-    "youtube_pv_lift": 0.679,
+    "youtube_pv_lift": 0.615,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -898,9 +874,9 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 16914,
-   "growth_rate_7d": 2897,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 72.98,
+   "growth_rate_7d": 2398,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 72.72,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -910,7 +886,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 72.98
+    "youtube_pv": 72.72
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -918,7 +894,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.679,
+   "lift_vs_game_baseline": 0.615,
    "pv_video_id": "WQ5557TmCZk",
    "related_posts": [],
    "x": {
@@ -936,11 +912,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 5,
-   "score": 74.54,
+   "score": 74.36,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 22821,
-    "youtube_pv_lift": 1.218,
+    "youtube_pv_views": 22823,
+    "youtube_pv_lift": 1.217,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -958,10 +934,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 22821,
-   "growth_rate_7d": 262,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 74.54,
+   "absolute_views": 22823,
+   "growth_rate_7d": 245,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 74.36,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -973,7 +949,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 75.23,
+    "youtube_pv": 74.96,
     "x": 73.32
    },
    "weights_config": {
@@ -982,7 +958,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.218,
+   "lift_vs_game_baseline": 1.217,
    "pv_video_id": "wQQ5kS5sJik",
    "related_posts": [],
    "x": {
@@ -1005,11 +981,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 6,
-   "score": 73.85,
+   "score": 73.69,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 21591,
-    "youtube_pv_lift": 1.152,
+    "youtube_pv_views": 21601,
+    "youtube_pv_lift": 1.151,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -1027,10 +1003,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 21591,
-   "growth_rate_7d": 335,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 73.85,
+   "absolute_views": 21601,
+   "growth_rate_7d": 294,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 73.69,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -1042,7 +1018,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 74.81,
+    "youtube_pv": 74.55,
     "x": 72.18
    },
    "weights_config": {
@@ -1051,7 +1027,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.152,
+   "lift_vs_game_baseline": 1.151,
    "pv_video_id": "5TNvcxf6k4w",
    "related_posts": [],
    "x": {
@@ -1074,11 +1050,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 3,
-   "score": 78.4,
+   "score": 78.14,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 34852,
-    "youtube_pv_lift": 13.921,
+    "youtube_pv_views": 34920,
+    "youtube_pv_lift": 13.802,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1091,10 +1067,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 34852,
+   "absolute_views": 34920,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 78.4,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 78.14,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1104,7 +1080,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 78.4
+    "youtube_pv": 78.14
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1112,15 +1088,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 13.921,
+   "lift_vs_game_baseline": 13.802,
    "pv_video_id": "AaElGTa9j2c",
-   "related_posts": [
-    {
-     "title": "이환 1.6 오늘 오픈, 니샤 한정 보드 시작 | 1월 13일 새벽까지, 90회째 확정",
-     "url": "https://news84034.tistory.com/113",
-     "published": "Wed, 23 Dec 2026 16:32:39 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -1155,7 +1125,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
+   "last_updated": "2026-12-25T10:26:52+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1205,7 +1175,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
+   "last_updated": "2026-12-25T10:26:52+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1255,7 +1225,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
+   "last_updated": "2026-12-25T10:26:52+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1305,7 +1275,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
+   "last_updated": "2026-12-25T10:26:52+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1336,11 +1306,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 2,
-   "score": 78.93,
+   "score": 78.65,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 37379,
-    "youtube_pv_lift": 0.969,
+    "youtube_pv_views": 37415,
+    "youtube_pv_lift": 0.968,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1353,10 +1323,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 37379,
-   "growth_rate_7d": 1817,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 78.93,
+   "absolute_views": 37415,
+   "growth_rate_7d": 1442,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 78.65,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1366,7 +1336,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 78.93
+    "youtube_pv": 78.65
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1374,7 +1344,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.969,
+   "lift_vs_game_baseline": 0.968,
    "pv_video_id": "nMOGop8uZVM",
    "related_posts": [],
    "x": {
@@ -1392,10 +1362,10 @@
    "hold": false,
    "hold_reason": null,
    "rank": 4,
-   "score": 75.6,
+   "score": 75.34,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 23977,
+    "youtube_pv_views": 24027,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -1409,10 +1379,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 23977,
-   "growth_rate_7d": 3421,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 75.6,
+   "absolute_views": 24027,
+   "growth_rate_7d": 3039,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 75.34,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1422,7 +1392,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 75.6
+    "youtube_pv": 75.34
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1432,13 +1402,7 @@
    },
    "lift_vs_game_baseline": 1.0,
    "pv_video_id": "rE0sntJ15Tw",
-   "related_posts": [
-    {
-     "title": "스타레일 4.8 오늘 오픈 | 아스트라 야오는 로그인 무료, 엘렌 픽업은 2월 1일 새벽까지",
-     "url": "https://news84034.tistory.com/111",
-     "published": "Wed, 23 Dec 2026 11:46:45 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -1454,11 +1418,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 9,
-   "score": 70.43,
+   "score": 70.22,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 12029,
-    "youtube_pv_lift": 0.502,
+    "youtube_pv_views": 12107,
+    "youtube_pv_lift": 0.504,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1471,10 +1435,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 12029,
-   "growth_rate_7d": 4948,
-   "last_updated": "2026-12-25T03:52:05+09:00",
-   "score_raw": 70.43,
+   "absolute_views": 12107,
+   "growth_rate_7d": 3256,
+   "last_updated": "2026-12-25T10:26:52+09:00",
+   "score_raw": 70.22,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1484,7 +1448,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 70.43
+    "youtube_pv": 70.22
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1492,15 +1456,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.502,
+   "lift_vs_game_baseline": 0.504,
    "pv_video_id": "UIMRgRR0Uls",
-   "related_posts": [
-    {
-     "title": "스타레일 4.8 오늘 오픈 | 아스트라 야오는 로그인 무료, 엘렌 픽업은 2월 1일 새벽까지",
-     "url": "https://news84034.tistory.com/111",
-     "published": "Wed, 23 Dec 2026 11:46:45 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -1519,8 +1477,8 @@
    "score": 100.0,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 621390,
-    "youtube_pv_lift": 19.798,
+    "youtube_pv_views": 652205,
+    "youtube_pv_lift": 20.708,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1533,9 +1491,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 621390,
+   "absolute_views": 652205,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
+   "last_updated": "2026-12-25T10:26:52+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -1554,15 +1512,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 19.798,
+   "lift_vs_game_baseline": 20.708,
    "pv_video_id": "GRsT64gha6s",
-   "related_posts": [
-    {
-     "title": "명조 4.0 안나 픽업 진행 중 | 1월 14일 오전 10시 59분까지, 루시&middot;레베카는 마지막 복각",
-     "url": "https://news84034.tistory.com/117",
-     "published": "Thu, 24 Dec 2026 18:04:47 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -1597,7 +1549,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-25T03:52:05+09:00",
+   "last_updated": "2026-12-25T10:26:52+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
