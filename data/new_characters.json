@@ -427,7 +427,7 @@
     "url": "https://www.youtube.com/watch?v=wQQ5kS5sJik",
     "thumb": "https://i.ytimg.com/vi/wQQ5kS5sJik/hqdefault.jpg",
     "published": "2026-12-02T17:00:02+09:00",
-    "views": 22823,
+    "views": 22837,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw"
    }
@@ -463,7 +463,7 @@
     "url": "https://www.youtube.com/watch?v=5TNvcxf6k4w",
     "thumb": "https://i.ytimg.com/vi/5TNvcxf6k4w/hqdefault.jpg",
     "published": "2026-12-02T18:00:04+09:00",
-    "views": 21601,
+    "views": 21614,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw"
    }
@@ -503,7 +503,7 @@
     "url": "https://www.youtube.com/watch?v=AaElGTa9j2c",
     "thumb": "https://i.ytimg.com/vi/AaElGTa9j2c/hqdefault.jpg",
     "published": "2026-12-20T12:00:39+09:00",
-    "views": 34920,
+    "views": 35265,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0042GfGERAl0AzXR0j8TPA"
    }
@@ -650,7 +650,7 @@
     "url": "https://www.youtube.com/shorts/nMOGop8uZVM",
     "thumb": "https://i.ytimg.com/vi/nMOGop8uZVM/hqdefault.jpg",
     "published": "2026-12-15T12:00:15+09:00",
-    "views": 37415,
+    "views": 37445,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ"
    }
@@ -686,7 +686,7 @@
     "url": "https://www.youtube.com/shorts/rE0sntJ15Tw",
     "thumb": "https://i.ytimg.com/vi/rE0sntJ15Tw/hqdefault.jpg",
     "published": "2026-12-16T12:00:00+09:00",
-    "views": 24027,
+    "views": 24114,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
    },
@@ -733,7 +733,7 @@
     "url": "https://www.youtube.com/shorts/UIMRgRR0Uls",
     "thumb": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
     "published": "2026-12-17T12:00:11+09:00",
-    "views": 12107,
+    "views": 12211,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
    },
@@ -781,7 +781,7 @@
     "url": "https://www.youtube.com/watch?v=GRsT64gha6s",
     "thumb": "https://i.ytimg.com/vi/GRsT64gha6s/hqdefault.jpg",
     "published": "2026-12-20T12:00:34+09:00",
-    "views": 652205,
+    "views": 655585,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKuq0c-RXYaulECSuu5hFug"
    }
@@ -821,8 +821,58 @@
     "is_rerun": false,
     "is_new": true
    }
+  },
+  {
+   "id": "genshin-a7a4fafac4",
+   "game_id": "genshin",
+   "name": {
+    "ko": "청평",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "청평"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2026-12-25",
+   "status": "revealed",
+   "illustration_url": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/12/25/3d2557674f53a92c93b265c13cab5fd4_8781250777853021444.png",
+   "source_urls": [
+    "https://wiki.hoyolab.com/pc/genshin/entry/13998"
+   ],
+   "is_new": true,
+   "active": true,
+   "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재"
+  },
+  {
+   "id": "genshin-4357c251bf",
+   "game_id": "genshin",
+   "name": {
+    "ko": "평말",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "평말"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2026-12-25",
+   "status": "revealed",
+   "illustration_url": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/12/25/291f5f449f6f02efcd436457004c14fb_5788840485842429702.png",
+   "source_urls": [
+    "https://wiki.hoyolab.com/pc/genshin/entry/13997"
+   ],
+   "is_new": true,
+   "active": true,
+   "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재"
   }
  ],
- "last_updated": "2026-12-25T10:22:54+09:00",
+ "last_updated": "2026-12-25T19:40:13+09:00",
  "purged_this_run": []
 }

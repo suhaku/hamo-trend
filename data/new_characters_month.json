@@ -1,9 +1,87 @@
 {
  "status": "ok",
  "month": "2026-12",
- "generated_at": "2026-12-25T10:22:54+09:00",
+ "generated_at": "2026-12-25T19:40:13+09:00",
  "rule": "이번 달 공식 공개된 신규 캐릭터만 (복각·기존 캐릭터 제외)",
  "items": [
+  {
+   "id": "genshin-a7a4fafac4",
+   "game_id": "genshin",
+   "game_name": "원신",
+   "name": {
+    "ko": "청평",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "청평"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2026-12-25",
+   "reveal_note": null,
+   "month_reason": "이달 공개",
+   "release_date": null,
+   "release_note": null,
+   "status": "revealed",
+   "illustration_url": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/12/25/3d2557674f53a92c93b265c13cab5fd4_8781250777853021444.png",
+   "portrait_url": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/12/25/3d2557674f53a92c93b265c13cab5fd4_8781250777853021444.png",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "source_urls": [
+    "https://wiki.hoyolab.com/pc/genshin/entry/13998"
+   ],
+   "source_url": "https://wiki.hoyolab.com/pc/genshin/entry/13998",
+   "source_label": null,
+   "pickup": null,
+   "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
+   "is_new": true,
+   "last_updated": "2026-12-25T19:40:13+09:00",
+   "related_posts": [],
+   "x_top_post_url": null,
+   "x_status": "데이터 없음"
+  },
+  {
+   "id": "genshin-4357c251bf",
+   "game_id": "genshin",
+   "game_name": "원신",
+   "name": {
+    "ko": "평말",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "평말"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2026-12-25",
+   "reveal_note": null,
+   "month_reason": "이달 공개",
+   "release_date": null,
+   "release_note": null,
+   "status": "revealed",
+   "illustration_url": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/12/25/291f5f449f6f02efcd436457004c14fb_5788840485842429702.png",
+   "portrait_url": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/12/25/291f5f449f6f02efcd436457004c14fb_5788840485842429702.png",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "source_urls": [
+    "https://wiki.hoyolab.com/pc/genshin/entry/13997"
+   ],
+   "source_url": "https://wiki.hoyolab.com/pc/genshin/entry/13997",
+   "source_label": null,
+   "pickup": null,
+   "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
+   "is_new": true,
+   "last_updated": "2026-12-25T19:40:13+09:00",
+   "related_posts": [],
+   "x_top_post_url": null,
+   "x_status": "데이터 없음"
+  },
   {
    "id": "trickcal-1dc87b3c3e",
    "game_id": "trickcal",
@@ -48,7 +126,7 @@
    },
    "verification": "auto_official_reveal: 공식 픽업 공지 신규 표기",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -89,7 +167,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -139,7 +217,7 @@
    },
    "verification": "auto_official_reveal: HoYoLAB 공식 캐릭터 소개, 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -189,7 +267,7 @@
    },
    "verification": "auto_official_reveal: HoYoLAB 공식 캐릭터 소개",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -228,7 +306,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -267,7 +345,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -307,7 +385,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -346,7 +424,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -395,7 +473,7 @@
    },
    "verification": "auto_official_reveal: 공식 픽업 공지 신규 표기",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -439,7 +517,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -479,7 +557,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": "https://x.com/NIKKE_kr/status/2126481209312330013",
    "x_status": "연동(일 1회)"
@@ -519,7 +597,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": "https://x.com/NIKKE_kr/status/2126964381984653349",
    "x_status": "연동(일 1회)"
@@ -578,7 +656,7 @@
    },
    "verification": "manual_verified_official_source",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -638,11 +716,11 @@
    },
    "verification": "manual_verified_official_source",
    "is_new": true,
-   "last_updated": "2026-12-25T10:22:54+09:00",
+   "last_updated": "2026-12-25T19:40:13+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
   }
  ],
- "count": 14
+ "count": 16
 }
