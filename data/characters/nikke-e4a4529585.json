@@ -10,14 +10,14 @@
  "is_rerun": false,
  "reveal_date": "2026-12-02",
  "first_seen_at": "2026-12-02T17:49:51+09:00",
- "last_seen_at": "2026-12-26T03:48:21+09:00",
+ "last_seen_at": "2026-12-26T10:17:33+09:00",
  "alltime_rank": 2,
- "peak_pv_views": 22840.0,
+ "peak_pv_views": 22845.0,
  "peak_lift": 1.223,
  "peak_trends": 0.0,
  "recorded_deltas": {
-  "d24h": 34.0,
-  "d7d": 239.0,
+  "d24h": 24.0,
+  "d7d": 237.0,
   "d30d": null
  },
  "pv_growth_series": [
@@ -515,6 +515,11 @@
    "at": "2026-12-26T03:48:21+09:00",
    "video_id": "wQQ5kS5sJik",
    "views": 22840.0
+  },
+  {
+   "at": "2026-12-26T10:17:33+09:00",
+   "video_id": "wQQ5kS5sJik",
+   "views": 22845.0
   }
  ],
  "pv_series_by_video": [
@@ -917,6 +922,10 @@
     {
      "at": "2026-12-26T03:48:21+09:00",
      "views": 22840.0
+    },
+    {
+     "at": "2026-12-26T10:17:33+09:00",
+     "views": 22845.0
     }
    ]
   }
@@ -950,7 +959,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 22840.0,
+   "peak_pv_views": 22845.0,
    "alltime_rank": 2
   },
   {
@@ -960,7 +969,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 21626.0,
+   "peak_pv_views": 21633.0,
    "alltime_rank": 3
   }
  ],
@@ -973,11 +982,11 @@
   "provisional": false,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 22840,
-  "lift_vs_game_baseline": 1.213,
-  "growth_rate_7d": 239,
+  "absolute_views": 22845,
+  "lift_vs_game_baseline": 1.212,
+  "growth_rate_7d": 237,
   "related_posts": [],
-  "last_updated": "2026-12-26T03:48:21+09:00",
+  "last_updated": "2026-12-26T10:17:33+09:00",
   "note": "current score does not include all-time records"
  }
 }
