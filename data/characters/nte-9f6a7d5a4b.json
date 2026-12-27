@@ -10,14 +10,14 @@
  "is_rerun": false,
  "reveal_date": "2026-12-08",
  "first_seen_at": "2026-12-08T13:28:26+09:00",
- "last_seen_at": "2026-12-27T14:55:05+09:00",
+ "last_seen_at": "2026-12-27T22:30:12+09:00",
  "alltime_rank": 1,
  "peak_pv_views": 58094.0,
  "peak_lift": 21.052,
  "peak_trends": 41.857142857142854,
  "recorded_deltas": {
-  "d24h": 589.0,
-  "d7d": 35544.0,
+  "d24h": 919.0,
+  "d7d": 29806.0,
   "d30d": null
  },
  "pv_growth_series": [
@@ -305,6 +305,11 @@
    "at": "2026-12-27T14:55:05+09:00",
    "video_id": "AaElGTa9j2c",
    "views": 36330.0
+  },
+  {
+   "at": "2026-12-27T22:30:12+09:00",
+   "video_id": "AaElGTa9j2c",
+   "views": 36863.0
   }
  ],
  "pv_series_by_video": [
@@ -551,6 +556,10 @@
     {
      "at": "2026-12-27T14:55:05+09:00",
      "views": 36330.0
+    },
+    {
+     "at": "2026-12-27T22:30:12+09:00",
+     "views": 36863.0
     }
    ]
   }
@@ -676,18 +685,18 @@
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
-  "score": 78.38,
-  "score_raw": 78.38,
+  "score": 78.48,
+  "score_raw": 78.48,
   "coverage": 0.5,
   "reliability": 0.5,
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 36330,
-  "lift_vs_game_baseline": null,
-  "growth_rate_7d": 35544,
+  "absolute_views": 36863,
+  "lift_vs_game_baseline": 12.744,
+  "growth_rate_7d": 29806,
   "related_posts": [],
-  "last_updated": "2026-12-27T14:55:05+09:00",
+  "last_updated": "2026-12-27T22:30:12+09:00",
   "note": "current score does not include all-time records"
  }
 }
