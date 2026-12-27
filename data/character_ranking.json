@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-27T22:30:12+09:00",
+ "generated_at": "2026-12-28T04:54:05+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -23,8 +23,8 @@
    "score": 100.0,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 658779,
-    "youtube_pv_lift": 19.955,
+    "youtube_pv_views": 659418,
+    "youtube_pv_lift": 19.893,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -37,9 +37,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 658779,
-   "growth_rate_7d": 611603,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "absolute_views": 659418,
+   "growth_rate_7d": 592799,
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -58,9 +58,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 19.955,
+   "lift_vs_game_baseline": 19.893,
    "pv_video_id": "GRsT64gha6s",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "명조 4.0 안나 픽업 진행 중 | 1월 14일 오전 10시 59분까지, 루시&middot;레베카는 마지막 복각",
+     "url": "https://news84034.tistory.com/117",
+     "published": "Thu, 24 Dec 2026 18:04:47 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -79,8 +85,8 @@
    "score": 78.63,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 37590,
-    "youtube_pv_lift": 0.953,
+    "youtube_pv_views": 37620,
+    "youtube_pv_lift": 0.951,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -93,9 +99,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 37590,
-   "growth_rate_7d": 798,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "absolute_views": 37620,
+   "growth_rate_7d": 749,
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": 78.63,
    "coverage": 0.5,
    "provisional": true,
@@ -114,9 +120,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.953,
+   "lift_vs_game_baseline": 0.951,
    "pv_video_id": "nMOGop8uZVM",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "엔드필드 내일 12월 27일 새 퍼즐 공간 오픈 | 오로베릴 600개, 미미노 마지막 과제도 같이",
+     "url": "https://news84034.tistory.com/123",
+     "published": "Sat, 26 Dec 2026 18:09:35 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -132,11 +144,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 3,
-   "score": 78.48,
+   "score": 78.51,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 36863,
-    "youtube_pv_lift": 12.744,
+    "youtube_pv_views": 37035,
+    "youtube_pv_lift": 12.688,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -149,10 +161,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 36863,
-   "growth_rate_7d": 29806,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 78.48,
+   "absolute_views": 37035,
+   "growth_rate_7d": 23480,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 78.51,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -162,7 +174,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 78.48
+    "youtube_pv": 78.51
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -170,7 +182,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 12.744,
+   "lift_vs_game_baseline": 12.688,
    "pv_video_id": "AaElGTa9j2c",
    "related_posts": [],
    "x": {
@@ -188,10 +200,10 @@
    "hold": false,
    "hold_reason": null,
    "rank": 4,
-   "score": 75.4,
+   "score": 75.41,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 24400,
+    "youtube_pv_views": 24461,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -205,10 +217,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 24400,
-   "growth_rate_7d": 2047,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 75.4,
+   "absolute_views": 24461,
+   "growth_rate_7d": 1918,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 75.41,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -218,7 +230,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 75.4
+    "youtube_pv": 75.41
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -244,11 +256,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 5,
-   "score": 74.34,
+   "score": 74.33,
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 22862,
-    "youtube_pv_lift": 2.949,
+    "youtube_pv_lift": 0.996,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -267,9 +279,9 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 22862,
-   "growth_rate_7d": 202,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 74.34,
+   "growth_rate_7d": 181,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 74.33,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -281,7 +293,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 74.92,
+    "youtube_pv": 74.91,
     "x": 73.32
    },
    "weights_config": {
@@ -290,7 +302,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 2.949,
+   "lift_vs_game_baseline": 0.996,
    "pv_video_id": "wQQ5kS5sJik",
    "related_posts": [],
    "x": {
@@ -312,11 +324,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 6,
-   "score": 72.67,
+   "score": 72.66,
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 16914,
-    "youtube_pv_lift": 0.557,
+    "youtube_pv_lift": 0.548,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -330,9 +342,9 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 16914,
-   "growth_rate_7d": 490,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 72.67,
+   "growth_rate_7d": 109,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 72.66,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -342,7 +354,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 72.67
+    "youtube_pv": 72.66
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -350,9 +362,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.557,
+   "lift_vs_game_baseline": 0.548,
    "pv_video_id": "WQ5557TmCZk",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "원신 7.3 틀린 그림 찾기 12월 28일 새벽 마감 | 원석 420개, 지맥 제압전 450개도 같이",
+     "url": "https://news84034.tistory.com/120",
+     "published": "Fri, 25 Dec 2026 17:47:13 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -367,11 +385,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 7,
-   "score": 72.13,
+   "score": 72.12,
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 15734,
-    "youtube_pv_lift": 0.518,
+    "youtube_pv_lift": 0.51,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -385,9 +403,9 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 15734,
-   "growth_rate_7d": 1245,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 72.13,
+   "growth_rate_7d": 1091,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 72.12,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -397,7 +415,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 72.13
+    "youtube_pv": 72.12
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -405,9 +423,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.518,
+   "lift_vs_game_baseline": 0.51,
    "pv_video_id": "HLoQ07-SQ_s",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "원신 7.3 틀린 그림 찾기 12월 28일 새벽 마감 | 원석 420개, 지맥 제압전 450개도 같이",
+     "url": "https://news84034.tistory.com/120",
+     "published": "Fri, 25 Dec 2026 17:47:13 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -423,11 +447,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 8,
-   "score": 71.35,
+   "score": 71.38,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 13295,
-    "youtube_pv_lift": 1.715,
+    "youtube_pv_views": 13386,
+    "youtube_pv_lift": 0.583,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -445,10 +469,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 13295,
-   "growth_rate_7d": 737,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 71.35,
+   "absolute_views": 13386,
+   "growth_rate_7d": 806,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 71.38,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -460,7 +484,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 70.87,
+    "youtube_pv": 70.92,
     "x": 72.18
    },
    "weights_config": {
@@ -469,7 +493,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.715,
+   "lift_vs_game_baseline": 0.583,
    "pv_video_id": "symQWTZc-g0",
    "related_posts": [],
    "x": {
@@ -492,11 +516,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 9,
-   "score": 70.38,
+   "score": 70.42,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 12447,
-    "youtube_pv_lift": 0.51,
+    "youtube_pv_views": 12527,
+    "youtube_pv_lift": 0.512,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -509,10 +533,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 12447,
-   "growth_rate_7d": 1629,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 70.38,
+   "absolute_views": 12527,
+   "growth_rate_7d": 1616,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 70.42,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -522,7 +546,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 70.38
+    "youtube_pv": 70.42
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -530,7 +554,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.51,
+   "lift_vs_game_baseline": 0.512,
    "pv_video_id": "UIMRgRR0Uls",
    "related_posts": [],
    "x": {
@@ -569,7 +593,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -619,7 +643,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -669,7 +693,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -719,7 +743,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -769,7 +793,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -819,7 +843,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -834,7 +858,13 @@
    },
    "lift_vs_game_baseline": null,
    "pv_video_id": null,
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "원신 7.3 틀린 그림 찾기 12월 28일 새벽 마감 | 원석 420개, 지맥 제압전 450개도 같이",
+     "url": "https://news84034.tistory.com/120",
+     "published": "Fri, 25 Dec 2026 17:47:13 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -869,7 +899,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -884,7 +914,13 @@
    },
    "lift_vs_game_baseline": null,
    "pv_video_id": null,
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "원신 7.3 틀린 그림 찾기 12월 28일 새벽 마감 | 원석 420개, 지맥 제압전 450개도 같이",
+     "url": "https://news84034.tistory.com/120",
+     "published": "Fri, 25 Dec 2026 17:47:13 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -901,11 +937,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 7,
-   "score": 72.13,
+   "score": 72.12,
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 15734,
-    "youtube_pv_lift": 0.518,
+    "youtube_pv_lift": 0.51,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -919,9 +955,9 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 15734,
-   "growth_rate_7d": 1245,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 72.13,
+   "growth_rate_7d": 1091,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 72.12,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -931,7 +967,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 72.13
+    "youtube_pv": 72.12
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -939,9 +975,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.518,
+   "lift_vs_game_baseline": 0.51,
    "pv_video_id": "HLoQ07-SQ_s",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "원신 7.3 틀린 그림 찾기 12월 28일 새벽 마감 | 원석 420개, 지맥 제압전 450개도 같이",
+     "url": "https://news84034.tistory.com/120",
+     "published": "Fri, 25 Dec 2026 17:47:13 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -956,11 +998,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 6,
-   "score": 72.67,
+   "score": 72.66,
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 16914,
-    "youtube_pv_lift": 0.557,
+    "youtube_pv_lift": 0.548,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -974,9 +1016,9 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 16914,
-   "growth_rate_7d": 490,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 72.67,
+   "growth_rate_7d": 109,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 72.66,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -986,7 +1028,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 72.67
+    "youtube_pv": 72.66
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -994,9 +1036,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.557,
+   "lift_vs_game_baseline": 0.548,
    "pv_video_id": "WQ5557TmCZk",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "원신 7.3 틀린 그림 찾기 12월 28일 새벽 마감 | 원석 420개, 지맥 제압전 450개도 같이",
+     "url": "https://news84034.tistory.com/120",
+     "published": "Fri, 25 Dec 2026 17:47:13 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -1012,11 +1060,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 5,
-   "score": 74.34,
+   "score": 74.33,
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 22862,
-    "youtube_pv_lift": 2.949,
+    "youtube_pv_lift": 0.996,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -1035,9 +1083,9 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 22862,
-   "growth_rate_7d": 202,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 74.34,
+   "growth_rate_7d": 181,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 74.33,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -1049,7 +1097,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 74.92,
+    "youtube_pv": 74.91,
     "x": 73.32
    },
    "weights_config": {
@@ -1058,7 +1106,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 2.949,
+   "lift_vs_game_baseline": 0.996,
    "pv_video_id": "wQQ5kS5sJik",
    "related_posts": [],
    "x": {
@@ -1081,11 +1129,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 8,
-   "score": 71.35,
+   "score": 71.38,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 13295,
-    "youtube_pv_lift": 1.715,
+    "youtube_pv_views": 13386,
+    "youtube_pv_lift": 0.583,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -1103,10 +1151,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 13295,
-   "growth_rate_7d": 737,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 71.35,
+   "absolute_views": 13386,
+   "growth_rate_7d": 806,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 71.38,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -1118,7 +1166,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 70.87,
+    "youtube_pv": 70.92,
     "x": 72.18
    },
    "weights_config": {
@@ -1127,7 +1175,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.715,
+   "lift_vs_game_baseline": 0.583,
    "pv_video_id": "symQWTZc-g0",
    "related_posts": [],
    "x": {
@@ -1150,11 +1198,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 3,
-   "score": 78.48,
+   "score": 78.51,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 36863,
-    "youtube_pv_lift": 12.744,
+    "youtube_pv_views": 37035,
+    "youtube_pv_lift": 12.688,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1167,10 +1215,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 36863,
-   "growth_rate_7d": 29806,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 78.48,
+   "absolute_views": 37035,
+   "growth_rate_7d": 23480,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 78.51,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1180,7 +1228,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 78.48
+    "youtube_pv": 78.51
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1188,7 +1236,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 12.744,
+   "lift_vs_game_baseline": 12.688,
    "pv_video_id": "AaElGTa9j2c",
    "related_posts": [],
    "x": {
@@ -1225,7 +1273,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1275,7 +1323,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1325,7 +1373,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1375,7 +1423,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1409,8 +1457,8 @@
    "score": 78.63,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 37590,
-    "youtube_pv_lift": 0.953,
+    "youtube_pv_views": 37620,
+    "youtube_pv_lift": 0.951,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1423,9 +1471,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 37590,
-   "growth_rate_7d": 798,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "absolute_views": 37620,
+   "growth_rate_7d": 749,
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": 78.63,
    "coverage": 0.5,
    "provisional": true,
@@ -1444,9 +1492,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.953,
+   "lift_vs_game_baseline": 0.951,
    "pv_video_id": "nMOGop8uZVM",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "엔드필드 내일 12월 27일 새 퍼즐 공간 오픈 | 오로베릴 600개, 미미노 마지막 과제도 같이",
+     "url": "https://news84034.tistory.com/123",
+     "published": "Sat, 26 Dec 2026 18:09:35 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -1462,10 +1516,10 @@
    "hold": false,
    "hold_reason": null,
    "rank": 4,
-   "score": 75.4,
+   "score": 75.41,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 24400,
+    "youtube_pv_views": 24461,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -1479,10 +1533,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 24400,
-   "growth_rate_7d": 2047,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 75.4,
+   "absolute_views": 24461,
+   "growth_rate_7d": 1918,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 75.41,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1492,7 +1546,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 75.4
+    "youtube_pv": 75.41
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1518,11 +1572,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 9,
-   "score": 70.38,
+   "score": 70.42,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 12447,
-    "youtube_pv_lift": 0.51,
+    "youtube_pv_views": 12527,
+    "youtube_pv_lift": 0.512,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1535,10 +1589,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 12447,
-   "growth_rate_7d": 1629,
-   "last_updated": "2026-12-27T22:30:12+09:00",
-   "score_raw": 70.38,
+   "absolute_views": 12527,
+   "growth_rate_7d": 1616,
+   "last_updated": "2026-12-28T04:54:05+09:00",
+   "score_raw": 70.42,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1548,7 +1602,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 70.38
+    "youtube_pv": 70.42
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1556,7 +1610,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.51,
+   "lift_vs_game_baseline": 0.512,
    "pv_video_id": "UIMRgRR0Uls",
    "related_posts": [],
    "x": {
@@ -1577,8 +1631,8 @@
    "score": 100.0,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 658779,
-    "youtube_pv_lift": 19.955,
+    "youtube_pv_views": 659418,
+    "youtube_pv_lift": 19.893,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1591,9 +1645,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 658779,
-   "growth_rate_7d": 611603,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "absolute_views": 659418,
+   "growth_rate_7d": 592799,
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -1612,9 +1666,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 19.955,
+   "lift_vs_game_baseline": 19.893,
    "pv_video_id": "GRsT64gha6s",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "명조 4.0 안나 픽업 진행 중 | 1월 14일 오전 10시 59분까지, 루시&middot;레베카는 마지막 복각",
+     "url": "https://news84034.tistory.com/117",
+     "published": "Thu, 24 Dec 2026 18:04:47 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -1649,7 +1709,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1699,7 +1759,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1714,7 +1774,13 @@
    },
    "lift_vs_game_baseline": null,
    "pv_video_id": null,
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "원신 7.3 틀린 그림 찾기 12월 28일 새벽 마감 | 원석 420개, 지맥 제압전 450개도 같이",
+     "url": "https://news84034.tistory.com/120",
+     "published": "Fri, 25 Dec 2026 17:47:13 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -1749,7 +1815,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-27T22:30:12+09:00",
+   "last_updated": "2026-12-28T04:54:05+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1764,7 +1830,13 @@
    },
    "lift_vs_game_baseline": null,
    "pv_video_id": null,
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "원신 7.3 틀린 그림 찾기 12월 28일 새벽 마감 | 원석 420개, 지맥 제압전 450개도 같이",
+     "url": "https://news84034.tistory.com/120",
+     "published": "Fri, 25 Dec 2026 17:47:13 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
