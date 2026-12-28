@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-28T04:50:19+09:00",
+ "generated_at": "2026-12-28T10:12:49+09:00",
  "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
  "top": {
   "character_id": "wuwa-547a465836",
@@ -10,13 +10,13 @@
    "ja": null
   },
   "game_id": "wuwa",
-  "delta_24h": 1579,
-  "delta_7d": 592799,
-  "growth_metric": 592799,
+  "delta_24h": 1659,
+  "delta_7d": 586090,
+  "growth_metric": 586090,
   "growth_window": "7d",
-  "absolute_views": 659418,
+  "absolute_views": 659388,
   "hold": false,
-  "last_updated": "2026-12-28T04:50:19+09:00",
+  "last_updated": "2026-12-28T10:12:49+09:00",
   "rank": 1
  },
  "ranking": [
@@ -28,13 +28,13 @@
     "ja": null
    },
    "game_id": "wuwa",
-   "delta_24h": 1579,
-   "delta_7d": 592799,
-   "growth_metric": 592799,
+   "delta_24h": 1659,
+   "delta_7d": 586090,
+   "growth_metric": 586090,
    "growth_window": "7d",
-   "absolute_views": 659418,
+   "absolute_views": 659388,
    "hold": false,
-   "last_updated": "2026-12-28T04:50:19+09:00",
+   "last_updated": "2026-12-28T10:12:49+09:00",
    "rank": 1
   },
   {
@@ -45,13 +45,13 @@
     "ja": null
    },
    "game_id": "nte",
-   "delta_24h": 818,
-   "delta_7d": 23480,
-   "growth_metric": 23480,
+   "delta_24h": 808,
+   "delta_7d": 20817,
+   "growth_metric": 20817,
    "growth_window": "7d",
-   "absolute_views": 37035,
+   "absolute_views": 37138,
    "hold": false,
-   "last_updated": "2026-12-28T04:50:19+09:00",
+   "last_updated": "2026-12-28T10:12:49+09:00",
    "rank": 2
   },
   {
@@ -62,13 +62,13 @@
     "ja": null
    },
    "game_id": "starrail",
-   "delta_24h": 158,
-   "delta_7d": 1918,
-   "growth_metric": 1918,
+   "delta_24h": 160,
+   "delta_7d": 1846,
+   "growth_metric": 1846,
    "growth_window": "7d",
-   "absolute_views": 24461,
+   "absolute_views": 24481,
    "hold": false,
-   "last_updated": "2026-12-28T04:50:19+09:00",
+   "last_updated": "2026-12-28T10:12:49+09:00",
    "rank": 3
   },
   {
@@ -79,13 +79,13 @@
     "ja": null
    },
    "game_id": "starrail",
-   "delta_24h": 138,
-   "delta_7d": 1616,
-   "growth_metric": 1616,
+   "delta_24h": 142,
+   "delta_7d": 1555,
+   "growth_metric": 1555,
    "growth_window": "7d",
-   "absolute_views": 12527,
+   "absolute_views": 12546,
    "hold": false,
-   "last_updated": "2026-12-28T04:50:19+09:00",
+   "last_updated": "2026-12-28T10:12:49+09:00",
    "rank": 4
   },
   {
@@ -96,12 +96,12 @@
    },
    "game_id": "genshin",
    "delta_24h": 0,
-   "delta_7d": 1091,
-   "growth_metric": 1091,
+   "delta_7d": 949,
+   "growth_metric": 949,
    "growth_window": "7d",
    "absolute_views": 15734,
    "hold": false,
-   "last_updated": "2026-12-28T04:50:19+09:00",
+   "last_updated": "2026-12-28T10:12:49+09:00",
    "rank": 5
   },
   {
@@ -112,13 +112,13 @@
     "ja": null
    },
    "game_id": "nikke",
-   "delta_24h": 201,
-   "delta_7d": 806,
-   "growth_metric": 806,
+   "delta_24h": 223,
+   "delta_7d": 828,
+   "growth_metric": 828,
    "growth_window": "7d",
-   "absolute_views": 13386,
+   "absolute_views": 13432,
    "hold": false,
-   "last_updated": "2026-12-28T04:50:19+09:00",
+   "last_updated": "2026-12-28T10:12:49+09:00",
    "rank": 6
   },
   {
@@ -129,13 +129,13 @@
     "ja": null
    },
    "game_id": "endfield",
-   "delta_24h": 83,
-   "delta_7d": 749,
-   "growth_metric": 749,
+   "delta_24h": 90,
+   "delta_7d": 743,
+   "growth_metric": 743,
    "growth_window": "7d",
-   "absolute_views": 37620,
+   "absolute_views": 37637,
    "hold": false,
-   "last_updated": "2026-12-28T04:50:19+09:00",
+   "last_updated": "2026-12-28T10:12:49+09:00",
    "rank": 7
   },
   {
@@ -146,13 +146,13 @@
     "ja": null
    },
    "game_id": "nikke",
-   "delta_24h": 6,
-   "delta_7d": 181,
-   "growth_metric": 181,
+   "delta_24h": 0,
+   "delta_7d": 156,
+   "growth_metric": 156,
    "growth_window": "7d",
    "absolute_views": 22862,
    "hold": false,
-   "last_updated": "2026-12-28T04:50:19+09:00",
+   "last_updated": "2026-12-28T10:12:49+09:00",
    "rank": 8
   },
   {
@@ -163,12 +163,12 @@
    },
    "game_id": "genshin",
    "delta_24h": 0,
-   "delta_7d": 109,
-   "growth_metric": 109,
+   "delta_7d": 0,
+   "growth_metric": 0,
    "growth_window": "7d",
    "absolute_views": 16914,
    "hold": false,
-   "last_updated": "2026-12-28T04:50:19+09:00",
+   "last_updated": "2026-12-28T10:12:49+09:00",
    "rank": 9
   }
  ]

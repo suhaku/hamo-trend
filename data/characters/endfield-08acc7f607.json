@@ -10,14 +10,14 @@
  "is_rerun": false,
  "reveal_date": "2026-12-15",
  "first_seen_at": "2026-12-15T15:46:57+09:00",
- "last_seen_at": "2026-12-28T04:54:05+09:00",
+ "last_seen_at": "2026-12-28T10:16:32+09:00",
  "alltime_rank": 3,
- "peak_pv_views": 37620.0,
+ "peak_pv_views": 37637.0,
  "peak_lift": 0.999,
  "peak_trends": 26.571428571428573,
  "recorded_deltas": {
-  "d24h": 83.0,
-  "d7d": 749.0,
+  "d24h": 90.0,
+  "d7d": 743.0,
   "d30d": null
  },
  "pv_growth_series": [
@@ -220,6 +220,11 @@
    "at": "2026-12-28T04:54:05+09:00",
    "video_id": "nMOGop8uZVM",
    "views": 37620.0
+  },
+  {
+   "at": "2026-12-28T10:16:32+09:00",
+   "video_id": "nMOGop8uZVM",
+   "views": 37637.0
   }
  ],
  "pv_series_by_video": [
@@ -386,6 +391,10 @@
     {
      "at": "2026-12-28T04:54:05+09:00",
      "views": 37620.0
+    },
+    {
+     "at": "2026-12-28T10:16:32+09:00",
+     "views": 37637.0
     }
    ]
   }
@@ -436,7 +445,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 37620.0,
+   "peak_pv_views": 37637.0,
    "alltime_rank": 3
   },
   {
@@ -459,9 +468,9 @@
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 37620,
+  "absolute_views": 37637,
   "lift_vs_game_baseline": 0.951,
-  "growth_rate_7d": 749,
+  "growth_rate_7d": 743,
   "related_posts": [
    {
     "title": "엔드필드 내일 12월 27일 새 퍼즐 공간 오픈 | 오로베릴 600개, 미미노 마지막 과제도 같이",
@@ -469,7 +478,7 @@
     "published": "Sat, 26 Dec 2026 18:09:35 +0900"
    }
   ],
-  "last_updated": "2026-12-28T04:54:05+09:00",
+  "last_updated": "2026-12-28T10:16:32+09:00",
   "note": "current score does not include all-time records"
  }
 }

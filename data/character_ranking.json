@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-28T04:54:05+09:00",
+ "generated_at": "2026-12-28T10:16:32+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -23,8 +23,8 @@
    "score": 100.0,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 659418,
-    "youtube_pv_lift": 19.893,
+    "youtube_pv_views": 659388,
+    "youtube_pv_lift": 19.88,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -37,9 +37,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 659418,
-   "growth_rate_7d": 592799,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "absolute_views": 659388,
+   "growth_rate_7d": 586090,
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -58,7 +58,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 19.893,
+   "lift_vs_game_baseline": 19.88,
    "pv_video_id": "GRsT64gha6s",
    "related_posts": [
     {
@@ -85,7 +85,7 @@
    "score": 78.63,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 37620,
+    "youtube_pv_views": 37637,
     "youtube_pv_lift": 0.951,
     "google_trends": null,
     "google_trends_lift": null,
@@ -99,9 +99,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 37620,
-   "growth_rate_7d": 749,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "absolute_views": 37637,
+   "growth_rate_7d": 743,
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": 78.63,
    "coverage": 0.5,
    "provisional": true,
@@ -144,11 +144,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 3,
-   "score": 78.51,
+   "score": 78.53,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 37035,
-    "youtube_pv_lift": 12.688,
+    "youtube_pv_views": 37138,
+    "youtube_pv_lift": 12.679,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -161,10 +161,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 37035,
-   "growth_rate_7d": 23480,
-   "last_updated": "2026-12-28T04:54:05+09:00",
-   "score_raw": 78.51,
+   "absolute_views": 37138,
+   "growth_rate_7d": 20817,
+   "last_updated": "2026-12-28T10:16:32+09:00",
+   "score_raw": 78.53,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -174,7 +174,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 78.51
+    "youtube_pv": 78.53
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -182,7 +182,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 12.688,
+   "lift_vs_game_baseline": 12.679,
    "pv_video_id": "AaElGTa9j2c",
    "related_posts": [],
    "x": {
@@ -200,10 +200,10 @@
    "hold": false,
    "hold_reason": null,
    "rank": 4,
-   "score": 75.41,
+   "score": 75.42,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 24461,
+    "youtube_pv_views": 24481,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -217,10 +217,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 24461,
-   "growth_rate_7d": 1918,
-   "last_updated": "2026-12-28T04:54:05+09:00",
-   "score_raw": 75.41,
+   "absolute_views": 24481,
+   "growth_rate_7d": 1846,
+   "last_updated": "2026-12-28T10:16:32+09:00",
+   "score_raw": 75.42,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -230,7 +230,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 75.41
+    "youtube_pv": 75.42
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -260,7 +260,7 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 22862,
-    "youtube_pv_lift": 0.996,
+    "youtube_pv_lift": 0.774,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -279,8 +279,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 22862,
-   "growth_rate_7d": 181,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "growth_rate_7d": 156,
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": 74.33,
    "coverage": 0.6667,
    "provisional": false,
@@ -302,7 +302,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.996,
+   "lift_vs_game_baseline": 0.774,
    "pv_video_id": "wQQ5kS5sJik",
    "related_posts": [],
    "x": {
@@ -328,7 +328,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 16914,
-    "youtube_pv_lift": 0.548,
+    "youtube_pv_lift": 0.545,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -342,8 +342,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 16914,
-   "growth_rate_7d": 109,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "growth_rate_7d": 0,
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": 72.66,
    "coverage": 0.5,
    "provisional": true,
@@ -362,7 +362,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.548,
+   "lift_vs_game_baseline": 0.545,
    "pv_video_id": "WQ5557TmCZk",
    "related_posts": [
     {
@@ -389,7 +389,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 15734,
-    "youtube_pv_lift": 0.51,
+    "youtube_pv_lift": 0.507,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -403,8 +403,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 15734,
-   "growth_rate_7d": 1091,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "growth_rate_7d": 949,
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": 72.12,
    "coverage": 0.5,
    "provisional": true,
@@ -423,7 +423,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.51,
+   "lift_vs_game_baseline": 0.507,
    "pv_video_id": "HLoQ07-SQ_s",
    "related_posts": [
     {
@@ -447,11 +447,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 8,
-   "score": 71.38,
+   "score": 71.39,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 13386,
-    "youtube_pv_lift": 0.583,
+    "youtube_pv_views": 13432,
+    "youtube_pv_lift": 0.455,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -469,10 +469,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 13386,
-   "growth_rate_7d": 806,
-   "last_updated": "2026-12-28T04:54:05+09:00",
-   "score_raw": 71.38,
+   "absolute_views": 13432,
+   "growth_rate_7d": 828,
+   "last_updated": "2026-12-28T10:16:32+09:00",
+   "score_raw": 71.39,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -484,7 +484,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 70.92,
+    "youtube_pv": 70.94,
     "x": 72.18
    },
    "weights_config": {
@@ -493,7 +493,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.583,
+   "lift_vs_game_baseline": 0.455,
    "pv_video_id": "symQWTZc-g0",
    "related_posts": [],
    "x": {
@@ -516,10 +516,10 @@
    "hold": false,
    "hold_reason": null,
    "rank": 9,
-   "score": 70.42,
+   "score": 70.43,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 12527,
+    "youtube_pv_views": 12546,
     "youtube_pv_lift": 0.512,
     "google_trends": null,
     "google_trends_lift": null,
@@ -533,10 +533,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 12527,
-   "growth_rate_7d": 1616,
-   "last_updated": "2026-12-28T04:54:05+09:00",
-   "score_raw": 70.42,
+   "absolute_views": 12546,
+   "growth_rate_7d": 1555,
+   "last_updated": "2026-12-28T10:16:32+09:00",
+   "score_raw": 70.43,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -546,7 +546,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 70.42
+    "youtube_pv": 70.43
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -593,7 +593,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -643,7 +643,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -693,7 +693,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -743,7 +743,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -793,7 +793,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -843,7 +843,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -899,7 +899,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -941,7 +941,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 15734,
-    "youtube_pv_lift": 0.51,
+    "youtube_pv_lift": 0.507,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -955,8 +955,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 15734,
-   "growth_rate_7d": 1091,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "growth_rate_7d": 949,
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": 72.12,
    "coverage": 0.5,
    "provisional": true,
@@ -975,7 +975,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.51,
+   "lift_vs_game_baseline": 0.507,
    "pv_video_id": "HLoQ07-SQ_s",
    "related_posts": [
     {
@@ -1002,7 +1002,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 16914,
-    "youtube_pv_lift": 0.548,
+    "youtube_pv_lift": 0.545,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1016,8 +1016,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 16914,
-   "growth_rate_7d": 109,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "growth_rate_7d": 0,
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": 72.66,
    "coverage": 0.5,
    "provisional": true,
@@ -1036,7 +1036,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.548,
+   "lift_vs_game_baseline": 0.545,
    "pv_video_id": "WQ5557TmCZk",
    "related_posts": [
     {
@@ -1064,7 +1064,7 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 22862,
-    "youtube_pv_lift": 0.996,
+    "youtube_pv_lift": 0.774,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -1083,8 +1083,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 22862,
-   "growth_rate_7d": 181,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "growth_rate_7d": 156,
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": 74.33,
    "coverage": 0.6667,
    "provisional": false,
@@ -1106,7 +1106,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.996,
+   "lift_vs_game_baseline": 0.774,
    "pv_video_id": "wQQ5kS5sJik",
    "related_posts": [],
    "x": {
@@ -1129,11 +1129,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 8,
-   "score": 71.38,
+   "score": 71.39,
    "reliability": 0.6667,
    "signals": {
-    "youtube_pv_views": 13386,
-    "youtube_pv_lift": 0.583,
+    "youtube_pv_views": 13432,
+    "youtube_pv_lift": 0.455,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -1151,10 +1151,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 13386,
-   "growth_rate_7d": 806,
-   "last_updated": "2026-12-28T04:54:05+09:00",
-   "score_raw": 71.38,
+   "absolute_views": 13432,
+   "growth_rate_7d": 828,
+   "last_updated": "2026-12-28T10:16:32+09:00",
+   "score_raw": 71.39,
    "coverage": 0.6667,
    "provisional": false,
    "used_weights": {
@@ -1166,7 +1166,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 70.92,
+    "youtube_pv": 70.94,
     "x": 72.18
    },
    "weights_config": {
@@ -1175,7 +1175,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.583,
+   "lift_vs_game_baseline": 0.455,
    "pv_video_id": "symQWTZc-g0",
    "related_posts": [],
    "x": {
@@ -1198,11 +1198,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 3,
-   "score": 78.51,
+   "score": 78.53,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 37035,
-    "youtube_pv_lift": 12.688,
+    "youtube_pv_views": 37138,
+    "youtube_pv_lift": 12.679,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1215,10 +1215,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 37035,
-   "growth_rate_7d": 23480,
-   "last_updated": "2026-12-28T04:54:05+09:00",
-   "score_raw": 78.51,
+   "absolute_views": 37138,
+   "growth_rate_7d": 20817,
+   "last_updated": "2026-12-28T10:16:32+09:00",
+   "score_raw": 78.53,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1228,7 +1228,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 78.51
+    "youtube_pv": 78.53
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1236,7 +1236,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 12.688,
+   "lift_vs_game_baseline": 12.679,
    "pv_video_id": "AaElGTa9j2c",
    "related_posts": [],
    "x": {
@@ -1273,7 +1273,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1323,7 +1323,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1373,7 +1373,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1423,7 +1423,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1457,7 +1457,7 @@
    "score": 78.63,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 37620,
+    "youtube_pv_views": 37637,
     "youtube_pv_lift": 0.951,
     "google_trends": null,
     "google_trends_lift": null,
@@ -1471,9 +1471,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 37620,
-   "growth_rate_7d": 749,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "absolute_views": 37637,
+   "growth_rate_7d": 743,
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": 78.63,
    "coverage": 0.5,
    "provisional": true,
@@ -1516,10 +1516,10 @@
    "hold": false,
    "hold_reason": null,
    "rank": 4,
-   "score": 75.41,
+   "score": 75.42,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 24461,
+    "youtube_pv_views": 24481,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -1533,10 +1533,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 24461,
-   "growth_rate_7d": 1918,
-   "last_updated": "2026-12-28T04:54:05+09:00",
-   "score_raw": 75.41,
+   "absolute_views": 24481,
+   "growth_rate_7d": 1846,
+   "last_updated": "2026-12-28T10:16:32+09:00",
+   "score_raw": 75.42,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1546,7 +1546,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 75.41
+    "youtube_pv": 75.42
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1572,10 +1572,10 @@
    "hold": false,
    "hold_reason": null,
    "rank": 9,
-   "score": 70.42,
+   "score": 70.43,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 12527,
+    "youtube_pv_views": 12546,
     "youtube_pv_lift": 0.512,
     "google_trends": null,
     "google_trends_lift": null,
@@ -1589,10 +1589,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 12527,
-   "growth_rate_7d": 1616,
-   "last_updated": "2026-12-28T04:54:05+09:00",
-   "score_raw": 70.42,
+   "absolute_views": 12546,
+   "growth_rate_7d": 1555,
+   "last_updated": "2026-12-28T10:16:32+09:00",
+   "score_raw": 70.43,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1602,7 +1602,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 70.42
+    "youtube_pv": 70.43
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1631,8 +1631,8 @@
    "score": 100.0,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 659418,
-    "youtube_pv_lift": 19.893,
+    "youtube_pv_views": 659388,
+    "youtube_pv_lift": 19.88,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1645,9 +1645,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 659418,
-   "growth_rate_7d": 592799,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "absolute_views": 659388,
+   "growth_rate_7d": 586090,
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -1666,7 +1666,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 19.893,
+   "lift_vs_game_baseline": 19.88,
    "pv_video_id": "GRsT64gha6s",
    "related_posts": [
     {
@@ -1709,7 +1709,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1759,7 +1759,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1815,7 +1815,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-28T04:54:05+09:00",
+   "last_updated": "2026-12-28T10:16:32+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
