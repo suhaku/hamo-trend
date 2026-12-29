@@ -10,7 +10,7 @@
  "is_rerun": false,
  "reveal_date": "2026-12-08",
  "first_seen_at": "2026-12-08T19:28:20+09:00",
- "last_seen_at": "2026-12-29T16:17:47+09:00",
+ "last_seen_at": "2026-12-30T02:22:41+09:00",
  "alltime_rank": null,
  "peak_pv_views": null,
  "peak_lift": null,
@@ -80,6 +80,16 @@
    },
    "peak_pv_views": null,
    "alltime_rank": null
+  },
+  {
+   "character_id": "trickcal-634b17fff5",
+   "name": {
+    "ko": "아르엘",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": null,
+   "alltime_rank": null
   }
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
@@ -95,7 +105,7 @@
   "lift_vs_game_baseline": null,
   "growth_rate_7d": null,
   "related_posts": [],
-  "last_updated": "2026-12-29T16:17:47+09:00",
+  "last_updated": "2026-12-30T02:22:41+09:00",
   "note": "current score does not include all-time records"
  }
 }

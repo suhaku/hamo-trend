@@ -10,14 +10,14 @@
  "is_rerun": false,
  "reveal_date": "2026-12-17",
  "first_seen_at": "2026-12-17T22:17:04+09:00",
- "last_seen_at": "2026-12-29T16:17:47+09:00",
+ "last_seen_at": "2026-12-30T02:22:41+09:00",
  "alltime_rank": 2,
  "peak_pv_views": 659887.0,
  "peak_lift": 28.03,
  "peak_trends": null,
  "recorded_deltas": {
-  "d24h": 499.0,
-  "d7d": 511587.0,
+  "d24h": 0.0,
+  "d7d": 482002.0,
   "d30d": null
  },
  "pv_growth_series": [
@@ -215,6 +215,11 @@
    "at": "2026-12-29T16:17:47+09:00",
    "video_id": "GRsT64gha6s",
    "views": 659887.0
+  },
+  {
+   "at": "2026-12-30T02:22:41+09:00",
+   "video_id": "GRsT64gha6s",
+   "views": 659887.0
   }
  ],
  "pv_series_by_video": [
@@ -389,6 +394,10 @@
     {
      "at": "2026-12-29T16:17:47+09:00",
      "views": 659887.0
+    },
+    {
+     "at": "2026-12-30T02:22:41+09:00",
+     "views": 659887.0
     }
    ]
   }
@@ -426,8 +435,8 @@
   "hold": false,
   "hold_reason": null,
   "absolute_views": 659887,
-  "lift_vs_game_baseline": null,
-  "growth_rate_7d": 511587,
+  "lift_vs_game_baseline": 22.976,
+  "growth_rate_7d": 482002,
   "related_posts": [
    {
     "title": "명조 4.0 안나 픽업 진행 중 | 1월 14일 오전 10시 59분까지, 루시&middot;레베카는 마지막 복각",
@@ -435,7 +444,7 @@
     "published": "Thu, 24 Dec 2026 18:04:47 +0900"
    }
   ],
-  "last_updated": "2026-12-29T16:17:47+09:00",
+  "last_updated": "2026-12-30T02:22:41+09:00",
   "note": "current score does not include all-time records"
  }
 }

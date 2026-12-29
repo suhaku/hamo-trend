@@ -32,11 +32,11 @@
      "is_new": true,
      "is_rerun": false,
      "reveal_date": "2026-12-16",
-     "peak_pv_views": 24586.0,
+     "peak_pv_views": 24650.0,
      "peak_lift": 1.349,
      "peak_trends": 51.0,
-     "recorded_delta_24h": 105.0,
-     "recorded_delta_7d": 1564.0,
+     "recorded_delta_24h": 133.0,
+     "recorded_delta_7d": 1421.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 2
@@ -51,11 +51,11 @@
      "is_new": true,
      "is_rerun": false,
      "reveal_date": "2026-12-17",
-     "peak_pv_views": 12647.0,
+     "peak_pv_views": 12694.0,
      "peak_lift": 0.651,
      "peak_trends": null,
-     "recorded_delta_24h": 101.0,
-     "recorded_delta_7d": 1347.0,
+     "recorded_delta_24h": 105.0,
+     "recorded_delta_7d": 1312.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 3
@@ -374,7 +374,7 @@
      "peak_lift": 4.713,
      "peak_trends": 26.0,
      "recorded_delta_24h": 0.0,
-     "recorded_delta_7d": 295.0,
+     "recorded_delta_7d": 0.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 3
@@ -788,8 +788,8 @@
      "peak_pv_views": 659887.0,
      "peak_lift": 28.03,
      "peak_trends": null,
-     "recorded_delta_24h": 499.0,
-     "recorded_delta_7d": 511587.0,
+     "recorded_delta_24h": 0.0,
+     "recorded_delta_7d": 482002.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 2
@@ -851,7 +851,7 @@
      "peak_lift": 2.949,
      "peak_trends": 0.0,
      "recorded_delta_24h": 0.0,
-     "recorded_delta_7d": 117.0,
+     "recorded_delta_7d": 111.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 2
@@ -869,8 +869,8 @@
      "peak_pv_views": 21658.0,
      "peak_lift": 1.715,
      "peak_trends": 4.0,
-     "recorded_delta_24h": 125.0,
-     "recorded_delta_7d": 848.0,
+     "recorded_delta_24h": 66.0,
+     "recorded_delta_7d": 825.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 3
@@ -974,10 +974,37 @@
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": null
+    },
+    {
+     "character_id": "trickcal-634b17fff5",
+     "name": {
+      "ko": "아르엘",
+      "en": null,
+      "ja": null
+     },
+     "is_new": true,
+     "is_rerun": false,
+     "reveal_date": "2026-12-29",
+     "peak_pv_views": null,
+     "peak_lift": null,
+     "peak_trends": null,
+     "recorded_delta_24h": null,
+     "recorded_delta_7d": null,
+     "recorded_delta_30d": null,
+     "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
+     "alltime_rank": null
     }
    ],
    "alltime_top_character": null,
    "pickup_rerun_history": [
+    {
+     "character_id": null,
+     "start": "2026-12-31",
+     "end": "2027-01-28",
+     "is_rerun": false,
+     "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8638594",
+     "title": "[이벤트] 신규 픽업 엘다인 사도 모집 진행 예정 안내(~1월 28일)"
+    },
     {
      "character_id": null,
      "start": "2026-12-24",
@@ -1132,8 +1159,8 @@
      "peak_pv_views": 58094.0,
      "peak_lift": 21.052,
      "peak_trends": 41.857142857142854,
-     "recorded_delta_24h": 557.0,
-     "recorded_delta_7d": 5841.0,
+     "recorded_delta_24h": 577.0,
+     "recorded_delta_7d": 5758.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 1
@@ -1321,8 +1348,8 @@
     "peak_pv_views": 58094.0,
     "peak_lift": 21.052,
     "peak_trends": 41.857142857142854,
-    "recorded_delta_24h": 557.0,
-    "recorded_delta_7d": 5841.0,
+    "recorded_delta_24h": 577.0,
+    "recorded_delta_7d": 5758.0,
     "recorded_delta_30d": null,
     "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
     "alltime_rank": 1
@@ -1437,10 +1464,10 @@
      "is_rerun": false,
      "reveal_date": "2026-12-15",
      "peak_pv_views": 37704.0,
-     "peak_lift": 1.0,
+     "peak_lift": 9.372,
      "peak_trends": 26.571428571428573,
-     "recorded_delta_24h": 67.0,
-     "recorded_delta_7d": 600.0,
+     "recorded_delta_24h": 38.0,
+     "recorded_delta_7d": 563.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 3

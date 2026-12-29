@@ -52,7 +52,7 @@
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg"
    },
    "pickup": {
-    "start": "2026-12-13 23:00:00",
+    "start": "2026-12-14 12:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -115,7 +115,7 @@
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg"
    },
    "pickup": {
-    "start": "2026-12-13 23:00:00",
+    "start": "2026-12-14 12:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -213,7 +213,7 @@
     "url": "https://www.youtube.com/watch?v=AToSQwNKeuQ",
     "thumb": "https://i.ytimg.com/vi/AToSQwNKeuQ/hqdefault.jpg",
     "published": "2026-12-28T13:00:01+09:00",
-    "views": 86543,
+    "views": 112692,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmry1hfaRHI_iTfxUMhC8mA"
    }
@@ -519,7 +519,7 @@
     "url": "https://www.youtube.com/watch?v=AaElGTa9j2c",
     "thumb": "https://i.ytimg.com/vi/AaElGTa9j2c/hqdefault.jpg",
     "published": "2026-12-20T12:00:39+09:00",
-    "views": 37695,
+    "views": 37912,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0042GfGERAl0AzXR0j8TPA"
    }
@@ -702,7 +702,7 @@
     "url": "https://www.youtube.com/shorts/rE0sntJ15Tw",
     "thumb": "https://i.ytimg.com/vi/rE0sntJ15Tw/hqdefault.jpg",
     "published": "2026-12-16T12:00:00+09:00",
-    "views": 24586,
+    "views": 24650,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
    },
@@ -749,7 +749,7 @@
     "url": "https://www.youtube.com/shorts/UIMRgRR0Uls",
     "thumb": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
     "published": "2026-12-17T12:00:11+09:00",
-    "views": 12647,
+    "views": 12694,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
    },
@@ -887,8 +887,44 @@
    "is_new": true,
    "active": true,
    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재"
+  },
+  {
+   "id": "trickcal-634b17fff5",
+   "game_id": "trickcal",
+   "name": {
+    "ko": "아르엘",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "아르엘"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2026-12-29",
+   "status": "revealed",
+   "illustration_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjlfNTkg/MDAxNzk4NTI4MzY2Njg1.bPGZ8QAdq75hA8rESQFISVf9ZlqO3JYSvouUebGy_Dog.PMt5mKT4_hEzSrdhoVo9jjT-tnXgefzcinE8Ux1LSyAg.GIF/7.gif",
+   "source_urls": [
+    "https://game.naver.com/lounge/trickcal/board/detail/8638594"
+   ],
+   "is_new": true,
+   "active": true,
+   "verification": "auto_official_reveal: 공식 픽업 공지 신규 표기",
+   "pickup": {
+    "start": "2026-12-31",
+    "end": "2027-01-28",
+    "tz": null,
+    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8638594",
+    "source_label": "네이버 게임 라운지 공식 공지",
+    "api_source": null,
+    "source": "네이버 게임 라운지 공식 GM 공지",
+    "is_rerun": false,
+    "is_new": true
+   }
   }
  ],
- "last_updated": "2026-12-29T16:14:10+09:00",
+ "last_updated": "2026-12-30T02:18:53+09:00",
  "purged_this_run": []
 }
