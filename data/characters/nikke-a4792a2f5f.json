@@ -10,10 +10,10 @@
  "is_rerun": false,
  "reveal_date": "2026-12-30",
  "first_seen_at": "2026-12-31T02:07:27+09:00",
- "last_seen_at": "2026-12-31T02:07:27+09:00",
+ "last_seen_at": "2026-12-31T08:44:19+09:00",
  "alltime_rank": 2,
- "peak_pv_views": 29338.0,
- "peak_lift": 0.436,
+ "peak_pv_views": 34464.0,
+ "peak_lift": 0.481,
  "peak_trends": null,
  "recorded_deltas": {
   "d24h": null,
@@ -25,6 +25,11 @@
    "at": "2026-12-31T02:07:27+09:00",
    "video_id": "IwIT-bugmVE",
    "views": 29338.0
+  },
+  {
+   "at": "2026-12-31T08:44:19+09:00",
+   "video_id": "IwIT-bugmVE",
+   "views": 34464.0
   }
  ],
  "pv_series_by_video": [
@@ -35,6 +40,10 @@
     {
      "at": "2026-12-31T02:07:27+09:00",
      "views": 29338.0
+    },
+    {
+     "at": "2026-12-31T08:44:19+09:00",
+     "views": 34464.0
     }
    ]
   }
@@ -59,7 +68,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 29338.0,
+   "peak_pv_views": 34464.0,
    "alltime_rank": 2
   },
   {
@@ -86,23 +95,17 @@
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
  "current": {
   "score": null,
-  "score_raw": 76.77,
+  "score_raw": 77.97,
   "coverage": 0.5,
   "reliability": 0.5,
   "provisional": false,
   "hold": true,
   "hold_reason": "PV 게시 후 24시간 미만",
-  "absolute_views": 29338,
-  "lift_vs_game_baseline": 0.436,
+  "absolute_views": 34464,
+  "lift_vs_game_baseline": 0.481,
   "growth_rate_7d": null,
-  "related_posts": [
-   {
-    "title": "니케 도로시 : 갓데스 1월 1일 0시 픽업 시작 | 방송 쿠폰 5종, 고급 모집 티켓 10장",
-    "url": "https://news84034.tistory.com/124",
-    "published": "Tue, 29 Dec 2026 15:18:32 +0900"
-   }
-  ],
-  "last_updated": "2026-12-31T02:07:27+09:00",
+  "related_posts": [],
+  "last_updated": "2026-12-31T08:44:19+09:00",
   "note": "current score does not include all-time records"
  }
 }

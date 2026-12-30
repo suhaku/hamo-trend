@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-31T02:03:22+09:00",
+ "generated_at": "2026-12-31T08:40:19+09:00",
  "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
  "top": {
   "character_id": "wuwa-547a465836",
@@ -11,12 +11,12 @@
   },
   "game_id": "wuwa",
   "delta_24h": 0,
-  "delta_7d": 325868,
-  "growth_metric": 325868,
+  "delta_7d": 221315,
+  "growth_metric": 221315,
   "growth_window": "7d",
   "absolute_views": 659887,
   "hold": false,
-  "last_updated": "2026-12-31T02:03:22+09:00",
+  "last_updated": "2026-12-31T08:40:19+09:00",
   "rank": 1
  },
  "ranking": [
@@ -29,12 +29,12 @@
    },
    "game_id": "wuwa",
    "delta_24h": 0,
-   "delta_7d": 325868,
-   "growth_metric": 325868,
+   "delta_7d": 221315,
+   "growth_metric": 221315,
    "growth_window": "7d",
    "absolute_views": 659887,
    "hold": false,
-   "last_updated": "2026-12-31T02:03:22+09:00",
+   "last_updated": "2026-12-31T08:40:19+09:00",
    "rank": 1
   },
   {
@@ -45,31 +45,14 @@
     "ja": null
    },
    "game_id": "nte",
-   "delta_24h": 543,
-   "delta_7d": 4925,
-   "growth_metric": 4925,
+   "delta_24h": 403,
+   "delta_7d": 4068,
+   "growth_metric": 4068,
    "growth_window": "7d",
-   "absolute_views": 38238,
+   "absolute_views": 38315,
    "hold": false,
-   "last_updated": "2026-12-31T02:03:22+09:00",
+   "last_updated": "2026-12-31T08:40:19+09:00",
    "rank": 2
-  },
-  {
-   "character_id": "starrail-bcb225e9c4",
-   "name": {
-    "ko": "엘렌",
-    "en": null,
-    "ja": null
-   },
-   "game_id": "starrail",
-   "delta_24h": 130,
-   "delta_7d": 1053,
-   "growth_metric": 1053,
-   "growth_window": "7d",
-   "absolute_views": 24716,
-   "hold": false,
-   "last_updated": "2026-12-31T02:03:22+09:00",
-   "rank": 3
   },
   {
    "character_id": "starrail-5d50328471",
@@ -79,13 +62,30 @@
     "ja": null
    },
    "game_id": "starrail",
-   "delta_24h": 116,
-   "delta_7d": 1021,
-   "growth_metric": 1021,
+   "delta_24h": 81,
+   "delta_7d": 920,
+   "growth_metric": 920,
    "growth_window": "7d",
-   "absolute_views": 12763,
+   "absolute_views": 12775,
    "hold": false,
-   "last_updated": "2026-12-31T02:03:22+09:00",
+   "last_updated": "2026-12-31T08:40:19+09:00",
+   "rank": 3
+  },
+  {
+   "character_id": "starrail-bcb225e9c4",
+   "name": {
+    "ko": "엘렌",
+    "en": null,
+    "ja": null
+   },
+   "game_id": "starrail",
+   "delta_24h": 78,
+   "delta_7d": 890,
+   "growth_metric": 890,
+   "growth_window": "7d",
+   "absolute_views": 24728,
+   "hold": false,
+   "last_updated": "2026-12-31T08:40:19+09:00",
    "rank": 4
   },
   {
@@ -97,12 +97,12 @@
    },
    "game_id": "nikke",
    "delta_24h": 0,
-   "delta_7d": 732,
-   "growth_metric": 732,
+   "delta_7d": 688,
+   "growth_metric": 688,
    "growth_window": "7d",
    "absolute_views": 13557,
    "hold": false,
-   "last_updated": "2026-12-31T02:03:22+09:00",
+   "last_updated": "2026-12-31T08:40:19+09:00",
    "rank": 5
   },
   {
@@ -114,12 +114,12 @@
    },
    "game_id": "endfield",
    "delta_24h": 0,
-   "delta_7d": 441,
-   "growth_metric": 441,
+   "delta_7d": 401,
+   "growth_metric": 401,
    "growth_window": "7d",
    "absolute_views": 37704,
    "hold": false,
-   "last_updated": "2026-12-31T02:03:22+09:00",
+   "last_updated": "2026-12-31T08:40:19+09:00",
    "rank": 6
   },
   {
@@ -131,12 +131,12 @@
    },
    "game_id": "nikke",
    "delta_24h": 0,
-   "delta_7d": 90,
-   "growth_metric": 90,
+   "delta_7d": 73,
+   "growth_metric": 73,
    "growth_window": "7d",
    "absolute_views": 22862,
    "hold": false,
-   "last_updated": "2026-12-31T02:03:22+09:00",
+   "last_updated": "2026-12-31T08:40:19+09:00",
    "rank": 7
   },
   {
@@ -152,7 +152,7 @@
    "growth_window": "7d",
    "absolute_views": 15734,
    "hold": false,
-   "last_updated": "2026-12-31T02:03:22+09:00",
+   "last_updated": "2026-12-31T08:40:19+09:00",
    "rank": 8
   },
   {
@@ -168,7 +168,7 @@
    "growth_window": "7d",
    "absolute_views": 16914,
    "hold": false,
-   "last_updated": "2026-12-31T02:03:22+09:00",
+   "last_updated": "2026-12-31T08:40:19+09:00",
    "rank": 9
   }
  ]
