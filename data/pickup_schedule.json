@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-30T08:42:24+09:00",
+ "generated_at": "2026-12-30T15:36:39+09:00",
  "month": "2026-12",
  "rule": "공식 공지만 · 시작/종료/출처 필수 · 신규 중심, 복각은 따로 표시",
  "items": [
@@ -31,7 +31,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8560498",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "genshin",
@@ -59,7 +59,7 @@
     "y": 50.0
    },
    "portrait_zoom": 1.0,
-   "start": "2026-12-14 12:00:00",
+   "start": "2026-12-14 05:00:00",
    "end": "2027-01-05 17:59:00",
    "tz": "UTC+8",
    "is_new": true,
@@ -70,7 +70,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47788145",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "genshin",
@@ -98,7 +98,7 @@
     "y": 50.0
    },
    "portrait_zoom": 1.0,
-   "start": "2026-12-14 12:00:00",
+   "start": "2026-12-14 05:00:00",
    "end": "2027-01-05 17:59:00",
    "tz": "UTC+8",
    "is_new": true,
@@ -109,7 +109,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47788145",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "starrail",
@@ -138,7 +138,7 @@
    "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/a1c7ff0ea84400e6f8bf64a21e99a8aa_5914904343105920875.jpg",
    "portrait_focus": null,
    "portrait_zoom": null,
-   "start": "2026-12-22 14:00:00",
+   "start": "2026-12-22 01:00:00",
    "end": "2027-01-13 11:59:00",
    "tz": "UTC+8",
    "is_new": true,
@@ -149,7 +149,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47904098",
    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "starrail",
@@ -167,7 +167,7 @@
    "portrait_url": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
    "portrait_focus": null,
    "portrait_zoom": null,
-   "start": "2026-12-22 14:00:00",
+   "start": "2026-12-22 01:00:00",
    "end": "2027-01-13 11:59:00",
    "tz": "UTC+8",
    "is_new": true,
@@ -178,7 +178,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47904098",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "trickcal",
@@ -207,7 +207,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "trickcal",
@@ -236,7 +236,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8638594",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   }
  ],
  "reruns": [
@@ -271,7 +271,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "zzz",
@@ -302,7 +302,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47607045",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "nte",
@@ -337,7 +337,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "nte",
@@ -370,7 +370,39 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8608972",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
+  },
+  {
+   "game_id": "zzz",
+   "game_name": "젠레스 존 제로",
+   "title": "3.4 버전 기간 한정 채널(하반기)",
+   "characters": [
+    "카프카",
+    "앨리스"
+   ],
+   "new_characters": [
+    "카프카"
+   ],
+   "rerun_characters": [
+    "앨리스"
+   ],
+   "featured_character": "카프카",
+   "featured_character_id": "zzz-0bd5d71ad0",
+   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/8cc6a7a7a06c581ce5f24cc147d4b6e1_1321115356272761378.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2027-01-01 13:00:00",
+   "end": "2027-01-21 15:59:00",
+   "tz": "KST",
+   "is_new": false,
+   "is_rerun": true,
+   "type": "복각",
+   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/1eb594ed513e85ce58b135eb83fd49dd_3037125135268583375.jpg",
+   "source": "HoYoLAB 공식 공지",
+   "source_label": "HoYoLAB 공식 공지",
+   "source_url": "https://www.hoyolab.com/article/47989076",
+   "api_source": null,
+   "last_updated": "2026-12-30T15:36:39+09:00"
   }
  ],
  "all": [
@@ -405,7 +437,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "zzz",
@@ -436,7 +468,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47607045",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "nte",
@@ -471,7 +503,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "trickcal",
@@ -500,7 +532,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8560498",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "genshin",
@@ -528,7 +560,7 @@
     "y": 50.0
    },
    "portrait_zoom": 1.0,
-   "start": "2026-12-14 12:00:00",
+   "start": "2026-12-14 05:00:00",
    "end": "2027-01-05 17:59:00",
    "tz": "UTC+8",
    "is_new": true,
@@ -539,7 +571,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47788145",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "genshin",
@@ -567,7 +599,7 @@
     "y": 50.0
    },
    "portrait_zoom": 1.0,
-   "start": "2026-12-14 12:00:00",
+   "start": "2026-12-14 05:00:00",
    "end": "2027-01-05 17:59:00",
    "tz": "UTC+8",
    "is_new": true,
@@ -578,7 +610,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47788145",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "starrail",
@@ -607,7 +639,7 @@
    "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/a1c7ff0ea84400e6f8bf64a21e99a8aa_5914904343105920875.jpg",
    "portrait_focus": null,
    "portrait_zoom": null,
-   "start": "2026-12-22 14:00:00",
+   "start": "2026-12-22 01:00:00",
    "end": "2027-01-13 11:59:00",
    "tz": "UTC+8",
    "is_new": true,
@@ -618,7 +650,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47904098",
    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "starrail",
@@ -636,7 +668,7 @@
    "portrait_url": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
    "portrait_focus": null,
    "portrait_zoom": null,
-   "start": "2026-12-22 14:00:00",
+   "start": "2026-12-22 01:00:00",
    "end": "2027-01-13 11:59:00",
    "tz": "UTC+8",
    "is_new": true,
@@ -647,7 +679,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47904098",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "nte",
@@ -680,7 +712,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8608972",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "trickcal",
@@ -709,7 +741,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
   },
   {
    "game_id": "trickcal",
@@ -738,7 +770,39 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8638594",
    "api_source": null,
-   "last_updated": "2026-12-30T08:42:24+09:00"
+   "last_updated": "2026-12-30T15:36:39+09:00"
+  },
+  {
+   "game_id": "zzz",
+   "game_name": "젠레스 존 제로",
+   "title": "3.4 버전 기간 한정 채널(하반기)",
+   "characters": [
+    "카프카",
+    "앨리스"
+   ],
+   "new_characters": [
+    "카프카"
+   ],
+   "rerun_characters": [
+    "앨리스"
+   ],
+   "featured_character": "카프카",
+   "featured_character_id": "zzz-0bd5d71ad0",
+   "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/8cc6a7a7a06c581ce5f24cc147d4b6e1_1321115356272761378.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "start": "2027-01-01 13:00:00",
+   "end": "2027-01-21 15:59:00",
+   "tz": "KST",
+   "is_new": false,
+   "is_rerun": true,
+   "type": "복각",
+   "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/1eb594ed513e85ce58b135eb83fd49dd_3037125135268583375.jpg",
+   "source": "HoYoLAB 공식 공지",
+   "source_label": "HoYoLAB 공식 공지",
+   "source_url": "https://www.hoyolab.com/article/47989076",
+   "api_source": null,
+   "last_updated": "2026-12-30T15:36:39+09:00"
   }
  ]
 }

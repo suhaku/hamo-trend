@@ -36,7 +36,7 @@
      "peak_lift": 1.349,
      "peak_trends": 51.0,
      "recorded_delta_24h": 82.0,
-     "recorded_delta_7d": 1193.0,
+     "recorded_delta_7d": 1132.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 2
@@ -55,7 +55,7 @@
      "peak_lift": 0.651,
      "peak_trends": null,
      "recorded_delta_24h": 70.0,
-     "recorded_delta_7d": 1263.0,
+     "recorded_delta_7d": 1188.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 3
@@ -730,6 +730,14 @@
    "pickup_rerun_history": [
     {
      "character_id": null,
+     "start": "2027-01-01 13:00:00",
+     "end": "2027-01-21 15:59:00",
+     "is_rerun": true,
+     "source_url": "https://www.hoyolab.com/article/47989076",
+     "title": "3.4 버전 기간 한정 채널(하반기)"
+    },
+    {
+     "character_id": null,
      "start": "2026-11-30 13:10:06",
      "end": "2027-01-12 15:59:00",
      "is_rerun": false,
@@ -789,7 +797,7 @@
      "peak_lift": 28.03,
      "peak_trends": null,
      "recorded_delta_24h": 0.0,
-     "recorded_delta_7d": 443775.0,
+     "recorded_delta_7d": 372122.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 2
@@ -851,7 +859,7 @@
      "peak_lift": 2.949,
      "peak_trends": 0.0,
      "recorded_delta_24h": 0.0,
-     "recorded_delta_7d": 98.0,
+     "recorded_delta_7d": 97.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 2
@@ -870,7 +878,7 @@
      "peak_lift": 1.715,
      "peak_trends": 4.0,
      "recorded_delta_24h": 0.0,
-     "recorded_delta_7d": 782.0,
+     "recorded_delta_7d": 757.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 3
@@ -1160,7 +1168,7 @@
      "peak_lift": 21.052,
      "peak_trends": 41.857142857142854,
      "recorded_delta_24h": 473.0,
-     "recorded_delta_7d": 5654.0,
+     "recorded_delta_7d": 5534.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 1
@@ -1349,7 +1357,7 @@
     "peak_lift": 21.052,
     "peak_trends": 41.857142857142854,
     "recorded_delta_24h": 473.0,
-    "recorded_delta_7d": 5654.0,
+    "recorded_delta_7d": 5534.0,
     "recorded_delta_30d": null,
     "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
     "alltime_rank": 1
@@ -1467,7 +1475,7 @@
      "peak_lift": 9.372,
      "peak_trends": 26.571428571428573,
      "recorded_delta_24h": 0.0,
-     "recorded_delta_7d": 484.0,
+     "recorded_delta_7d": 471.0,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
      "alltime_rank": 3

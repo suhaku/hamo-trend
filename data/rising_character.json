@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-30T08:42:24+09:00",
+ "generated_at": "2026-12-30T15:36:39+09:00",
  "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
  "top": {
   "character_id": "wuwa-547a465836",
@@ -11,12 +11,12 @@
   },
   "game_id": "wuwa",
   "delta_24h": 0,
-  "delta_7d": 443775,
-  "growth_metric": 443775,
+  "delta_7d": 372122,
+  "growth_metric": 372122,
   "growth_window": "7d",
   "absolute_views": 659887,
   "hold": false,
-  "last_updated": "2026-12-30T08:42:24+09:00",
+  "last_updated": "2026-12-30T15:36:39+09:00",
   "rank": 1
  },
  "ranking": [
@@ -29,12 +29,12 @@
    },
    "game_id": "wuwa",
    "delta_24h": 0,
-   "delta_7d": 443775,
-   "growth_metric": 443775,
+   "delta_7d": 372122,
+   "growth_metric": 372122,
    "growth_window": "7d",
    "absolute_views": 659887,
    "hold": false,
-   "last_updated": "2026-12-30T08:42:24+09:00",
+   "last_updated": "2026-12-30T15:36:39+09:00",
    "rank": 1
   },
   {
@@ -46,12 +46,12 @@
    },
    "game_id": "nte",
    "delta_24h": 473,
-   "delta_7d": 5654,
-   "growth_metric": 5654,
+   "delta_7d": 5534,
+   "growth_metric": 5534,
    "growth_window": "7d",
    "absolute_views": 38017,
    "hold": false,
-   "last_updated": "2026-12-30T08:42:24+09:00",
+   "last_updated": "2026-12-30T15:36:39+09:00",
    "rank": 2
   },
   {
@@ -63,12 +63,12 @@
    },
    "game_id": "starrail",
    "delta_24h": 70,
-   "delta_7d": 1263,
-   "growth_metric": 1263,
+   "delta_7d": 1188,
+   "growth_metric": 1188,
    "growth_window": "7d",
    "absolute_views": 12717,
    "hold": false,
-   "last_updated": "2026-12-30T08:42:24+09:00",
+   "last_updated": "2026-12-30T15:36:39+09:00",
    "rank": 3
   },
   {
@@ -80,12 +80,12 @@
    },
    "game_id": "starrail",
    "delta_24h": 82,
-   "delta_7d": 1193,
-   "growth_metric": 1193,
+   "delta_7d": 1132,
+   "growth_metric": 1132,
    "growth_window": "7d",
    "absolute_views": 24668,
    "hold": false,
-   "last_updated": "2026-12-30T08:42:24+09:00",
+   "last_updated": "2026-12-30T15:36:39+09:00",
    "rank": 4
   },
   {
@@ -97,12 +97,12 @@
    },
    "game_id": "nikke",
    "delta_24h": 0,
-   "delta_7d": 782,
-   "growth_metric": 782,
+   "delta_7d": 757,
+   "growth_metric": 757,
    "growth_window": "7d",
    "absolute_views": 13557,
    "hold": false,
-   "last_updated": "2026-12-30T08:42:24+09:00",
+   "last_updated": "2026-12-30T15:36:39+09:00",
    "rank": 5
   },
   {
@@ -114,12 +114,12 @@
    },
    "game_id": "endfield",
    "delta_24h": 0,
-   "delta_7d": 484,
-   "growth_metric": 484,
+   "delta_7d": 471,
+   "growth_metric": 471,
    "growth_window": "7d",
    "absolute_views": 37704,
    "hold": false,
-   "last_updated": "2026-12-30T08:42:24+09:00",
+   "last_updated": "2026-12-30T15:36:39+09:00",
    "rank": 6
   },
   {
@@ -131,12 +131,12 @@
    },
    "game_id": "nikke",
    "delta_24h": 0,
-   "delta_7d": 98,
-   "growth_metric": 98,
+   "delta_7d": 97,
+   "growth_metric": 97,
    "growth_window": "7d",
    "absolute_views": 22862,
    "hold": false,
-   "last_updated": "2026-12-30T08:42:24+09:00",
+   "last_updated": "2026-12-30T15:36:39+09:00",
    "rank": 7
   },
   {
@@ -152,7 +152,7 @@
    "growth_window": "7d",
    "absolute_views": 15734,
    "hold": false,
-   "last_updated": "2026-12-30T08:42:24+09:00",
+   "last_updated": "2026-12-30T15:36:39+09:00",
    "rank": 8
   },
   {
@@ -168,7 +168,7 @@
    "growth_window": "7d",
    "absolute_views": 16914,
    "hold": false,
-   "last_updated": "2026-12-30T08:42:24+09:00",
+   "last_updated": "2026-12-30T15:36:39+09:00",
    "rank": 9
   }
  ]
