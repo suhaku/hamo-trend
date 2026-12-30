@@ -52,7 +52,7 @@
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg"
    },
    "pickup": {
-    "start": "2026-12-14 05:00:00",
+    "start": "2026-12-14 12:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -115,7 +115,7 @@
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg"
    },
    "pickup": {
-    "start": "2026-12-14 05:00:00",
+    "start": "2026-12-14 12:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -213,7 +213,7 @@
     "url": "https://www.youtube.com/watch?v=AToSQwNKeuQ",
     "thumb": "https://i.ytimg.com/vi/AToSQwNKeuQ/hqdefault.jpg",
     "published": "2026-12-28T13:00:01+09:00",
-    "views": 114697,
+    "views": 122165,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmry1hfaRHI_iTfxUMhC8mA"
    },
@@ -530,7 +530,7 @@
     "url": "https://www.youtube.com/watch?v=AaElGTa9j2c",
     "thumb": "https://i.ytimg.com/vi/AaElGTa9j2c/hqdefault.jpg",
     "published": "2026-12-20T12:00:39+09:00",
-    "views": 38017,
+    "views": 38238,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0042GfGERAl0AzXR0j8TPA"
    }
@@ -713,7 +713,7 @@
     "url": "https://www.youtube.com/shorts/rE0sntJ15Tw",
     "thumb": "https://i.ytimg.com/vi/rE0sntJ15Tw/hqdefault.jpg",
     "published": "2026-12-16T12:00:00+09:00",
-    "views": 24668,
+    "views": 24716,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
    },
@@ -760,7 +760,7 @@
     "url": "https://www.youtube.com/shorts/UIMRgRR0Uls",
     "thumb": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
     "published": "2026-12-17T12:00:11+09:00",
-    "views": 12717,
+    "views": 12763,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
    },
@@ -829,7 +829,7 @@
     "ja": []
    },
    "reveal_date": "2026-12-22",
-   "status": "pickup_live",
+   "status": "ended",
    "illustration_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
    "source_urls": [
     "https://game.naver.com/lounge/trickcal/board/detail/8613173"
@@ -915,7 +915,7 @@
     "ja": []
    },
    "reveal_date": "2026-12-29",
-   "status": "revealed",
+   "status": "pickup_live",
    "illustration_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjlfNTkg/MDAxNzk4NTI4MzY2Njg1.bPGZ8QAdq75hA8rESQFISVf9ZlqO3JYSvouUebGy_Dog.PMt5mKT4_hEzSrdhoVo9jjT-tnXgefzcinE8Ux1LSyAg.GIF/7.gif",
    "source_urls": [
     "https://game.naver.com/lounge/trickcal/board/detail/8638594"
@@ -934,8 +934,44 @@
     "is_rerun": false,
     "is_new": true
    }
+  },
+  {
+   "id": "nikke-a4792a2f5f",
+   "game_id": "nikke",
+   "name": {
+    "ko": "도로시 : 갓데스",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "도로시 : 갓데스"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2026-12-30",
+   "status": "revealed",
+   "illustration_url": "https://i.ytimg.com/vi/IwIT-bugmVE/hqdefault.jpg",
+   "source_urls": [
+    "https://www.youtube.com/shorts/IwIT-bugmVE",
+    "https://www.youtube.com/watch?v=GM4HaJFobUo"
+   ],
+   "is_new": true,
+   "active": true,
+   "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
+   "pv_cache": {
+    "id": "IwIT-bugmVE",
+    "title": "NIKKE 모션 VIEW - 도로시 : 갓데스(Dorothy: Goddess) | 승리의 여신: 니케",
+    "url": "https://www.youtube.com/shorts/IwIT-bugmVE",
+    "thumb": "https://i.ytimg.com/vi/IwIT-bugmVE/hqdefault.jpg",
+    "published": "2026-12-30T17:00:44+09:00",
+    "views": 29338,
+    "channel_region": "Global",
+    "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw"
+   }
   }
  ],
- "last_updated": "2026-12-30T15:36:39+09:00",
+ "last_updated": "2026-12-31T02:03:22+09:00",
  "purged_this_run": []
 }

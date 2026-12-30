@@ -1,9 +1,55 @@
 {
  "status": "ok",
  "month": "2026-12",
- "generated_at": "2026-12-30T15:36:39+09:00",
+ "generated_at": "2026-12-31T02:03:22+09:00",
  "rule": "이번 달 공식 공개된 신규 캐릭터만 (복각·기존 캐릭터 제외)",
  "items": [
+  {
+   "id": "nikke-a4792a2f5f",
+   "game_id": "nikke",
+   "game_name": "승리의 여신: 니케",
+   "name": {
+    "ko": "도로시 : 갓데스",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "도로시 : 갓데스"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2026-12-30",
+   "reveal_note": null,
+   "month_reason": "이달 공개",
+   "release_date": null,
+   "release_note": null,
+   "status": "revealed",
+   "illustration_url": "https://i.ytimg.com/vi/IwIT-bugmVE/hqdefault.jpg",
+   "portrait_url": "https://i.ytimg.com/vi/IwIT-bugmVE/hqdefault.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "source_urls": [
+    "https://www.youtube.com/shorts/IwIT-bugmVE",
+    "https://www.youtube.com/watch?v=GM4HaJFobUo"
+   ],
+   "source_url": "https://www.youtube.com/shorts/IwIT-bugmVE",
+   "source_label": null,
+   "pickup": null,
+   "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
+   "is_new": true,
+   "last_updated": "2026-12-31T02:03:22+09:00",
+   "related_posts": [
+    {
+     "title": "니케 도로시 : 갓데스 1월 1일 0시 픽업 시작 | 방송 쿠폰 5종, 고급 모집 티켓 10장",
+     "url": "https://news84034.tistory.com/124",
+     "published": "Tue, 29 Dec 2026 15:18:32 +0900"
+    }
+   ],
+   "x_top_post_url": null,
+   "x_status": "데이터 없음"
+  },
   {
    "id": "trickcal-634b17fff5",
    "game_id": "trickcal",
@@ -25,7 +71,7 @@
    "month_reason": "이달 공개",
    "release_date": null,
    "release_note": null,
-   "status": "revealed",
+   "status": "pickup_live",
    "illustration_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjlfNTkg/MDAxNzk4NTI4MzY2Njg1.bPGZ8QAdq75hA8rESQFISVf9ZlqO3JYSvouUebGy_Dog.PMt5mKT4_hEzSrdhoVo9jjT-tnXgefzcinE8Ux1LSyAg.GIF/7.gif",
    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjlfNTkg/MDAxNzk4NTI4MzY2Njg1.bPGZ8QAdq75hA8rESQFISVf9ZlqO3JYSvouUebGy_Dog.PMt5mKT4_hEzSrdhoVo9jjT-tnXgefzcinE8Ux1LSyAg.GIF/7.gif",
    "portrait_focus": null,
@@ -48,7 +94,7 @@
    },
    "verification": "auto_official_reveal: 공식 픽업 공지 신규 표기",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -87,7 +133,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [
     {
      "title": "원신 7.3 틀린 그림 찾기 12월 28일 새벽 마감 | 원석 420개, 지맥 제압전 450개도 같이",
@@ -132,7 +178,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [
     {
      "title": "원신 7.3 틀린 그림 찾기 12월 28일 새벽 마감 | 원석 420개, 지맥 제압전 450개도 같이",
@@ -164,7 +210,7 @@
    "month_reason": "이달 공개",
    "release_date": null,
    "release_note": null,
-   "status": "pickup_live",
+   "status": "ended",
    "illustration_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
    "portrait_focus": null,
@@ -187,7 +233,7 @@
    },
    "verification": "auto_official_reveal: 공식 픽업 공지 신규 표기",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -228,7 +274,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -278,7 +324,7 @@
    },
    "verification": "auto_official_reveal: HoYoLAB 공식 캐릭터 소개, 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -328,7 +374,7 @@
    },
    "verification": "auto_official_reveal: HoYoLAB 공식 캐릭터 소개",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -367,7 +413,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -406,7 +452,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -446,7 +492,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [
     {
      "title": "엔드필드 내일 12월 27일 새 퍼즐 공간 오픈 | 오로베릴 600개, 미미노 마지막 과제도 같이",
@@ -491,7 +537,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -540,7 +586,7 @@
    },
    "verification": "auto_official_reveal: 공식 픽업 공지 신규 표기",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
@@ -584,7 +630,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [
     {
      "title": "이환 활력제 충전 진행 중 | 1월 11일까지 소모 효율 2배, 니샤 픽업은 1월 13일 오전 6시 59분까지",
@@ -630,7 +676,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [],
    "x_top_post_url": "https://x.com/NIKKE_kr/status/2126481209312330013",
    "x_status": "연동(일 1회)"
@@ -670,7 +716,7 @@
    "pickup": null,
    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [],
    "x_top_post_url": "https://x.com/NIKKE_kr/status/2126964381984653349",
    "x_status": "연동(일 1회)"
@@ -717,7 +763,7 @@
    "source_url": "https://www.hoyolab.com/article/47351623",
    "source_label": null,
    "pickup": {
-    "start": "2026-12-14 05:00:00",
+    "start": "2026-12-14 12:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -729,7 +775,7 @@
    },
    "verification": "manual_verified_official_source",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [
     {
      "title": "원신 7.3 틀린 그림 찾기 12월 28일 새벽 마감 | 원석 420개, 지맥 제압전 450개도 같이",
@@ -783,7 +829,7 @@
    "source_url": "https://www.hoyolab.com/article/47339559",
    "source_label": null,
    "pickup": {
-    "start": "2026-12-14 05:00:00",
+    "start": "2026-12-14 12:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -795,7 +841,7 @@
    },
    "verification": "manual_verified_official_source",
    "is_new": true,
-   "last_updated": "2026-12-30T15:36:39+09:00",
+   "last_updated": "2026-12-31T02:03:22+09:00",
    "related_posts": [
     {
      "title": "원신 7.3 틀린 그림 찾기 12월 28일 새벽 마감 | 원석 420개, 지맥 제압전 450개도 같이",
@@ -807,5 +853,5 @@
    "x_status": "데이터 없음"
   }
  ],
- "count": 17
+ "count": 18
 }

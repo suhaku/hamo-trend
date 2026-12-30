@@ -10,14 +10,14 @@
  "is_rerun": false,
  "reveal_date": "2026-12-02",
  "first_seen_at": "2026-12-02T20:33:53+09:00",
- "last_seen_at": "2026-12-30T15:40:15+09:00",
- "alltime_rank": 3,
+ "last_seen_at": "2026-12-31T02:07:27+09:00",
+ "alltime_rank": 4,
  "peak_pv_views": 21658.0,
  "peak_lift": 1.715,
  "peak_trends": 4.0,
  "recorded_deltas": {
   "d24h": 0.0,
-  "d7d": 757.0,
+  "d7d": 732.0,
   "d30d": null
  },
  "pv_growth_series": [
@@ -580,6 +580,11 @@
    "at": "2026-12-30T15:40:15+09:00",
    "video_id": "symQWTZc-g0",
    "views": 13557.0
+  },
+  {
+   "at": "2026-12-31T02:07:27+09:00",
+   "video_id": "symQWTZc-g0",
+   "views": 13557.0
   }
  ],
  "pv_series_by_video": [
@@ -1040,6 +1045,10 @@
     {
      "at": "2026-12-30T15:40:15+09:00",
      "views": 13557.0
+    },
+    {
+     "at": "2026-12-31T02:07:27+09:00",
+     "views": 13557.0
     }
    ]
   }
@@ -1075,6 +1084,16 @@
    "alltime_rank": 1
   },
   {
+   "character_id": "nikke-a4792a2f5f",
+   "name": {
+    "ko": "도로시 : 갓데스",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": 29338.0,
+   "alltime_rank": 2
+  },
+  {
    "character_id": "nikke-e4a4529585",
    "name": {
     "ko": "브래디 : 산타 슈톨렌",
@@ -1082,7 +1101,7 @@
     "ja": null
    },
    "peak_pv_views": 22862.0,
-   "alltime_rank": 2
+   "alltime_rank": 3
   },
   {
    "character_id": "nikke-5bca381411",
@@ -1092,7 +1111,7 @@
     "ja": null
    },
    "peak_pv_views": 21658.0,
-   "alltime_rank": 3
+   "alltime_rank": 4
   }
  ],
  "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
@@ -1105,10 +1124,10 @@
   "hold": false,
   "hold_reason": null,
   "absolute_views": 13557,
-  "lift_vs_game_baseline": null,
-  "growth_rate_7d": 757,
+  "lift_vs_game_baseline": 0.202,
+  "growth_rate_7d": 732,
   "related_posts": [],
-  "last_updated": "2026-12-30T15:40:15+09:00",
+  "last_updated": "2026-12-31T02:07:27+09:00",
   "note": "current score does not include all-time records"
  }
 }
