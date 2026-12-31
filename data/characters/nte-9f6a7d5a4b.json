@@ -10,14 +10,14 @@
  "is_rerun": false,
  "reveal_date": "2026-12-08",
  "first_seen_at": "2026-12-08T13:28:26+09:00",
- "last_seen_at": "2026-12-31T08:44:19+09:00",
+ "last_seen_at": "2026-12-31T15:34:18+09:00",
  "alltime_rank": 1,
  "peak_pv_views": 58094.0,
  "peak_lift": 21.052,
  "peak_trends": 41.857142857142854,
  "recorded_deltas": {
-  "d24h": 403.0,
-  "d7d": 4068.0,
+  "d24h": 298.0,
+  "d7d": 3932.0,
   "d30d": null
  },
  "pv_growth_series": [
@@ -360,6 +360,11 @@
    "at": "2026-12-31T08:44:19+09:00",
    "video_id": "AaElGTa9j2c",
    "views": 38315.0
+  },
+  {
+   "at": "2026-12-31T15:34:18+09:00",
+   "video_id": "AaElGTa9j2c",
+   "views": 38315.0
   }
  ],
  "pv_series_by_video": [
@@ -650,6 +655,10 @@
     {
      "at": "2026-12-31T08:44:19+09:00",
      "views": 38315.0
+    },
+    {
+     "at": "2026-12-31T15:34:18+09:00",
+     "views": 38315.0
     }
    ]
   }
@@ -783,10 +792,16 @@
   "hold": false,
   "hold_reason": null,
   "absolute_views": 38315,
-  "lift_vs_game_baseline": 12.595,
-  "growth_rate_7d": 4068,
-  "related_posts": [],
-  "last_updated": "2026-12-31T08:44:19+09:00",
+  "lift_vs_game_baseline": null,
+  "growth_rate_7d": 3932,
+  "related_posts": [
+   {
+    "title": "이환 활력제 충전 진행 중 | 1월 11일까지 소모 효율 2배, 니샤 픽업은 1월 13일 오전 6시 59분까지",
+    "url": "https://news84034.tistory.com/126",
+    "published": "Tue, 29 Dec 2026 15:22:47 +0900"
+   }
+  ],
+  "last_updated": "2026-12-31T15:34:18+09:00",
   "note": "current score does not include all-time records"
  }
 }

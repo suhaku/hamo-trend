@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2026-12-31T08:44:19+09:00",
+ "generated_at": "2026-12-31T15:34:18+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -24,7 +24,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 659887,
-    "youtube_pv_lift": 22.336,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -38,8 +38,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 659887,
-   "growth_rate_7d": 221315,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "growth_rate_7d": 186438,
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -58,7 +58,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 22.336,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "GRsT64gha6s",
    "related_posts": [],
    "x": {
@@ -80,7 +80,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 38315,
-    "youtube_pv_lift": 12.595,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -94,8 +94,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 38315,
-   "growth_rate_7d": 4068,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "growth_rate_7d": 3932,
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 78.76,
    "coverage": 0.5,
    "provisional": true,
@@ -114,9 +114,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 12.595,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "AaElGTa9j2c",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "이환 활력제 충전 진행 중 | 1월 11일까지 소모 효율 2배, 니샤 픽업은 1월 13일 오전 6시 59분까지",
+     "url": "https://news84034.tistory.com/126",
+     "published": "Tue, 29 Dec 2026 15:22:47 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -136,7 +142,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 37704,
-    "youtube_pv_lift": 1.994,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -150,8 +156,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 37704,
-   "growth_rate_7d": 401,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "growth_rate_7d": 388,
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 78.64,
    "coverage": 0.5,
    "provisional": true,
@@ -170,9 +176,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.994,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "nMOGop8uZVM",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "엔드필드 내일 12월 27일 새 퍼즐 공간 오픈 | 오로베릴 600개, 미미노 마지막 과제도 같이",
+     "url": "https://news84034.tistory.com/123",
+     "published": "Sat, 26 Dec 2026 18:09:35 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -191,7 +203,7 @@
    "score": 75.49,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 24728,
+    "youtube_pv_views": 24732,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -205,9 +217,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 24728,
-   "growth_rate_7d": 890,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "absolute_views": 24732,
+   "growth_rate_7d": 867,
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 75.49,
    "coverage": 0.5,
    "provisional": true,
@@ -248,7 +260,7 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 22862,
-    "youtube_pv_lift": 0.319,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -267,8 +279,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 22862,
-   "growth_rate_7d": 73,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "growth_rate_7d": 62,
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 74.33,
    "coverage": 0.6667,
    "provisional": false,
@@ -290,7 +302,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.319,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "wQQ5kS5sJik",
    "related_posts": [],
    "x": {
@@ -316,7 +328,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 16914,
-    "youtube_pv_lift": 0.514,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -331,7 +343,7 @@
    },
    "absolute_views": 16914,
    "growth_rate_7d": 0,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 72.66,
    "coverage": 0.5,
    "provisional": true,
@@ -350,7 +362,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.514,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "WQ5557TmCZk",
    "related_posts": [],
    "x": {
@@ -371,7 +383,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 15734,
-    "youtube_pv_lift": 0.478,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -386,7 +398,7 @@
    },
    "absolute_views": 15734,
    "growth_rate_7d": 0,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 72.12,
    "coverage": 0.5,
    "provisional": true,
@@ -405,7 +417,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.478,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "HLoQ07-SQ_s",
    "related_posts": [],
    "x": {
@@ -427,7 +439,7 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 13557,
-    "youtube_pv_lift": 0.189,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -446,8 +458,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 13557,
-   "growth_rate_7d": 688,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "growth_rate_7d": 663,
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 71.44,
    "coverage": 0.6667,
    "provisional": false,
@@ -469,7 +481,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.189,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "symQWTZc-g0",
    "related_posts": [],
    "x": {
@@ -492,10 +504,10 @@
    "hold": false,
    "hold_reason": null,
    "rank": 9,
-   "score": 70.56,
+   "score": 70.57,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 12775,
+    "youtube_pv_views": 12779,
     "youtube_pv_lift": 0.517,
     "google_trends": null,
     "google_trends_lift": null,
@@ -509,10 +521,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 12775,
-   "growth_rate_7d": 920,
-   "last_updated": "2026-12-31T08:44:19+09:00",
-   "score_raw": 70.56,
+   "absolute_views": 12779,
+   "growth_rate_7d": 894,
+   "last_updated": "2026-12-31T15:34:18+09:00",
+   "score_raw": 70.57,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -522,7 +534,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 70.56
+    "youtube_pv": 70.57
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -569,7 +581,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -619,7 +631,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -669,7 +681,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -719,7 +731,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -769,7 +781,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -819,7 +831,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -869,7 +881,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -919,7 +931,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -954,7 +966,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 34464,
-    "youtube_pv_lift": 0.481,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -969,7 +981,7 @@
    },
    "absolute_views": 34464,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 77.97,
    "coverage": 0.5,
    "provisional": false,
@@ -988,9 +1000,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.481,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "IwIT-bugmVE",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "니케 도로시 : 갓데스 1월 1일 0시 픽업 시작 | 방송 쿠폰 5종, 고급 모집 티켓 10장",
+     "url": "https://news84034.tistory.com/124",
+     "published": "Tue, 29 Dec 2026 15:18:32 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -1011,7 +1029,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 15734,
-    "youtube_pv_lift": 0.478,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1026,7 +1044,7 @@
    },
    "absolute_views": 15734,
    "growth_rate_7d": 0,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 72.12,
    "coverage": 0.5,
    "provisional": true,
@@ -1045,7 +1063,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.478,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "HLoQ07-SQ_s",
    "related_posts": [],
    "x": {
@@ -1066,7 +1084,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 16914,
-    "youtube_pv_lift": 0.514,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1081,7 +1099,7 @@
    },
    "absolute_views": 16914,
    "growth_rate_7d": 0,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 72.66,
    "coverage": 0.5,
    "provisional": true,
@@ -1100,7 +1118,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.514,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "WQ5557TmCZk",
    "related_posts": [],
    "x": {
@@ -1122,7 +1140,7 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 22862,
-    "youtube_pv_lift": 0.319,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -1141,8 +1159,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 22862,
-   "growth_rate_7d": 73,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "growth_rate_7d": 62,
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 74.33,
    "coverage": 0.6667,
    "provisional": false,
@@ -1164,7 +1182,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.319,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "wQQ5kS5sJik",
    "related_posts": [],
    "x": {
@@ -1191,7 +1209,7 @@
    "reliability": 0.6667,
    "signals": {
     "youtube_pv_views": 13557,
-    "youtube_pv_lift": 0.189,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": {
@@ -1210,8 +1228,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 13557,
-   "growth_rate_7d": 688,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "growth_rate_7d": 663,
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 71.44,
    "coverage": 0.6667,
    "provisional": false,
@@ -1233,7 +1251,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.189,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "symQWTZc-g0",
    "related_posts": [],
    "x": {
@@ -1260,7 +1278,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 38315,
-    "youtube_pv_lift": 12.595,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1274,8 +1292,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 38315,
-   "growth_rate_7d": 4068,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "growth_rate_7d": 3932,
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 78.76,
    "coverage": 0.5,
    "provisional": true,
@@ -1294,9 +1312,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 12.595,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "AaElGTa9j2c",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "이환 활력제 충전 진행 중 | 1월 11일까지 소모 효율 2배, 니샤 픽업은 1월 13일 오전 6시 59분까지",
+     "url": "https://news84034.tistory.com/126",
+     "published": "Tue, 29 Dec 2026 15:22:47 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -1331,7 +1355,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1381,7 +1405,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1431,7 +1455,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1481,7 +1505,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1516,7 +1540,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 37704,
-    "youtube_pv_lift": 1.994,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1530,8 +1554,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 37704,
-   "growth_rate_7d": 401,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "growth_rate_7d": 388,
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 78.64,
    "coverage": 0.5,
    "provisional": true,
@@ -1550,9 +1574,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.994,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "nMOGop8uZVM",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "엔드필드 내일 12월 27일 새 퍼즐 공간 오픈 | 오로베릴 600개, 미미노 마지막 과제도 같이",
+     "url": "https://news84034.tistory.com/123",
+     "published": "Sat, 26 Dec 2026 18:09:35 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -1571,7 +1601,7 @@
    "score": 75.49,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 24728,
+    "youtube_pv_views": 24732,
     "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
@@ -1585,9 +1615,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 24728,
-   "growth_rate_7d": 890,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "absolute_views": 24732,
+   "growth_rate_7d": 867,
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 75.49,
    "coverage": 0.5,
    "provisional": true,
@@ -1624,10 +1654,10 @@
    "hold": false,
    "hold_reason": null,
    "rank": 9,
-   "score": 70.56,
+   "score": 70.57,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 12775,
+    "youtube_pv_views": 12779,
     "youtube_pv_lift": 0.517,
     "google_trends": null,
     "google_trends_lift": null,
@@ -1641,10 +1671,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 12775,
-   "growth_rate_7d": 920,
-   "last_updated": "2026-12-31T08:44:19+09:00",
-   "score_raw": 70.56,
+   "absolute_views": 12779,
+   "growth_rate_7d": 894,
+   "last_updated": "2026-12-31T15:34:18+09:00",
+   "score_raw": 70.57,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -1654,7 +1684,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 70.56
+    "youtube_pv": 70.57
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -1684,7 +1714,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 659887,
-    "youtube_pv_lift": 22.336,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1698,8 +1728,8 @@
     "likes_comments": "미연동"
    },
    "absolute_views": 659887,
-   "growth_rate_7d": 221315,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "growth_rate_7d": 186438,
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -1718,7 +1748,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 22.336,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "GRsT64gha6s",
    "related_posts": [],
    "x": {
@@ -1755,7 +1785,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1805,7 +1835,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1855,7 +1885,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1905,7 +1935,7 @@
    },
    "absolute_views": null,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": null,
    "coverage": 0.0,
    "provisional": false,
@@ -1940,7 +1970,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 34464,
-    "youtube_pv_lift": 0.481,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -1955,7 +1985,7 @@
    },
    "absolute_views": 34464,
    "growth_rate_7d": null,
-   "last_updated": "2026-12-31T08:44:19+09:00",
+   "last_updated": "2026-12-31T15:34:18+09:00",
    "score_raw": 77.97,
    "coverage": 0.5,
    "provisional": false,
@@ -1974,9 +2004,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 0.481,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "IwIT-bugmVE",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "니케 도로시 : 갓데스 1월 1일 0시 픽업 시작 | 방송 쿠폰 5종, 고급 모집 티켓 10장",
+     "url": "https://news84034.tistory.com/124",
+     "published": "Tue, 29 Dec 2026 15:18:32 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
