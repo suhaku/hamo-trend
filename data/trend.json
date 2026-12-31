@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T15:34:18+09:00",
+ "generated_at": "2027-01-01T02:19:32+09:00",
  "timezone": "Asia/Seoul",
  "product": "new-character reveals + PV popularity (no game ranking)",
  "sections": [
@@ -11,2582 +11,193 @@
  ],
  "new_characters": {
   "status": "ok",
-  "month": "2026-12",
-  "generated_at": "2026-12-31T15:30:58+09:00",
+  "month": "2027-01",
+  "generated_at": "2027-01-01T02:15:25+09:00",
   "rule": "이번 달 공식 공개된 신규 캐릭터만 (복각·기존 캐릭터 제외)",
   "items": [
    {
-    "id": "nikke-a4792a2f5f",
-    "game_id": "nikke",
-    "game_name": "승리의 여신: 니케",
+    "id": "zzz-0bd5d71ad0",
+    "game_id": "zzz",
+    "game_name": "젠레스 존 제로",
     "name": {
-     "ko": "도로시 : 갓데스",
+     "ko": "카프카",
      "en": null,
      "ja": null
     },
     "aliases": {
      "ko": [
-      "도로시 : 갓데스"
+      "카프카"
      ],
      "en": [],
      "ja": []
     },
-    "reveal_date": "2026-12-30",
+    "reveal_date": "2026-10-24",
     "reveal_note": null,
-    "month_reason": "이달 공개",
+    "month_reason": "이달 픽업",
     "release_date": null,
     "release_note": null,
     "status": "revealed",
-    "illustration_url": "https://i.ytimg.com/vi/IwIT-bugmVE/hqdefault.jpg",
-    "portrait_url": "https://i.ytimg.com/vi/IwIT-bugmVE/hqdefault.jpg",
+    "illustration_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/8cc6a7a7a06c581ce5f24cc147d4b6e1_1321115356272761378.jpg",
+    "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/8cc6a7a7a06c581ce5f24cc147d4b6e1_1321115356272761378.jpg",
     "portrait_focus": null,
     "portrait_zoom": null,
     "source_urls": [
-     "https://www.youtube.com/shorts/IwIT-bugmVE",
-     "https://www.youtube.com/watch?v=GM4HaJFobUo"
+     "https://www.hoyolab.com/article/47185592",
+     "https://www.hoyolab.com/article/47950272",
+     "https://www.hoyolab.com/article/47959591",
+     "https://www.youtube.com/shorts/Iu5RJ3A_xTI",
+     "https://www.youtube.com/watch?v=AToSQwNKeuQ",
+     "https://www.hoyolab.com/article/47969531",
+     "https://www.hoyolab.com/article/47969320"
     ],
-    "source_url": "https://www.youtube.com/shorts/IwIT-bugmVE",
-    "source_label": null,
-    "pickup": null,
-    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [
-     {
-      "title": "니케 도로시 : 갓데스 1월 1일 0시 픽업 시작 | 방송 쿠폰 5종, 고급 모집 티켓 10장",
-      "url": "https://news84034.tistory.com/124",
-      "published": "Tue, 29 Dec 2026 15:18:32 +0900"
-     }
-    ],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "trickcal-634b17fff5",
-    "game_id": "trickcal",
-    "game_name": "트릭컬 리바이브",
-    "name": {
-     "ko": "아르엘",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "아르엘"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-29",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "pickup_live",
-    "illustration_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjlfNTkg/MDAxNzk4NTI4MzY2Njg1.bPGZ8QAdq75hA8rESQFISVf9ZlqO3JYSvouUebGy_Dog.PMt5mKT4_hEzSrdhoVo9jjT-tnXgefzcinE8Ux1LSyAg.GIF/7.gif",
-    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjlfNTkg/MDAxNzk4NTI4MzY2Njg1.bPGZ8QAdq75hA8rESQFISVf9ZlqO3JYSvouUebGy_Dog.PMt5mKT4_hEzSrdhoVo9jjT-tnXgefzcinE8Ux1LSyAg.GIF/7.gif",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://game.naver.com/lounge/trickcal/board/detail/8638594"
-    ],
-    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8638594",
+    "source_url": "https://www.hoyolab.com/article/47185592",
     "source_label": null,
     "pickup": {
-     "start": "2026-12-31",
-     "end": "2027-01-28",
-     "tz": null,
-     "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8638594",
-     "source_label": "네이버 게임 라운지 공식 공지",
+     "start": "2027-01-01 13:00:00",
+     "end": "2027-01-21 15:59:00",
+     "tz": "KST",
+     "source_url": "https://www.hoyolab.com/article/47989076",
+     "source_label": "HoYoLAB 공식 공지",
      "api_source": null,
-     "source": "네이버 게임 라운지 공식 GM 공지",
-     "is_rerun": false,
-     "is_new": true
-    },
-    "verification": "auto_official_reveal: 공식 픽업 공지 신규 표기",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "genshin-a7a4fafac4",
-    "game_id": "genshin",
-    "game_name": "원신",
-    "name": {
-     "ko": "청평",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "청평"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-25",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "revealed",
-    "illustration_url": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/12/25/3d2557674f53a92c93b265c13cab5fd4_8781250777853021444.png",
-    "portrait_url": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/12/25/3d2557674f53a92c93b265c13cab5fd4_8781250777853021444.png",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://wiki.hoyolab.com/pc/genshin/entry/13998"
-    ],
-    "source_url": "https://wiki.hoyolab.com/pc/genshin/entry/13998",
-    "source_label": null,
-    "pickup": null,
-    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "genshin-4357c251bf",
-    "game_id": "genshin",
-    "game_name": "원신",
-    "name": {
-     "ko": "평말",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "평말"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-25",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "revealed",
-    "illustration_url": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/12/25/291f5f449f6f02efcd436457004c14fb_5788840485842429702.png",
-    "portrait_url": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/12/25/291f5f449f6f02efcd436457004c14fb_5788840485842429702.png",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://wiki.hoyolab.com/pc/genshin/entry/13997"
-    ],
-    "source_url": "https://wiki.hoyolab.com/pc/genshin/entry/13997",
-    "source_label": null,
-    "pickup": null,
-    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "trickcal-1dc87b3c3e",
-    "game_id": "trickcal",
-    "game_name": "트릭컬 리바이브",
-    "name": {
-     "ko": "크레페",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "크레페"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-22",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "ended",
-    "illustration_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
-    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://game.naver.com/lounge/trickcal/board/detail/8613173"
-    ],
-    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
-    "source_label": null,
-    "pickup": {
-     "start": "2026-12-24",
-     "end": "2026-12-31",
-     "tz": null,
-     "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
-     "source_label": "네이버 게임 라운지 공식 공지",
-     "api_source": null,
-     "source": "네이버 게임 라운지 공식 GM 공지",
-     "is_rerun": false,
-     "is_new": true
-    },
-    "verification": "auto_official_reveal: 공식 픽업 공지 신규 표기",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "wuwa-547a465836",
-    "game_id": "wuwa",
-    "game_name": "명조: 워더링 웨이브",
-    "name": {
-     "ko": "안나",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "안나"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-17",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "revealed",
-    "illustration_url": "https://i.ytimg.com/vi/DviYKt0k60U/hqdefault.jpg",
-    "portrait_url": "https://i.ytimg.com/vi/DviYKt0k60U/hqdefault.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://www.youtube.com/shorts/DviYKt0k60U",
-     "https://www.youtube.com/watch?v=nzz8byxf1fk",
-     "https://www.youtube.com/watch?v=GRsT64gha6s"
-    ],
-    "source_url": "https://www.youtube.com/shorts/DviYKt0k60U",
-    "source_label": null,
-    "pickup": null,
-    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "starrail-5d50328471",
-    "game_id": "starrail",
-    "game_name": "붕괴: 스타레일",
-    "name": {
-     "ko": "아스트라 야오",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "아스트라 야오"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-17",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "pickup_live",
-    "illustration_url": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
-    "portrait_url": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://www.youtube.com/shorts/UIMRgRR0Uls",
-     "https://www.hoyolab.com/article/47838044"
-    ],
-    "source_url": "https://www.youtube.com/shorts/UIMRgRR0Uls",
-    "source_label": null,
-    "pickup": {
-     "start": "2026-12-22 01:00:00",
-     "end": "2027-01-13 11:59:00",
-     "tz": "UTC+8",
-     "source_url": "https://www.hoyolab.com/article/47904098",
-     "source_label": "호요버스 공식 인게임 공지",
-     "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-     "source": "호요버스 공식 인게임 공지",
-     "is_rerun": false,
-     "is_new": true
-    },
-    "verification": "auto_official_reveal: HoYoLAB 공식 캐릭터 소개, 공식 유튜브 캐릭터 공개 영상",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "starrail-bcb225e9c4",
-    "game_id": "starrail",
-    "game_name": "붕괴: 스타레일",
-    "name": {
-     "ko": "엘렌",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "엘렌"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-16",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "pickup_live",
-    "illustration_url": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/a1c7ff0ea84400e6f8bf64a21e99a8aa_5914904343105920875.jpg",
-    "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/a1c7ff0ea84400e6f8bf64a21e99a8aa_5914904343105920875.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://www.hoyolab.com/article/47809826",
-     "https://www.youtube.com/shorts/rE0sntJ15Tw"
-    ],
-    "source_url": "https://www.hoyolab.com/article/47809826",
-    "source_label": null,
-    "pickup": {
-     "start": "2026-12-22 01:00:00",
-     "end": "2027-01-13 11:59:00",
-     "tz": "UTC+8",
-     "source_url": "https://www.hoyolab.com/article/47904098",
-     "source_label": "호요버스 공식 인게임 공지",
-     "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-     "source": "호요버스 공식 인게임 공지",
+     "source": "HoYoLAB 공식 공지",
      "is_rerun": false,
      "is_new": true
     },
     "verification": "auto_official_reveal: HoYoLAB 공식 캐릭터 소개",
     "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "starrail-a5c94dbe53",
-    "game_id": "starrail",
-    "game_name": "붕괴: 스타레일",
-    "name": {
-     "ko": "개척자 • 종말",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "개척자 • 종말"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-15",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "revealed",
-    "illustration_url": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/12/13/11390177/01826f3ec42d1fb37b78146939bc2802_7260171392950494267.gif",
-    "portrait_url": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/12/13/11390177/01826f3ec42d1fb37b78146939bc2802_7260171392950494267.gif",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://wiki.hoyolab.com/pc/hsr/entry/11116"
-    ],
-    "source_url": "https://wiki.hoyolab.com/pc/hsr/entry/11116",
-    "source_label": null,
-    "pickup": null,
-    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "starrail-a7196f495a",
-    "game_id": "starrail",
-    "game_name": "붕괴: 스타레일",
-    "name": {
-     "ko": "실향객",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "실향객"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-15",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "revealed",
-    "illustration_url": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/12/13/11390177/bf7005ce98ed2bc97359818c9ff04121_2331818528941008642.png",
-    "portrait_url": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/12/13/11390177/bf7005ce98ed2bc97359818c9ff04121_2331818528941008642.png",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://wiki.hoyolab.com/pc/hsr/entry/11115"
-    ],
-    "source_url": "https://wiki.hoyolab.com/pc/hsr/entry/11115",
-    "source_label": null,
-    "pickup": null,
-    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "endfield-08acc7f607",
-    "game_id": "endfield",
-    "game_name": "명일방주: 엔드필드",
-    "name": {
-     "ko": "미미노",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "미미노"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-15",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "revealed",
-    "illustration_url": "https://i.ytimg.com/vi/nMOGop8uZVM/hqdefault.jpg",
-    "portrait_url": "https://i.ytimg.com/vi/nMOGop8uZVM/hqdefault.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://www.youtube.com/shorts/nMOGop8uZVM",
-     "https://www.youtube.com/shorts/P12glnFO7mY"
-    ],
-    "source_url": "https://www.youtube.com/shorts/nMOGop8uZVM",
-    "source_label": null,
-    "pickup": null,
-    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
+    "last_updated": "2027-01-01T02:15:25+09:00",
     "related_posts": [
      {
-      "title": "엔드필드 내일 12월 27일 새 퍼즐 공간 오픈 | 오로베릴 600개, 미미노 마지막 과제도 같이",
-      "url": "https://news84034.tistory.com/123",
-      "published": "Sat, 26 Dec 2026 18:09:35 +0900"
+      "title": "젠레스 존 제로 카프카 1월 1일 오후 1시 픽업 시작 | 앨리스 복각은 1월 12일, 카프카는 1월 21일까지",
+      "url": "https://news84034.tistory.com/125",
+      "published": "Tue, 29 Dec 2026 15:20:45 +0900"
      }
     ],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "starrail-4be9526de7",
-    "game_id": "starrail",
-    "game_name": "붕괴: 스타레일",
-    "name": {
-     "ko": "반디 • 끝빛",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "반디 • 끝빛"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-13",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "revealed",
-    "illustration_url": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/12/12/11390177/8c1f54c2f819aea8ff11037bf4aa52c8_5708716242835606579.png",
-    "portrait_url": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/12/12/11390177/8c1f54c2f819aea8ff11037bf4aa52c8_5708716242835606579.png",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://wiki.hoyolab.com/pc/hsr/entry/11114"
-    ],
-    "source_url": "https://wiki.hoyolab.com/pc/hsr/entry/11114",
-    "source_label": null,
-    "pickup": null,
-    "verification": "auto_official_reveal: HoYoWiki 공식 도감 신규 등재",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "trickcal-6bff4f1fa3",
-    "game_id": "trickcal",
-    "game_name": "트릭컬 리바이브",
-    "name": {
-     "ko": "머피",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "머피"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-08",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "ended",
-    "illustration_url": "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjM5/MDAxNzk2NzEzMDIwNjg4.ivE4j60KnWqu5mccyl3LgyUd15W6gmJXy9NbmaKwc-wg.rtHFpX8fgPyE4MK9rUCSB3pJTK744z_5eu_FzhEyfMQg.GIF/3.gif",
-    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjM5/MDAxNzk2NzEzMDIwNjg4.ivE4j60KnWqu5mccyl3LgyUd15W6gmJXy9NbmaKwc-wg.rtHFpX8fgPyE4MK9rUCSB3pJTK744z_5eu_FzhEyfMQg.GIF/3.gif",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://game.naver.com/lounge/trickcal/board/detail/8560498"
-    ],
-    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8560498",
-    "source_label": null,
-    "pickup": {
-     "start": "2026-12-10",
-     "end": "2026-12-17",
-     "tz": null,
-     "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8560498",
-     "source_label": "네이버 게임 라운지 공식 공지",
-     "api_source": null,
-     "source": "네이버 게임 라운지 공식 GM 공지",
-     "is_rerun": false,
-     "is_new": true
-    },
-    "verification": "auto_official_reveal: 공식 픽업 공지 신규 표기",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "nte-9f6a7d5a4b",
-    "game_id": "nte",
-    "game_name": "이환",
-    "name": {
-     "ko": "니샤",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "니샤"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-08",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "revealed",
-    "illustration_url": "https://i.ytimg.com/vi/t9OeVIBZtuI/hqdefault.jpg",
-    "portrait_url": "https://i.ytimg.com/vi/t9OeVIBZtuI/hqdefault.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://www.youtube.com/watch?v=t9OeVIBZtuI",
-     "https://www.youtube.com/watch?v=DtDmeDVSBdc",
-     "https://www.youtube.com/watch?v=AaElGTa9j2c",
-     "https://www.youtube.com/shorts/MlASQ4OZV7w",
-     "https://www.youtube.com/shorts/q00SfiScJIA",
-     "https://www.youtube.com/shorts/rjm0nZz0mj4"
-    ],
-    "source_url": "https://www.youtube.com/watch?v=t9OeVIBZtuI",
-    "source_label": null,
-    "pickup": null,
-    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [
-     {
-      "title": "이환 활력제 충전 진행 중 | 1월 11일까지 소모 효율 2배, 니샤 픽업은 1월 13일 오전 6시 59분까지",
-      "url": "https://news84034.tistory.com/126",
-      "published": "Tue, 29 Dec 2026 15:22:47 +0900"
-     }
-    ],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "nikke-e4a4529585",
-    "game_id": "nikke",
-    "game_name": "승리의 여신: 니케",
-    "name": {
-     "ko": "브래디 : 산타 슈톨렌",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "브래디 : 산타 슈톨렌"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-02",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "revealed",
-    "illustration_url": "https://i.ytimg.com/vi/1SELe7KLy7M/hqdefault.jpg",
-    "portrait_url": "https://i.ytimg.com/vi/1SELe7KLy7M/hqdefault.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://www.youtube.com/shorts/1SELe7KLy7M",
-     "https://www.youtube.com/watch?v=wQQ5kS5sJik"
-    ],
-    "source_url": "https://www.youtube.com/shorts/1SELe7KLy7M",
-    "source_label": null,
-    "pickup": null,
-    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": "https://x.com/NIKKE_kr/status/2126481209312330013",
-    "x_status": "연동(일 1회)"
-   },
-   {
-    "id": "nikke-5bca381411",
-    "game_id": "nikke",
-    "game_name": "승리의 여신: 니케",
-    "name": {
-     "ko": "키리 : 블라인드 루돌프",
-     "en": null,
-     "ja": null
-    },
-    "aliases": {
-     "ko": [
-      "키리 : 블라인드 루돌프"
-     ],
-     "en": [],
-     "ja": []
-    },
-    "reveal_date": "2026-12-02",
-    "reveal_note": null,
-    "month_reason": "이달 공개",
-    "release_date": null,
-    "release_note": null,
-    "status": "revealed",
-    "illustration_url": "https://i.ytimg.com/vi/symQWTZc-g0/hqdefault.jpg",
-    "portrait_url": "https://i.ytimg.com/vi/symQWTZc-g0/hqdefault.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "source_urls": [
-     "https://www.youtube.com/shorts/symQWTZc-g0",
-     "https://www.youtube.com/watch?v=5TNvcxf6k4w"
-    ],
-    "source_url": "https://www.youtube.com/shorts/symQWTZc-g0",
-    "source_label": null,
-    "pickup": null,
-    "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": "https://x.com/NIKKE_kr/status/2126964381984653349",
-    "x_status": "연동(일 1회)"
-   },
-   {
-    "id": "genshin-danika",
-    "game_id": "genshin",
-    "game_name": "원신",
-    "name": {
-     "ko": "다니카",
-     "en": null
-    },
-    "aliases": {
-     "ko": [
-      "다니카"
-     ]
-    },
-    "reveal_date": "2026-11-07",
-    "reveal_note": null,
-    "month_reason": "이달 픽업",
-    "release_date": null,
-    "release_note": "출시 버전 미공지(공식 캐릭터 소개 공개)",
-    "status": "pickup_live",
-    "illustration_url": "https://upload-os-bbs.hoyolab.com/upload/2026/11/07/de0c87692b7a9e64d3d551a8c63e8a5a_6184742778360466163.jpg",
-    "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/genshin-danika-face.png",
-    "portrait_focus": {
-     "x": 50.0,
-     "y": 50.0
-    },
-    "portrait_zoom": 1.0,
-    "source_urls": [
-     "https://www.hoyolab.com/article/47351623",
-     "https://www.youtube.com/watch?v=PqBu685Hx-k",
-     "https://www.youtube.com/shorts/ErewRKIxzek",
-     "https://www.youtube.com/shorts/Y7bUNMd5Piw",
-     "https://www.youtube.com/shorts/-C2l70_w7c8",
-     "https://www.youtube.com/watch?v=qnK0sqz7P8E",
-     "https://www.hoyolab.com/article/47733884",
-     "https://www.youtube.com/watch?v=Lalbs5x1JR4",
-     "https://www.hoyolab.com/article/47798916",
-     "https://www.youtube.com/shorts/HLoQ07-SQ_s",
-     "https://x.com/genshinimpactkr/status/2118916353570570675"
-    ],
-    "source_url": "https://www.hoyolab.com/article/47351623",
-    "source_label": null,
-    "pickup": {
-     "start": "2026-12-13 23:00:00",
-     "end": "2027-01-05 17:59:00",
-     "tz": "UTC+8",
-     "source_url": "https://www.hoyolab.com/article/47788145",
-     "source_label": "호요버스 공식 인게임 공지",
-     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-     "source": "호요버스 공식 인게임 공지",
-     "is_rerun": false,
-     "is_new": true
-    },
-    "verification": "manual_verified_official_source",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
-    "x_top_post_url": null,
-    "x_status": "데이터 없음"
-   },
-   {
-    "id": "genshin-anastasia",
-    "game_id": "genshin",
-    "game_name": "원신",
-    "name": {
-     "ko": "아나스타샤",
-     "en": null
-    },
-    "aliases": {
-     "ko": [
-      "아나스타샤"
-     ]
-    },
-    "reveal_date": "2026-11-06",
-    "reveal_note": null,
-    "month_reason": "이달 픽업",
-    "release_date": null,
-    "release_note": "출시 버전 미공지(공식 캐릭터 소개 공개)",
-    "status": "pickup_live",
-    "illustration_url": "https://upload-os-bbs.hoyolab.com/upload/2026/11/06/34ac0a9e6113f374078f4bc27fb30a4d_6117020765778038875.jpg",
-    "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/genshin-anastasia-face.png",
-    "portrait_focus": {
-     "x": 50.0,
-     "y": 50.0
-    },
-    "portrait_zoom": 1.0,
-    "source_urls": [
-     "https://www.hoyolab.com/article/47339559",
-     "https://www.youtube.com/watch?v=fD7Lu8dPTko",
-     "https://www.youtube.com/shorts/NJYpeEG_Wfk",
-     "https://www.youtube.com/shorts/TREqgbrpOPc",
-     "https://www.youtube.com/shorts/Zv1C8rGNeHA",
-     "https://www.youtube.com/shorts/HEnaJrZRT1Q",
-     "https://www.youtube.com/watch?v=el9TQKswVfA",
-     "https://www.hoyolab.com/article/47743976",
-     "https://www.hoyolab.com/article/47788140",
-     "https://www.youtube.com/watch?v=4zVP7Jt_5Tk",
-     "https://www.youtube.com/shorts/WQ5557TmCZk",
-     "https://x.com/genshinimpactkr/status/2118553963008045180"
-    ],
-    "source_url": "https://www.hoyolab.com/article/47339559",
-    "source_label": null,
-    "pickup": {
-     "start": "2026-12-13 23:00:00",
-     "end": "2027-01-05 17:59:00",
-     "tz": "UTC+8",
-     "source_url": "https://www.hoyolab.com/article/47788145",
-     "source_label": "호요버스 공식 인게임 공지",
-     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-     "source": "호요버스 공식 인게임 공지",
-     "is_rerun": false,
-     "is_new": true
-    },
-    "verification": "manual_verified_official_source",
-    "is_new": true,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [],
     "x_top_post_url": null,
     "x_status": "데이터 없음"
    }
   ],
-  "count": 18
+  "count": 1
  },
  "pv_ranking": {
   "status": "ok",
-  "generated_at": "2026-12-31T15:30:58+09:00",
+  "generated_at": "2027-01-01T02:15:25+09:00",
   "rule": "공식 채널 PV 실측 조회수 · 절대 조회수와 성장 순위 분리 · 같은 게임 과거 신캐 대비 보정",
   "hold_policy": "PV 게시 후 24시간 미만이거나 조회수 없으면 순위 보류",
   "absolute_ranking": [
    {
-    "character_id": "wuwa-547a465836",
+    "character_id": "zzz-0bd5d71ad0",
     "name": {
-     "ko": "안나",
+     "ko": "카프카",
      "en": null,
      "ja": null
     },
-    "game_id": "wuwa",
-    "video_id": "GRsT64gha6s",
+    "game_id": "zzz",
+    "video_id": "AToSQwNKeuQ",
     "hold": false,
     "hold_reason": null,
     "rank_absolute": 1,
-    "rank_growth": 1,
-    "absolute": {
-     "views": 659887,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 186438,
-     "delta_30d": null,
-     "since_publish_24h": 76968,
-     "since_publish_7d": 652405,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "GRsT64gha6s",
-     "title": "『명조:워더링 웨이브』「안나」 캐릭터 트레일러 | 판돈",
-     "url": "https://www.youtube.com/watch?v=GRsT64gha6s",
-     "thumb": "https://i.ytimg.com/vi/GRsT64gha6s/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-20T12:00:34+09:00",
-     "age_hours": 267.5,
-     "views_absolute": 659887,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 659887,
-      "delta_24h": 0,
-      "delta_7d": 186438,
-      "delta_30d": null,
-      "since_publish_24h": 76968,
-      "since_publish_7d": 652405,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKuq0c-RXYaulECSuu5hFug",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "nte-9f6a7d5a4b",
-    "name": {
-     "ko": "니샤",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nte",
-    "video_id": "AaElGTa9j2c",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 2,
-    "rank_growth": 2,
-    "absolute": {
-     "views": 38315,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 298,
-     "delta_7d": 3932,
-     "delta_30d": null,
-     "since_publish_24h": 22345,
-     "since_publish_7d": 35544,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "AaElGTa9j2c",
-     "title": "「이환」 니샤 캐릭터 PV丨노력",
-     "url": "https://www.youtube.com/watch?v=AaElGTa9j2c",
-     "thumb": "https://i.ytimg.com/vi/AaElGTa9j2c/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-20T12:00:39+09:00",
-     "age_hours": 267.5,
-     "views_absolute": 38315,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 38315,
-      "delta_24h": 298,
-      "delta_7d": 3932,
-      "delta_30d": null,
-      "since_publish_24h": 22345,
-      "since_publish_7d": 35544,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0042GfGERAl0AzXR0j8TPA",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "endfield-08acc7f607",
-    "name": {
-     "ko": "미미노",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "endfield",
-    "video_id": "nMOGop8uZVM",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 3,
-    "rank_growth": 6,
-    "absolute": {
-     "views": 37704,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 388,
-     "delta_30d": null,
-     "since_publish_24h": 0,
-     "since_publish_7d": 27470,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "nMOGop8uZVM",
-     "title": null,
-     "url": "https://www.youtube.com/shorts/nMOGop8uZVM",
-     "thumb": "https://i.ytimg.com/vi/nMOGop8uZVM/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-15T12:00:15+09:00",
-     "age_hours": 387.5,
-     "views_absolute": 37704,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 37704,
-      "delta_24h": 0,
-      "delta_7d": 388,
-      "delta_30d": null,
-      "since_publish_24h": 0,
-      "since_publish_7d": 27470,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "starrail-bcb225e9c4",
-    "name": {
-     "ko": "엘렌",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "video_id": "rE0sntJ15Tw",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 4,
-    "rank_growth": 4,
-    "absolute": {
-     "views": 24732,
-     "lift_vs_game_baseline": 1.0
-    },
-    "growth": {
-     "delta_24h": 64,
-     "delta_7d": 867,
-     "delta_30d": null,
-     "since_publish_24h": 1104,
-     "since_publish_7d": 4763,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "rE0sntJ15Tw",
-     "title": "캐릭터 프리뷰 | 엘렌",
-     "url": "https://www.youtube.com/shorts/rE0sntJ15Tw",
-     "thumb": "https://i.ytimg.com/vi/rE0sntJ15Tw/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-16T12:00:00+09:00",
-     "age_hours": 363.5,
-     "views_absolute": 24732,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 24732,
-      "delta_24h": 64,
-      "delta_7d": 867,
-      "delta_30d": null,
-      "since_publish_24h": 1104,
-      "since_publish_7d": 4763,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": 24732,
-     "lift_vs_game_baseline": 1.0,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "nikke-e4a4529585",
-    "name": {
-     "ko": "브래디 : 산타 슈톨렌",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "video_id": "wQQ5kS5sJik",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 5,
-    "rank_growth": 7,
-    "absolute": {
-     "views": 22862,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 62,
-     "delta_30d": null,
-     "since_publish_24h": 16061,
-     "since_publish_7d": 19827,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "wQQ5kS5sJik",
-     "title": "NIKKE 모션 VIEW - 브래디 : 산타 슈톨렌(Bready: Santa Stollen) | 승리의 여신: 니케",
-     "url": "https://www.youtube.com/watch?v=wQQ5kS5sJik",
-     "thumb": "https://i.ytimg.com/vi/wQQ5kS5sJik/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-02T17:00:02+09:00",
-     "age_hours": 694.5,
-     "views_absolute": 22862,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 22862,
-      "delta_24h": 0,
-      "delta_7d": 62,
-      "delta_30d": null,
-      "since_publish_24h": 16061,
-      "since_publish_7d": 19827,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "genshin-anastasia",
-    "name": {
-     "ko": "아나스타샤",
-     "en": null
-    },
-    "game_id": "genshin",
-    "video_id": "WQ5557TmCZk",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 6,
-    "rank_growth": 9,
-    "absolute": {
-     "views": 16914,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 0,
-     "delta_30d": null,
-     "since_publish_24h": 4662,
-     "since_publish_7d": 8748,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "WQ5557TmCZk",
-     "title": "원신 | 캐릭터 트레일러-아나스타샤(No.6) #원신 #아나스타샤 #티바트vs파네스",
-     "url": "https://www.youtube.com/shorts/WQ5557TmCZk",
-     "thumb": "https://i.ytimg.com/vi/WQ5557TmCZk/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-14T21:05:34+09:00",
-     "age_hours": 402.4,
-     "views_absolute": 16914,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 16914,
-      "delta_24h": 0,
-      "delta_7d": 0,
-      "delta_30d": null,
-      "since_publish_24h": 4662,
-      "since_publish_7d": 8748,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "genshin-danika",
-    "name": {
-     "ko": "다니카",
-     "en": null
-    },
-    "game_id": "genshin",
-    "video_id": "HLoQ07-SQ_s",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 7,
-    "rank_growth": 8,
-    "absolute": {
-     "views": 15734,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 0,
-     "delta_30d": null,
-     "since_publish_24h": 9679,
-     "since_publish_7d": 14296,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "HLoQ07-SQ_s",
-     "title": "원신 | 캐릭터 트레일러-다니카(No.4) #원신 #다니카 #티바트vs파네스",
-     "url": "https://www.youtube.com/shorts/HLoQ07-SQ_s",
-     "thumb": "https://i.ytimg.com/vi/HLoQ07-SQ_s/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-15T13:04:01+09:00",
-     "age_hours": 386.4,
-     "views_absolute": 15734,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 15734,
-      "delta_24h": 0,
-      "delta_7d": 0,
-      "delta_30d": null,
-      "since_publish_24h": 9679,
-      "since_publish_7d": 14296,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "nikke-5bca381411",
-    "name": {
-     "ko": "키리 : 블라인드 루돌프",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "video_id": "symQWTZc-g0",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 8,
-    "rank_growth": 5,
-    "absolute": {
-     "views": 13557,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 663,
-     "delta_30d": null,
-     "since_publish_24h": 4816,
-     "since_publish_7d": 9719,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "symQWTZc-g0",
-     "title": "NIKKE 모션 VIEW - 키리 : 블라인드 루돌프(Quiry: Blind Rudolph) | 승리의 여신: 니케",
-     "url": "https://www.youtube.com/shorts/symQWTZc-g0",
-     "thumb": "https://i.ytimg.com/vi/symQWTZc-g0/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-02T18:00:13+09:00",
-     "age_hours": 693.5,
-     "views_absolute": 13557,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 13557,
-      "delta_24h": 0,
-      "delta_7d": 663,
-      "delta_30d": null,
-      "since_publish_24h": 4816,
-      "since_publish_7d": 9719,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "starrail-5d50328471",
-    "name": {
-     "ko": "아스트라 야오",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "video_id": "UIMRgRR0Uls",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 9,
-    "rank_growth": 3,
-    "absolute": {
-     "views": 12779,
-     "lift_vs_game_baseline": 0.517
-    },
-    "growth": {
-     "delta_24h": 62,
-     "delta_7d": 894,
-     "delta_30d": null,
-     "since_publish_24h": 5904,
-     "since_publish_7d": 8186,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "UIMRgRR0Uls",
-     "title": "캐릭터 프리뷰 | 아스트라 야오",
-     "url": "https://www.youtube.com/shorts/UIMRgRR0Uls",
-     "thumb": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-17T12:00:11+09:00",
-     "age_hours": 339.5,
-     "views_absolute": 12779,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 12779,
-      "delta_24h": 62,
-      "delta_7d": 894,
-      "delta_30d": null,
-      "since_publish_24h": 5904,
-      "since_publish_7d": 8186,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": 24732,
-     "lift_vs_game_baseline": 0.517,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   }
-  ],
-  "growth_ranking": [
-   {
-    "character_id": "wuwa-547a465836",
-    "name": {
-     "ko": "안나",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "wuwa",
-    "video_id": "GRsT64gha6s",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 1,
-    "rank_growth": 1,
-    "absolute": {
-     "views": 659887,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 186438,
-     "delta_30d": null,
-     "since_publish_24h": 76968,
-     "since_publish_7d": 652405,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "GRsT64gha6s",
-     "title": "『명조:워더링 웨이브』「안나」 캐릭터 트레일러 | 판돈",
-     "url": "https://www.youtube.com/watch?v=GRsT64gha6s",
-     "thumb": "https://i.ytimg.com/vi/GRsT64gha6s/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-20T12:00:34+09:00",
-     "age_hours": 267.5,
-     "views_absolute": 659887,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 659887,
-      "delta_24h": 0,
-      "delta_7d": 186438,
-      "delta_30d": null,
-      "since_publish_24h": 76968,
-      "since_publish_7d": 652405,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKuq0c-RXYaulECSuu5hFug",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "nte-9f6a7d5a4b",
-    "name": {
-     "ko": "니샤",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nte",
-    "video_id": "AaElGTa9j2c",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 2,
-    "rank_growth": 2,
-    "absolute": {
-     "views": 38315,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 298,
-     "delta_7d": 3932,
-     "delta_30d": null,
-     "since_publish_24h": 22345,
-     "since_publish_7d": 35544,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "AaElGTa9j2c",
-     "title": "「이환」 니샤 캐릭터 PV丨노력",
-     "url": "https://www.youtube.com/watch?v=AaElGTa9j2c",
-     "thumb": "https://i.ytimg.com/vi/AaElGTa9j2c/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-20T12:00:39+09:00",
-     "age_hours": 267.5,
-     "views_absolute": 38315,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 38315,
-      "delta_24h": 298,
-      "delta_7d": 3932,
-      "delta_30d": null,
-      "since_publish_24h": 22345,
-      "since_publish_7d": 35544,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0042GfGERAl0AzXR0j8TPA",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "starrail-5d50328471",
-    "name": {
-     "ko": "아스트라 야오",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "video_id": "UIMRgRR0Uls",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 9,
-    "rank_growth": 3,
-    "absolute": {
-     "views": 12779,
-     "lift_vs_game_baseline": 0.517
-    },
-    "growth": {
-     "delta_24h": 62,
-     "delta_7d": 894,
-     "delta_30d": null,
-     "since_publish_24h": 5904,
-     "since_publish_7d": 8186,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "UIMRgRR0Uls",
-     "title": "캐릭터 프리뷰 | 아스트라 야오",
-     "url": "https://www.youtube.com/shorts/UIMRgRR0Uls",
-     "thumb": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-17T12:00:11+09:00",
-     "age_hours": 339.5,
-     "views_absolute": 12779,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 12779,
-      "delta_24h": 62,
-      "delta_7d": 894,
-      "delta_30d": null,
-      "since_publish_24h": 5904,
-      "since_publish_7d": 8186,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": 24732,
-     "lift_vs_game_baseline": 0.517,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "starrail-bcb225e9c4",
-    "name": {
-     "ko": "엘렌",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "video_id": "rE0sntJ15Tw",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 4,
-    "rank_growth": 4,
-    "absolute": {
-     "views": 24732,
-     "lift_vs_game_baseline": 1.0
-    },
-    "growth": {
-     "delta_24h": 64,
-     "delta_7d": 867,
-     "delta_30d": null,
-     "since_publish_24h": 1104,
-     "since_publish_7d": 4763,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "rE0sntJ15Tw",
-     "title": "캐릭터 프리뷰 | 엘렌",
-     "url": "https://www.youtube.com/shorts/rE0sntJ15Tw",
-     "thumb": "https://i.ytimg.com/vi/rE0sntJ15Tw/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-16T12:00:00+09:00",
-     "age_hours": 363.5,
-     "views_absolute": 24732,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 24732,
-      "delta_24h": 64,
-      "delta_7d": 867,
-      "delta_30d": null,
-      "since_publish_24h": 1104,
-      "since_publish_7d": 4763,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": 24732,
-     "lift_vs_game_baseline": 1.0,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "nikke-5bca381411",
-    "name": {
-     "ko": "키리 : 블라인드 루돌프",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "video_id": "symQWTZc-g0",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 8,
-    "rank_growth": 5,
-    "absolute": {
-     "views": 13557,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 663,
-     "delta_30d": null,
-     "since_publish_24h": 4816,
-     "since_publish_7d": 9719,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "symQWTZc-g0",
-     "title": "NIKKE 모션 VIEW - 키리 : 블라인드 루돌프(Quiry: Blind Rudolph) | 승리의 여신: 니케",
-     "url": "https://www.youtube.com/shorts/symQWTZc-g0",
-     "thumb": "https://i.ytimg.com/vi/symQWTZc-g0/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-02T18:00:13+09:00",
-     "age_hours": 693.5,
-     "views_absolute": 13557,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 13557,
-      "delta_24h": 0,
-      "delta_7d": 663,
-      "delta_30d": null,
-      "since_publish_24h": 4816,
-      "since_publish_7d": 9719,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "endfield-08acc7f607",
-    "name": {
-     "ko": "미미노",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "endfield",
-    "video_id": "nMOGop8uZVM",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 3,
-    "rank_growth": 6,
-    "absolute": {
-     "views": 37704,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 388,
-     "delta_30d": null,
-     "since_publish_24h": 0,
-     "since_publish_7d": 27470,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "nMOGop8uZVM",
-     "title": null,
-     "url": "https://www.youtube.com/shorts/nMOGop8uZVM",
-     "thumb": "https://i.ytimg.com/vi/nMOGop8uZVM/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-15T12:00:15+09:00",
-     "age_hours": 387.5,
-     "views_absolute": 37704,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 37704,
-      "delta_24h": 0,
-      "delta_7d": 388,
-      "delta_30d": null,
-      "since_publish_24h": 0,
-      "since_publish_7d": 27470,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "nikke-e4a4529585",
-    "name": {
-     "ko": "브래디 : 산타 슈톨렌",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "video_id": "wQQ5kS5sJik",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 5,
-    "rank_growth": 7,
-    "absolute": {
-     "views": 22862,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 62,
-     "delta_30d": null,
-     "since_publish_24h": 16061,
-     "since_publish_7d": 19827,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "wQQ5kS5sJik",
-     "title": "NIKKE 모션 VIEW - 브래디 : 산타 슈톨렌(Bready: Santa Stollen) | 승리의 여신: 니케",
-     "url": "https://www.youtube.com/watch?v=wQQ5kS5sJik",
-     "thumb": "https://i.ytimg.com/vi/wQQ5kS5sJik/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-02T17:00:02+09:00",
-     "age_hours": 694.5,
-     "views_absolute": 22862,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 22862,
-      "delta_24h": 0,
-      "delta_7d": 62,
-      "delta_30d": null,
-      "since_publish_24h": 16061,
-      "since_publish_7d": 19827,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "genshin-danika",
-    "name": {
-     "ko": "다니카",
-     "en": null
-    },
-    "game_id": "genshin",
-    "video_id": "HLoQ07-SQ_s",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 7,
-    "rank_growth": 8,
-    "absolute": {
-     "views": 15734,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 0,
-     "delta_30d": null,
-     "since_publish_24h": 9679,
-     "since_publish_7d": 14296,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "HLoQ07-SQ_s",
-     "title": "원신 | 캐릭터 트레일러-다니카(No.4) #원신 #다니카 #티바트vs파네스",
-     "url": "https://www.youtube.com/shorts/HLoQ07-SQ_s",
-     "thumb": "https://i.ytimg.com/vi/HLoQ07-SQ_s/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-15T13:04:01+09:00",
-     "age_hours": 386.4,
-     "views_absolute": 15734,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 15734,
-      "delta_24h": 0,
-      "delta_7d": 0,
-      "delta_30d": null,
-      "since_publish_24h": 9679,
-      "since_publish_7d": 14296,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "character_id": "genshin-anastasia",
-    "name": {
-     "ko": "아나스타샤",
-     "en": null
-    },
-    "game_id": "genshin",
-    "video_id": "WQ5557TmCZk",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 6,
-    "rank_growth": 9,
-    "absolute": {
-     "views": 16914,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 0,
-     "delta_30d": null,
-     "since_publish_24h": 4662,
-     "since_publish_7d": 8748,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "WQ5557TmCZk",
-     "title": "원신 | 캐릭터 트레일러-아나스타샤(No.6) #원신 #아나스타샤 #티바트vs파네스",
-     "url": "https://www.youtube.com/shorts/WQ5557TmCZk",
-     "thumb": "https://i.ytimg.com/vi/WQ5557TmCZk/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-14T21:05:34+09:00",
-     "age_hours": 402.4,
-     "views_absolute": 16914,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 16914,
-      "delta_24h": 0,
-      "delta_7d": 0,
-      "delta_30d": null,
-      "since_publish_24h": 4662,
-      "since_publish_7d": 8748,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   }
-  ],
-  "all": [
-   {
-    "character_id": "genshin-danika",
-    "name": {
-     "ko": "다니카",
-     "en": null
-    },
-    "game_id": "genshin",
-    "video_id": "HLoQ07-SQ_s",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 7,
-    "rank_growth": 8,
-    "absolute": {
-     "views": 15734,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 0,
-     "delta_30d": null,
-     "since_publish_24h": 9679,
-     "since_publish_7d": 14296,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "HLoQ07-SQ_s",
-     "title": "원신 | 캐릭터 트레일러-다니카(No.4) #원신 #다니카 #티바트vs파네스",
-     "url": "https://www.youtube.com/shorts/HLoQ07-SQ_s",
-     "thumb": "https://i.ytimg.com/vi/HLoQ07-SQ_s/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-15T13:04:01+09:00",
-     "age_hours": 386.4,
-     "views_absolute": 15734,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 15734,
-      "delta_24h": 0,
-      "delta_7d": 0,
-      "delta_30d": null,
-      "since_publish_24h": 9679,
-      "since_publish_7d": 14296,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "genshin-anastasia",
-    "name": {
-     "ko": "아나스타샤",
-     "en": null
-    },
-    "game_id": "genshin",
-    "video_id": "WQ5557TmCZk",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 6,
-    "rank_growth": 9,
-    "absolute": {
-     "views": 16914,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 0,
-     "delta_30d": null,
-     "since_publish_24h": 4662,
-     "since_publish_7d": 8748,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "WQ5557TmCZk",
-     "title": "원신 | 캐릭터 트레일러-아나스타샤(No.6) #원신 #아나스타샤 #티바트vs파네스",
-     "url": "https://www.youtube.com/shorts/WQ5557TmCZk",
-     "thumb": "https://i.ytimg.com/vi/WQ5557TmCZk/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-14T21:05:34+09:00",
-     "age_hours": 402.4,
-     "views_absolute": 16914,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 16914,
-      "delta_24h": 0,
-      "delta_7d": 0,
-      "delta_30d": null,
-      "since_publish_24h": 4662,
-      "since_publish_7d": 8748,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "nikke-e4a4529585",
-    "name": {
-     "ko": "브래디 : 산타 슈톨렌",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "video_id": "wQQ5kS5sJik",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 5,
-    "rank_growth": 7,
-    "absolute": {
-     "views": 22862,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 62,
-     "delta_30d": null,
-     "since_publish_24h": 16061,
-     "since_publish_7d": 19827,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "wQQ5kS5sJik",
-     "title": "NIKKE 모션 VIEW - 브래디 : 산타 슈톨렌(Bready: Santa Stollen) | 승리의 여신: 니케",
-     "url": "https://www.youtube.com/watch?v=wQQ5kS5sJik",
-     "thumb": "https://i.ytimg.com/vi/wQQ5kS5sJik/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-02T17:00:02+09:00",
-     "age_hours": 694.5,
-     "views_absolute": 22862,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 22862,
-      "delta_24h": 0,
-      "delta_7d": 62,
-      "delta_30d": null,
-      "since_publish_24h": 16061,
-      "since_publish_7d": 19827,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "nikke-5bca381411",
-    "name": {
-     "ko": "키리 : 블라인드 루돌프",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "video_id": "symQWTZc-g0",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 8,
-    "rank_growth": 5,
-    "absolute": {
-     "views": 13557,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 663,
-     "delta_30d": null,
-     "since_publish_24h": 4816,
-     "since_publish_7d": 9719,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "symQWTZc-g0",
-     "title": "NIKKE 모션 VIEW - 키리 : 블라인드 루돌프(Quiry: Blind Rudolph) | 승리의 여신: 니케",
-     "url": "https://www.youtube.com/shorts/symQWTZc-g0",
-     "thumb": "https://i.ytimg.com/vi/symQWTZc-g0/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-02T18:00:13+09:00",
-     "age_hours": 693.5,
-     "views_absolute": 13557,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 13557,
-      "delta_24h": 0,
-      "delta_7d": 663,
-      "delta_30d": null,
-      "since_publish_24h": 4816,
-      "since_publish_7d": 9719,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "nte-9f6a7d5a4b",
-    "name": {
-     "ko": "니샤",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nte",
-    "video_id": "AaElGTa9j2c",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 2,
-    "rank_growth": 2,
-    "absolute": {
-     "views": 38315,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 298,
-     "delta_7d": 3932,
-     "delta_30d": null,
-     "since_publish_24h": 22345,
-     "since_publish_7d": 35544,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "AaElGTa9j2c",
-     "title": "「이환」 니샤 캐릭터 PV丨노력",
-     "url": "https://www.youtube.com/watch?v=AaElGTa9j2c",
-     "thumb": "https://i.ytimg.com/vi/AaElGTa9j2c/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-20T12:00:39+09:00",
-     "age_hours": 267.5,
-     "views_absolute": 38315,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 38315,
-      "delta_24h": 298,
-      "delta_7d": 3932,
-      "delta_30d": null,
-      "since_publish_24h": 22345,
-      "since_publish_7d": 35544,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0042GfGERAl0AzXR0j8TPA",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [
-     {
-      "title": "이환 활력제 충전 진행 중 | 1월 11일까지 소모 효율 2배, 니샤 픽업은 1월 13일 오전 6시 59분까지",
-      "url": "https://news84034.tistory.com/126",
-      "published": "Tue, 29 Dec 2026 15:22:47 +0900"
-     }
-    ]
-   },
-   {
-    "character_id": "trickcal-6bff4f1fa3",
-    "name": {
-     "ko": "머피",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "trickcal",
-    "video_id": null,
-    "hold": true,
-    "hold_reason": "공식 PV 매칭 없음",
-    "rank_absolute": null,
     "rank_growth": null,
     "absolute": {
-     "views": null,
-     "lift_vs_game_baseline": null
+     "views": 124249,
+     "lift_vs_game_baseline": 5.562
     },
     "growth": {
-     "delta_24h": null,
+     "delta_24h": 2084,
      "delta_7d": null,
      "delta_30d": null,
-     "since_publish_24h": null,
-     "since_publish_7d": null,
-     "since_publish_30d": null
-    },
-    "pv": null,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "starrail-4be9526de7",
-    "name": {
-     "ko": "반디 • 끝빛",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "video_id": null,
-    "hold": true,
-    "hold_reason": "공식 PV 매칭 없음",
-    "rank_absolute": null,
-    "rank_growth": null,
-    "absolute": {
-     "views": null,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": null,
-     "delta_7d": null,
-     "delta_30d": null,
-     "since_publish_24h": null,
-     "since_publish_7d": null,
-     "since_publish_30d": null
-    },
-    "pv": null,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "starrail-a5c94dbe53",
-    "name": {
-     "ko": "개척자 • 종말",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "video_id": null,
-    "hold": true,
-    "hold_reason": "공식 PV 매칭 없음",
-    "rank_absolute": null,
-    "rank_growth": null,
-    "absolute": {
-     "views": null,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": null,
-     "delta_7d": null,
-     "delta_30d": null,
-     "since_publish_24h": null,
-     "since_publish_7d": null,
-     "since_publish_30d": null
-    },
-    "pv": null,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "starrail-a7196f495a",
-    "name": {
-     "ko": "실향객",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "video_id": null,
-    "hold": true,
-    "hold_reason": "공식 PV 매칭 없음",
-    "rank_absolute": null,
-    "rank_growth": null,
-    "absolute": {
-     "views": null,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": null,
-     "delta_7d": null,
-     "delta_30d": null,
-     "since_publish_24h": null,
-     "since_publish_7d": null,
-     "since_publish_30d": null
-    },
-    "pv": null,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "endfield-08acc7f607",
-    "name": {
-     "ko": "미미노",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "endfield",
-    "video_id": "nMOGop8uZVM",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 3,
-    "rank_growth": 6,
-    "absolute": {
-     "views": 37704,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 388,
-     "delta_30d": null,
-     "since_publish_24h": 0,
-     "since_publish_7d": 27470,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "nMOGop8uZVM",
-     "title": null,
-     "url": "https://www.youtube.com/shorts/nMOGop8uZVM",
-     "thumb": "https://i.ytimg.com/vi/nMOGop8uZVM/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-15T12:00:15+09:00",
-     "age_hours": 387.5,
-     "views_absolute": 37704,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 37704,
-      "delta_24h": 0,
-      "delta_7d": 388,
-      "delta_30d": null,
-      "since_publish_24h": 0,
-      "since_publish_7d": 27470,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": [
-     {
-      "title": "엔드필드 내일 12월 27일 새 퍼즐 공간 오픈 | 오로베릴 600개, 미미노 마지막 과제도 같이",
-      "url": "https://news84034.tistory.com/123",
-      "published": "Sat, 26 Dec 2026 18:09:35 +0900"
-     }
-    ]
-   },
-   {
-    "character_id": "starrail-bcb225e9c4",
-    "name": {
-     "ko": "엘렌",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "video_id": "rE0sntJ15Tw",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 4,
-    "rank_growth": 4,
-    "absolute": {
-     "views": 24732,
-     "lift_vs_game_baseline": 1.0
-    },
-    "growth": {
-     "delta_24h": 64,
-     "delta_7d": 867,
-     "delta_30d": null,
-     "since_publish_24h": 1104,
-     "since_publish_7d": 4763,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "rE0sntJ15Tw",
-     "title": "캐릭터 프리뷰 | 엘렌",
-     "url": "https://www.youtube.com/shorts/rE0sntJ15Tw",
-     "thumb": "https://i.ytimg.com/vi/rE0sntJ15Tw/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-16T12:00:00+09:00",
-     "age_hours": 363.5,
-     "views_absolute": 24732,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 24732,
-      "delta_24h": 64,
-      "delta_7d": 867,
-      "delta_30d": null,
-      "since_publish_24h": 1104,
-      "since_publish_7d": 4763,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": 24732,
-     "lift_vs_game_baseline": 1.0,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "starrail-5d50328471",
-    "name": {
-     "ko": "아스트라 야오",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "video_id": "UIMRgRR0Uls",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 9,
-    "rank_growth": 3,
-    "absolute": {
-     "views": 12779,
-     "lift_vs_game_baseline": 0.517
-    },
-    "growth": {
-     "delta_24h": 62,
-     "delta_7d": 894,
-     "delta_30d": null,
-     "since_publish_24h": 5904,
-     "since_publish_7d": 8186,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "UIMRgRR0Uls",
-     "title": "캐릭터 프리뷰 | 아스트라 야오",
-     "url": "https://www.youtube.com/shorts/UIMRgRR0Uls",
-     "thumb": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-17T12:00:11+09:00",
-     "age_hours": 339.5,
-     "views_absolute": 12779,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 12779,
-      "delta_24h": 62,
-      "delta_7d": 894,
-      "delta_30d": null,
-      "since_publish_24h": 5904,
-      "since_publish_7d": 8186,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": 24732,
-     "lift_vs_game_baseline": 0.517,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "wuwa-547a465836",
-    "name": {
-     "ko": "안나",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "wuwa",
-    "video_id": "GRsT64gha6s",
-    "hold": false,
-    "hold_reason": null,
-    "rank_absolute": 1,
-    "rank_growth": 1,
-    "absolute": {
-     "views": 659887,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": 0,
-     "delta_7d": 186438,
-     "delta_30d": null,
-     "since_publish_24h": 76968,
-     "since_publish_7d": 652405,
-     "since_publish_30d": null
-    },
-    "pv": {
-     "video_id": "GRsT64gha6s",
-     "title": "『명조:워더링 웨이브』「안나」 캐릭터 트레일러 | 판돈",
-     "url": "https://www.youtube.com/watch?v=GRsT64gha6s",
-     "thumb": "https://i.ytimg.com/vi/GRsT64gha6s/hqdefault.jpg",
-     "channel_region": "Global",
-     "published": "2026-12-20T12:00:34+09:00",
-     "age_hours": 267.5,
-     "views_absolute": 659887,
-     "likes": null,
-     "comments": null,
-     "likes_comments_status": "미연동",
-     "deltas": {
-      "views_now": 659887,
-      "delta_24h": 0,
-      "delta_7d": 186438,
-      "delta_30d": null,
-      "since_publish_24h": 76968,
-      "since_publish_7d": 652405,
-      "since_publish_30d": null
-     },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKuq0c-RXYaulECSuu5hFug",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
-    },
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "trickcal-1dc87b3c3e",
-    "name": {
-     "ko": "크레페",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "trickcal",
-    "video_id": null,
-    "hold": true,
-    "hold_reason": "공식 PV 매칭 없음",
-    "rank_absolute": null,
-    "rank_growth": null,
-    "absolute": {
-     "views": null,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": null,
-     "delta_7d": null,
-     "delta_30d": null,
-     "since_publish_24h": null,
-     "since_publish_7d": null,
-     "since_publish_30d": null
-    },
-    "pv": null,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "genshin-a7a4fafac4",
-    "name": {
-     "ko": "청평",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "genshin",
-    "video_id": null,
-    "hold": true,
-    "hold_reason": "공식 PV 매칭 없음",
-    "rank_absolute": null,
-    "rank_growth": null,
-    "absolute": {
-     "views": null,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": null,
-     "delta_7d": null,
-     "delta_30d": null,
-     "since_publish_24h": null,
-     "since_publish_7d": null,
-     "since_publish_30d": null
-    },
-    "pv": null,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "genshin-4357c251bf",
-    "name": {
-     "ko": "평말",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "genshin",
-    "video_id": null,
-    "hold": true,
-    "hold_reason": "공식 PV 매칭 없음",
-    "rank_absolute": null,
-    "rank_growth": null,
-    "absolute": {
-     "views": null,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": null,
-     "delta_7d": null,
-     "delta_30d": null,
-     "since_publish_24h": null,
-     "since_publish_7d": null,
-     "since_publish_30d": null
-    },
-    "pv": null,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "trickcal-634b17fff5",
-    "name": {
-     "ko": "아르엘",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "trickcal",
-    "video_id": null,
-    "hold": true,
-    "hold_reason": "공식 PV 매칭 없음",
-    "rank_absolute": null,
-    "rank_growth": null,
-    "absolute": {
-     "views": null,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": null,
-     "delta_7d": null,
-     "delta_30d": null,
-     "since_publish_24h": null,
-     "since_publish_7d": null,
-     "since_publish_30d": null
-    },
-    "pv": null,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "related_posts": []
-   },
-   {
-    "character_id": "nikke-a4792a2f5f",
-    "name": {
-     "ko": "도로시 : 갓데스",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "video_id": "IwIT-bugmVE",
-    "hold": true,
-    "hold_reason": "PV 게시 후 24시간 미만",
-    "rank_absolute": null,
-    "rank_growth": null,
-    "absolute": {
-     "views": 34464,
-     "lift_vs_game_baseline": null
-    },
-    "growth": {
-     "delta_24h": null,
-     "delta_7d": null,
-     "delta_30d": null,
-     "since_publish_24h": null,
+     "since_publish_24h": 54003,
      "since_publish_7d": null,
      "since_publish_30d": null
     },
     "pv": {
-     "video_id": "IwIT-bugmVE",
-     "title": "NIKKE 모션 VIEW - 도로시 : 갓데스(Dorothy: Goddess) | 승리의 여신: 니케",
-     "url": "https://www.youtube.com/shorts/IwIT-bugmVE",
-     "thumb": "https://i.ytimg.com/vi/IwIT-bugmVE/hqdefault.jpg",
+     "video_id": "AToSQwNKeuQ",
+     "title": "카프카 캐릭터 플레이 「거미줄을 찾아서」 | 젠레스 존 제로",
+     "url": "https://www.youtube.com/watch?v=AToSQwNKeuQ",
+     "thumb": "https://i.ytimg.com/vi/AToSQwNKeuQ/hqdefault.jpg",
      "channel_region": "Global",
-     "published": "2026-12-30T17:00:44+09:00",
-     "age_hours": 22.5,
-     "views_absolute": 34464,
+     "published": "2026-12-28T13:00:01+09:00",
+     "age_hours": 85.3,
+     "views_absolute": 124249,
      "likes": null,
      "comments": null,
      "likes_comments_status": "미연동",
      "deltas": {
-      "views_now": 34464,
-      "delta_24h": null,
+      "views_now": 124249,
+      "delta_24h": 2084,
       "delta_7d": null,
       "delta_30d": null,
-      "since_publish_24h": null,
+      "since_publish_24h": 54003,
       "since_publish_7d": null,
       "since_publish_30d": null
      },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
-     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-     "fetched_at": "2026-12-31T15:30:58+09:00"
+     "game_baseline_median_views": 22337,
+     "lift_vs_game_baseline": 5.562,
+     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmry1hfaRHI_iTfxUMhC8mA",
+     "fetched_at": "2027-01-01T02:15:25+09:00"
     },
-    "last_updated": "2026-12-31T15:30:58+09:00",
+    "last_updated": "2027-01-01T02:15:25+09:00"
+   }
+  ],
+  "growth_ranking": [],
+  "all": [
+   {
+    "character_id": "zzz-0bd5d71ad0",
+    "name": {
+     "ko": "카프카",
+     "en": null,
+     "ja": null
+    },
+    "game_id": "zzz",
+    "video_id": "AToSQwNKeuQ",
+    "hold": false,
+    "hold_reason": null,
+    "rank_absolute": 1,
+    "rank_growth": null,
+    "absolute": {
+     "views": 124249,
+     "lift_vs_game_baseline": 5.562
+    },
+    "growth": {
+     "delta_24h": 2084,
+     "delta_7d": null,
+     "delta_30d": null,
+     "since_publish_24h": 54003,
+     "since_publish_7d": null,
+     "since_publish_30d": null
+    },
+    "pv": {
+     "video_id": "AToSQwNKeuQ",
+     "title": "카프카 캐릭터 플레이 「거미줄을 찾아서」 | 젠레스 존 제로",
+     "url": "https://www.youtube.com/watch?v=AToSQwNKeuQ",
+     "thumb": "https://i.ytimg.com/vi/AToSQwNKeuQ/hqdefault.jpg",
+     "channel_region": "Global",
+     "published": "2026-12-28T13:00:01+09:00",
+     "age_hours": 85.3,
+     "views_absolute": 124249,
+     "likes": null,
+     "comments": null,
+     "likes_comments_status": "미연동",
+     "deltas": {
+      "views_now": 124249,
+      "delta_24h": 2084,
+      "delta_7d": null,
+      "delta_30d": null,
+      "since_publish_24h": 54003,
+      "since_publish_7d": null,
+      "since_publish_30d": null
+     },
+     "game_baseline_median_views": 22337,
+     "lift_vs_game_baseline": 5.562,
+     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmry1hfaRHI_iTfxUMhC8mA",
+     "fetched_at": "2027-01-01T02:15:25+09:00"
+    },
+    "last_updated": "2027-01-01T02:15:25+09:00",
     "related_posts": [
      {
-      "title": "니케 도로시 : 갓데스 1월 1일 0시 픽업 시작 | 방송 쿠폰 5종, 고급 모집 티켓 10장",
-      "url": "https://news84034.tistory.com/124",
-      "published": "Tue, 29 Dec 2026 15:18:32 +0900"
+      "title": "젠레스 존 제로 카프카 1월 1일 오후 1시 픽업 시작 | 앨리스 복각은 1월 12일, 카프카는 1월 21일까지",
+      "url": "https://news84034.tistory.com/125",
+      "published": "Tue, 29 Dec 2026 15:20:45 +0900"
      }
     ]
    }
@@ -2595,7 +206,7 @@
  },
  "character_ranking": {
   "status": "ok",
-  "generated_at": "2026-12-31T15:34:18+09:00",
+  "generated_at": "2027-01-01T02:19:32+09:00",
   "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
   "weights": {
    "youtube_pv": 0.35,
@@ -2605,21 +216,21 @@
   },
   "ranking": [
    {
-    "character_id": "wuwa-547a465836",
+    "character_id": "zzz-0bd5d71ad0",
     "name": {
-     "ko": "안나",
+     "ko": "카프카",
      "en": null,
      "ja": null
     },
-    "game_id": "wuwa",
+    "game_id": "zzz",
     "hold": false,
     "hold_reason": null,
     "rank": 1,
     "score": 100.0,
     "reliability": 0.5,
     "signals": {
-     "youtube_pv_views": 659887,
-     "youtube_pv_lift": null,
+     "youtube_pv_views": 124249,
+     "youtube_pv_lift": 5.562,
      "google_trends": null,
      "google_trends_lift": null,
      "x": null,
@@ -2632,9 +243,9 @@
      "community": "데이터 없음",
      "likes_comments": "미연동"
     },
-    "absolute_views": 659887,
-    "growth_rate_7d": 186438,
-    "last_updated": "2026-12-31T15:34:18+09:00",
+    "absolute_views": 124249,
+    "growth_rate_7d": null,
+    "last_updated": "2027-01-01T02:19:32+09:00",
     "score_raw": 100.0,
     "coverage": 0.5,
     "provisional": true,
@@ -2653,955 +264,13 @@
      "x": 0.2,
      "community": 0.2
     },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "GRsT64gha6s",
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "nte-9f6a7d5a4b",
-    "name": {
-     "ko": "니샤",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nte",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 2,
-    "score": 78.76,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 38315,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 38315,
-    "growth_rate_7d": 3932,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 78.76,
-    "coverage": 0.5,
-    "provisional": true,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 78.76
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "AaElGTa9j2c",
+    "lift_vs_game_baseline": 5.562,
+    "pv_video_id": "AToSQwNKeuQ",
     "related_posts": [
      {
-      "title": "이환 활력제 충전 진행 중 | 1월 11일까지 소모 효율 2배, 니샤 픽업은 1월 13일 오전 6시 59분까지",
-      "url": "https://news84034.tistory.com/126",
-      "published": "Tue, 29 Dec 2026 15:22:47 +0900"
-     }
-    ],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "endfield-08acc7f607",
-    "name": {
-     "ko": "미미노",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "endfield",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 3,
-    "score": 78.64,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 37704,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 37704,
-    "growth_rate_7d": 388,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 78.64,
-    "coverage": 0.5,
-    "provisional": true,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 78.64
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "nMOGop8uZVM",
-    "related_posts": [
-     {
-      "title": "엔드필드 내일 12월 27일 새 퍼즐 공간 오픈 | 오로베릴 600개, 미미노 마지막 과제도 같이",
-      "url": "https://news84034.tistory.com/123",
-      "published": "Sat, 26 Dec 2026 18:09:35 +0900"
-     }
-    ],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "starrail-bcb225e9c4",
-    "name": {
-     "ko": "엘렌",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 4,
-    "score": 75.49,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 24732,
-     "youtube_pv_lift": 1.0,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 24732,
-    "growth_rate_7d": 867,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 75.49,
-    "coverage": 0.5,
-    "provisional": true,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 75.49
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": 1.0,
-    "pv_video_id": "rE0sntJ15Tw",
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "nikke-e4a4529585",
-    "name": {
-     "ko": "브래디 : 산타 슈톨렌",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 5,
-    "score": 74.33,
-    "reliability": 0.6667,
-    "signals": {
-     "youtube_pv_views": 22862,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": {
-      "likes": 4932.0,
-      "reposts": 847.0,
-      "replies": 45.0,
-      "views": 376634.0
-     },
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "연동(일 1회)",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 22862,
-    "growth_rate_7d": 62,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 74.33,
-    "coverage": 0.6667,
-    "provisional": false,
-    "used_weights": {
-     "youtube_pv": 0.6364,
-     "x": 0.3636
-    },
-    "present_signals": [
-     "x",
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 74.91,
-     "x": 73.32
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "wQQ5kS5sJik",
-    "related_posts": [],
-    "x": {
-     "status": "연동(일 1회)",
-     "generated_at": "2026-12-08T09:43:41+09:00",
-     "engagement": 6671.0,
-     "normalized_against": "same_game_history",
-     "post_count": 4,
-     "top_post_url": "https://x.com/NIKKE_kr/status/2126481209312330013"
-    }
-   },
-   {
-    "character_id": "genshin-anastasia",
-    "name": {
-     "ko": "아나스타샤",
-     "en": null
-    },
-    "game_id": "genshin",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 6,
-    "score": 72.66,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 16914,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 16914,
-    "growth_rate_7d": 0,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 72.66,
-    "coverage": 0.5,
-    "provisional": true,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 72.66
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "WQ5557TmCZk",
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "genshin-danika",
-    "name": {
-     "ko": "다니카",
-     "en": null
-    },
-    "game_id": "genshin",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 7,
-    "score": 72.12,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 15734,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 15734,
-    "growth_rate_7d": 0,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 72.12,
-    "coverage": 0.5,
-    "provisional": true,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 72.12
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "HLoQ07-SQ_s",
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "nikke-5bca381411",
-    "name": {
-     "ko": "키리 : 블라인드 루돌프",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 8,
-    "score": 71.44,
-    "reliability": 0.6667,
-    "signals": {
-     "youtube_pv_views": 13557,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": {
-      "likes": 4555.0,
-      "reposts": 615.0,
-      "replies": 34.0,
-      "views": 247417.0
-     },
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "연동(일 1회)",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 13557,
-    "growth_rate_7d": 663,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 71.44,
-    "coverage": 0.6667,
-    "provisional": false,
-    "used_weights": {
-     "youtube_pv": 0.6364,
-     "x": 0.3636
-    },
-    "present_signals": [
-     "x",
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 71.01,
-     "x": 72.18
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "symQWTZc-g0",
-    "related_posts": [],
-    "x": {
-     "status": "연동(일 1회)",
-     "generated_at": "2026-12-08T09:43:41+09:00",
-     "engagement": 5819.0,
-     "normalized_against": "same_game_history",
-     "post_count": 4,
-     "top_post_url": "https://x.com/NIKKE_kr/status/2126964381984653349"
-    }
-   },
-   {
-    "character_id": "starrail-5d50328471",
-    "name": {
-     "ko": "아스트라 야오",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 9,
-    "score": 70.57,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 12779,
-     "youtube_pv_lift": 0.517,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 12779,
-    "growth_rate_7d": 894,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 70.57,
-    "coverage": 0.5,
-    "provisional": true,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 70.57
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": 0.517,
-    "pv_video_id": "UIMRgRR0Uls",
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   }
-  ],
-  "held": [
-   {
-    "character_id": "trickcal-6bff4f1fa3",
-    "name": {
-     "ko": "머피",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "trickcal",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "starrail-4be9526de7",
-    "name": {
-     "ko": "반디 • 끝빛",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "starrail-a5c94dbe53",
-    "name": {
-     "ko": "개척자 • 종말",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "starrail-a7196f495a",
-    "name": {
-     "ko": "실향객",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "trickcal-1dc87b3c3e",
-    "name": {
-     "ko": "크레페",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "trickcal",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "genshin-a7a4fafac4",
-    "name": {
-     "ko": "청평",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "genshin",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "genshin-4357c251bf",
-    "name": {
-     "ko": "평말",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "genshin",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "trickcal-634b17fff5",
-    "name": {
-     "ko": "아르엘",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "trickcal",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "nikke-a4792a2f5f",
-    "name": {
-     "ko": "도로시 : 갓데스",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "hold": true,
-    "hold_reason": "PV 게시 후 24시간 미만",
-    "rank": null,
-    "score": null,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 34464,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 34464,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 77.97,
-    "coverage": 0.5,
-    "provisional": false,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 77.97
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "IwIT-bugmVE",
-    "related_posts": [
-     {
-      "title": "니케 도로시 : 갓데스 1월 1일 0시 픽업 시작 | 방송 쿠폰 5종, 고급 모집 티켓 10장",
-      "url": "https://news84034.tistory.com/124",
-      "published": "Tue, 29 Dec 2026 15:18:32 +0900"
+      "title": "젠레스 존 제로 카프카 1월 1일 오후 1시 픽업 시작 | 앨리스 복각은 1월 12일, 카프카는 1월 21일까지",
+      "url": "https://news84034.tistory.com/125",
+      "published": "Tue, 29 Dec 2026 15:20:45 +0900"
      }
     ],
     "x": {
@@ -3609,707 +278,24 @@
     }
    }
   ],
+  "held": [],
   "all": [
    {
-    "character_id": "genshin-danika",
+    "character_id": "zzz-0bd5d71ad0",
     "name": {
-     "ko": "다니카",
-     "en": null
-    },
-    "game_id": "genshin",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 7,
-    "score": 72.12,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 15734,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 15734,
-    "growth_rate_7d": 0,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 72.12,
-    "coverage": 0.5,
-    "provisional": true,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 72.12
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "HLoQ07-SQ_s",
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "genshin-anastasia",
-    "name": {
-     "ko": "아나스타샤",
-     "en": null
-    },
-    "game_id": "genshin",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 6,
-    "score": 72.66,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 16914,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 16914,
-    "growth_rate_7d": 0,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 72.66,
-    "coverage": 0.5,
-    "provisional": true,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 72.66
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "WQ5557TmCZk",
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "nikke-e4a4529585",
-    "name": {
-     "ko": "브래디 : 산타 슈톨렌",
+     "ko": "카프카",
      "en": null,
      "ja": null
     },
-    "game_id": "nikke",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 5,
-    "score": 74.33,
-    "reliability": 0.6667,
-    "signals": {
-     "youtube_pv_views": 22862,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": {
-      "likes": 4932.0,
-      "reposts": 847.0,
-      "replies": 45.0,
-      "views": 376634.0
-     },
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "연동(일 1회)",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 22862,
-    "growth_rate_7d": 62,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 74.33,
-    "coverage": 0.6667,
-    "provisional": false,
-    "used_weights": {
-     "youtube_pv": 0.6364,
-     "x": 0.3636
-    },
-    "present_signals": [
-     "x",
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 74.91,
-     "x": 73.32
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "wQQ5kS5sJik",
-    "related_posts": [],
-    "x": {
-     "status": "연동(일 1회)",
-     "generated_at": "2026-12-08T09:43:41+09:00",
-     "engagement": 6671.0,
-     "normalized_against": "same_game_history",
-     "post_count": 4,
-     "top_post_url": "https://x.com/NIKKE_kr/status/2126481209312330013"
-    }
-   },
-   {
-    "character_id": "nikke-5bca381411",
-    "name": {
-     "ko": "키리 : 블라인드 루돌프",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 8,
-    "score": 71.44,
-    "reliability": 0.6667,
-    "signals": {
-     "youtube_pv_views": 13557,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": {
-      "likes": 4555.0,
-      "reposts": 615.0,
-      "replies": 34.0,
-      "views": 247417.0
-     },
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "연동(일 1회)",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 13557,
-    "growth_rate_7d": 663,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 71.44,
-    "coverage": 0.6667,
-    "provisional": false,
-    "used_weights": {
-     "youtube_pv": 0.6364,
-     "x": 0.3636
-    },
-    "present_signals": [
-     "x",
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 71.01,
-     "x": 72.18
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "symQWTZc-g0",
-    "related_posts": [],
-    "x": {
-     "status": "연동(일 1회)",
-     "generated_at": "2026-12-08T09:43:41+09:00",
-     "engagement": 5819.0,
-     "normalized_against": "same_game_history",
-     "post_count": 4,
-     "top_post_url": "https://x.com/NIKKE_kr/status/2126964381984653349"
-    }
-   },
-   {
-    "character_id": "nte-9f6a7d5a4b",
-    "name": {
-     "ko": "니샤",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nte",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 2,
-    "score": 78.76,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 38315,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 38315,
-    "growth_rate_7d": 3932,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 78.76,
-    "coverage": 0.5,
-    "provisional": true,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 78.76
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "AaElGTa9j2c",
-    "related_posts": [
-     {
-      "title": "이환 활력제 충전 진행 중 | 1월 11일까지 소모 효율 2배, 니샤 픽업은 1월 13일 오전 6시 59분까지",
-      "url": "https://news84034.tistory.com/126",
-      "published": "Tue, 29 Dec 2026 15:22:47 +0900"
-     }
-    ],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "trickcal-6bff4f1fa3",
-    "name": {
-     "ko": "머피",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "trickcal",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "starrail-4be9526de7",
-    "name": {
-     "ko": "반디 • 끝빛",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "starrail-a5c94dbe53",
-    "name": {
-     "ko": "개척자 • 종말",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "starrail-a7196f495a",
-    "name": {
-     "ko": "실향객",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "endfield-08acc7f607",
-    "name": {
-     "ko": "미미노",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "endfield",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 3,
-    "score": 78.64,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 37704,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 37704,
-    "growth_rate_7d": 388,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 78.64,
-    "coverage": 0.5,
-    "provisional": true,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 78.64
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "nMOGop8uZVM",
-    "related_posts": [
-     {
-      "title": "엔드필드 내일 12월 27일 새 퍼즐 공간 오픈 | 오로베릴 600개, 미미노 마지막 과제도 같이",
-      "url": "https://news84034.tistory.com/123",
-      "published": "Sat, 26 Dec 2026 18:09:35 +0900"
-     }
-    ],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "starrail-bcb225e9c4",
-    "name": {
-     "ko": "엘렌",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 4,
-    "score": 75.49,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 24732,
-     "youtube_pv_lift": 1.0,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 24732,
-    "growth_rate_7d": 867,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 75.49,
-    "coverage": 0.5,
-    "provisional": true,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 75.49
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": 1.0,
-    "pv_video_id": "rE0sntJ15Tw",
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "starrail-5d50328471",
-    "name": {
-     "ko": "아스트라 야오",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "hold": false,
-    "hold_reason": null,
-    "rank": 9,
-    "score": 70.57,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 12779,
-     "youtube_pv_lift": 0.517,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 12779,
-    "growth_rate_7d": 894,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 70.57,
-    "coverage": 0.5,
-    "provisional": true,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 70.57
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": 0.517,
-    "pv_video_id": "UIMRgRR0Uls",
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "wuwa-547a465836",
-    "name": {
-     "ko": "안나",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "wuwa",
+    "game_id": "zzz",
     "hold": false,
     "hold_reason": null,
     "rank": 1,
     "score": 100.0,
     "reliability": 0.5,
     "signals": {
-     "youtube_pv_views": 659887,
-     "youtube_pv_lift": null,
+     "youtube_pv_views": 124249,
+     "youtube_pv_lift": 5.562,
      "google_trends": null,
      "google_trends_lift": null,
      "x": null,
@@ -4322,9 +308,9 @@
      "community": "데이터 없음",
      "likes_comments": "미연동"
     },
-    "absolute_views": 659887,
-    "growth_rate_7d": 186438,
-    "last_updated": "2026-12-31T15:34:18+09:00",
+    "absolute_views": 124249,
+    "growth_rate_7d": null,
+    "last_updated": "2027-01-01T02:19:32+09:00",
     "score_raw": 100.0,
     "coverage": 0.5,
     "provisional": true,
@@ -4343,269 +329,13 @@
      "x": 0.2,
      "community": 0.2
     },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "GRsT64gha6s",
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "trickcal-1dc87b3c3e",
-    "name": {
-     "ko": "크레페",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "trickcal",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "genshin-a7a4fafac4",
-    "name": {
-     "ko": "청평",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "genshin",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "genshin-4357c251bf",
-    "name": {
-     "ko": "평말",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "genshin",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "trickcal-634b17fff5",
-    "name": {
-     "ko": "아르엘",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "trickcal",
-    "hold": true,
-    "hold_reason": "실측 신호 0<1",
-    "rank": null,
-    "score": null,
-    "reliability": 0.0,
-    "signals": {
-     "youtube_pv_views": null,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "데이터 없음",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": null,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": null,
-    "coverage": 0.0,
-    "provisional": false,
-    "used_weights": null,
-    "present_signals": [],
-    "signal_scores_0_100": {},
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": null,
-    "related_posts": [],
-    "x": {
-     "status": "데이터 없음"
-    }
-   },
-   {
-    "character_id": "nikke-a4792a2f5f",
-    "name": {
-     "ko": "도로시 : 갓데스",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "hold": true,
-    "hold_reason": "PV 게시 후 24시간 미만",
-    "rank": null,
-    "score": null,
-    "reliability": 0.5,
-    "signals": {
-     "youtube_pv_views": 34464,
-     "youtube_pv_lift": null,
-     "google_trends": null,
-     "google_trends_lift": null,
-     "x": null,
-     "community": null
-    },
-    "signals_status": {
-     "youtube_pv_views": "ok",
-     "google_trends": "미연동",
-     "x": "데이터 없음",
-     "community": "데이터 없음",
-     "likes_comments": "미연동"
-    },
-    "absolute_views": 34464,
-    "growth_rate_7d": null,
-    "last_updated": "2026-12-31T15:34:18+09:00",
-    "score_raw": 77.97,
-    "coverage": 0.5,
-    "provisional": false,
-    "used_weights": {
-     "youtube_pv": 1.0
-    },
-    "present_signals": [
-     "youtube_pv"
-    ],
-    "signal_scores_0_100": {
-     "youtube_pv": 77.97
-    },
-    "weights_config": {
-     "youtube_pv": 0.35,
-     "google_trends": 0.25,
-     "x": 0.2,
-     "community": 0.2
-    },
-    "lift_vs_game_baseline": null,
-    "pv_video_id": "IwIT-bugmVE",
+    "lift_vs_game_baseline": 5.562,
+    "pv_video_id": "AToSQwNKeuQ",
     "related_posts": [
      {
-      "title": "니케 도로시 : 갓데스 1월 1일 0시 픽업 시작 | 방송 쿠폰 5종, 고급 모집 티켓 10장",
-      "url": "https://news84034.tistory.com/124",
-      "published": "Tue, 29 Dec 2026 15:18:32 +0900"
+      "title": "젠레스 존 제로 카프카 1월 1일 오후 1시 픽업 시작 | 앨리스 복각은 1월 12일, 카프카는 1월 21일까지",
+      "url": "https://news84034.tistory.com/125",
+      "published": "Tue, 29 Dec 2026 15:20:45 +0900"
      }
     ],
     "x": {
@@ -4625,455 +355,86 @@
  },
  "rising_character": {
   "status": "ok",
-  "generated_at": "2026-12-31T15:30:58+09:00",
+  "generated_at": "2027-01-01T02:15:25+09:00",
   "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
   "top": {
-   "character_id": "wuwa-547a465836",
+   "character_id": "zzz-0bd5d71ad0",
    "name": {
-    "ko": "안나",
+    "ko": "카프카",
     "en": null,
     "ja": null
    },
-   "game_id": "wuwa",
-   "delta_24h": 0,
-   "delta_7d": 186438,
-   "growth_metric": 186438,
-   "growth_window": "7d",
-   "absolute_views": 659887,
+   "game_id": "zzz",
+   "delta_24h": 2084,
+   "delta_7d": null,
+   "growth_metric": 2084,
+   "growth_window": "24h",
+   "absolute_views": 124249,
    "hold": false,
-   "last_updated": "2026-12-31T15:30:58+09:00",
+   "last_updated": "2027-01-01T02:15:25+09:00",
    "rank": 1
   },
   "ranking": [
    {
-    "character_id": "wuwa-547a465836",
+    "character_id": "zzz-0bd5d71ad0",
     "name": {
-     "ko": "안나",
+     "ko": "카프카",
      "en": null,
      "ja": null
     },
-    "game_id": "wuwa",
-    "delta_24h": 0,
-    "delta_7d": 186438,
-    "growth_metric": 186438,
-    "growth_window": "7d",
-    "absolute_views": 659887,
+    "game_id": "zzz",
+    "delta_24h": 2084,
+    "delta_7d": null,
+    "growth_metric": 2084,
+    "growth_window": "24h",
+    "absolute_views": 124249,
     "hold": false,
-    "last_updated": "2026-12-31T15:30:58+09:00",
+    "last_updated": "2027-01-01T02:15:25+09:00",
     "rank": 1
-   },
-   {
-    "character_id": "nte-9f6a7d5a4b",
-    "name": {
-     "ko": "니샤",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nte",
-    "delta_24h": 298,
-    "delta_7d": 3932,
-    "growth_metric": 3932,
-    "growth_window": "7d",
-    "absolute_views": 38315,
-    "hold": false,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "rank": 2
-   },
-   {
-    "character_id": "starrail-5d50328471",
-    "name": {
-     "ko": "아스트라 야오",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "delta_24h": 62,
-    "delta_7d": 894,
-    "growth_metric": 894,
-    "growth_window": "7d",
-    "absolute_views": 12779,
-    "hold": false,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "rank": 3
-   },
-   {
-    "character_id": "starrail-bcb225e9c4",
-    "name": {
-     "ko": "엘렌",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "starrail",
-    "delta_24h": 64,
-    "delta_7d": 867,
-    "growth_metric": 867,
-    "growth_window": "7d",
-    "absolute_views": 24732,
-    "hold": false,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "rank": 4
-   },
-   {
-    "character_id": "nikke-5bca381411",
-    "name": {
-     "ko": "키리 : 블라인드 루돌프",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "delta_24h": 0,
-    "delta_7d": 663,
-    "growth_metric": 663,
-    "growth_window": "7d",
-    "absolute_views": 13557,
-    "hold": false,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "rank": 5
-   },
-   {
-    "character_id": "endfield-08acc7f607",
-    "name": {
-     "ko": "미미노",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "endfield",
-    "delta_24h": 0,
-    "delta_7d": 388,
-    "growth_metric": 388,
-    "growth_window": "7d",
-    "absolute_views": 37704,
-    "hold": false,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "rank": 6
-   },
-   {
-    "character_id": "nikke-e4a4529585",
-    "name": {
-     "ko": "브래디 : 산타 슈톨렌",
-     "en": null,
-     "ja": null
-    },
-    "game_id": "nikke",
-    "delta_24h": 0,
-    "delta_7d": 62,
-    "growth_metric": 62,
-    "growth_window": "7d",
-    "absolute_views": 22862,
-    "hold": false,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "rank": 7
-   },
-   {
-    "character_id": "genshin-danika",
-    "name": {
-     "ko": "다니카",
-     "en": null
-    },
-    "game_id": "genshin",
-    "delta_24h": 0,
-    "delta_7d": 0,
-    "growth_metric": 0,
-    "growth_window": "7d",
-    "absolute_views": 15734,
-    "hold": false,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "rank": 8
-   },
-   {
-    "character_id": "genshin-anastasia",
-    "name": {
-     "ko": "아나스타샤",
-     "en": null
-    },
-    "game_id": "genshin",
-    "delta_24h": 0,
-    "delta_7d": 0,
-    "growth_metric": 0,
-    "growth_window": "7d",
-    "absolute_views": 16914,
-    "hold": false,
-    "last_updated": "2026-12-31T15:30:58+09:00",
-    "rank": 9
    }
   ]
  },
  "pickup_schedule": {
   "status": "ok",
-  "generated_at": "2026-12-31T15:30:58+09:00",
-  "month": "2026-12",
+  "generated_at": "2027-01-01T02:15:25+09:00",
+  "month": "2027-01",
   "rule": "공식 공지만 · 시작/종료/출처 필수 · 신규 중심, 복각은 따로 표시",
   "items": [
    {
-    "game_id": "trickcal",
-    "game_name": "트릭컬 리바이브",
-    "title": "신규 캐릭터 「머피」 픽업",
+    "game_id": "zzz",
+    "game_name": "젠레스 존 제로",
+    "title": "3.4 버전 기간 한정 채널(하반기)",
     "characters": [
-     "머피"
+     "카프카",
+     "앨리스"
     ],
     "new_characters": [
-     "머피"
+     "카프카"
     ],
-    "rerun_characters": null,
-    "featured_character": "머피",
-    "featured_character_id": "trickcal-6bff4f1fa3",
-    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjM5/MDAxNzk2NzEzMDIwNjg4.ivE4j60KnWqu5mccyl3LgyUd15W6gmJXy9NbmaKwc-wg.rtHFpX8fgPyE4MK9rUCSB3pJTK744z_5eu_FzhEyfMQg.GIF/3.gif",
+    "rerun_characters": [
+     "앨리스"
+    ],
+    "featured_character": "카프카",
+    "featured_character_id": "zzz-0bd5d71ad0",
+    "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/8cc6a7a7a06c581ce5f24cc147d4b6e1_1321115356272761378.jpg",
     "portrait_focus": null,
     "portrait_zoom": null,
-    "start": "2026-12-10",
-    "end": "2026-12-17",
+    "start": "2027-01-01 13:00:00",
+    "end": "2027-01-21 15:59:00",
     "tz": "KST",
     "is_new": true,
     "is_rerun": false,
     "type": "신규",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjM5/MDAxNzk2NzEzMDIwNjg4.ivE4j60KnWqu5mccyl3LgyUd15W6gmJXy9NbmaKwc-wg.rtHFpX8fgPyE4MK9rUCSB3pJTK744z_5eu_FzhEyfMQg.GIF/3.gif",
-    "source": "네이버 게임 라운지 공식 GM 공지",
-    "source_label": "네이버 게임 라운지 공식 공지",
-    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8560498",
+    "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/1eb594ed513e85ce58b135eb83fd49dd_3037125135268583375.jpg",
+    "source": "HoYoLAB 공식 공지",
+    "source_label": "HoYoLAB 공식 공지",
+    "source_url": "https://www.hoyolab.com/article/47989076",
     "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "game_id": "genshin",
-    "game_name": "원신",
-    "title": "「극야의 첫 여명」 기원: 「부활한 얼음 왕관·아나스타샤(얼음)」 확률 UP!",
-    "characters": [
-     "아나스타샤",
-     "알료샤",
-     "레일라",
-     "설탕"
-    ],
-    "new_characters": [
-     "아나스타샤"
-    ],
-    "rerun_characters": [
-     "알료샤",
-     "레일라",
-     "설탕"
-    ],
-    "featured_character": "아나스타샤",
-    "featured_character_id": "genshin-anastasia",
-    "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/genshin-anastasia-face.png",
-    "portrait_focus": {
-     "x": 50.0,
-     "y": 50.0
-    },
-    "portrait_zoom": 1.0,
-    "start": "2026-12-13 23:00:00",
-    "end": "2027-01-05 17:59:00",
-    "tz": "UTC+8",
-    "is_new": true,
-    "is_rerun": false,
-    "type": "신규",
-    "image": null,
-    "source": "호요버스 공식 인게임 공지",
-    "source_label": "호요버스 공식 인게임 공지",
-    "source_url": "https://www.hoyolab.com/article/47788145",
-    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "game_id": "genshin",
-    "game_name": "원신",
-    "title": "「별을 섬기는 자」 기원: 「여왕의 그림자·다니카(번개)」 확률 UP!",
-    "characters": [
-     "다니카",
-     "알료샤",
-     "레일라",
-     "설탕"
-    ],
-    "new_characters": [
-     "다니카"
-    ],
-    "rerun_characters": [
-     "알료샤",
-     "레일라",
-     "설탕"
-    ],
-    "featured_character": "다니카",
-    "featured_character_id": "genshin-danika",
-    "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/genshin-danika-face.png",
-    "portrait_focus": {
-     "x": 50.0,
-     "y": 50.0
-    },
-    "portrait_zoom": 1.0,
-    "start": "2026-12-13 23:00:00",
-    "end": "2027-01-05 17:59:00",
-    "tz": "UTC+8",
-    "is_new": true,
-    "is_rerun": false,
-    "type": "신규",
-    "image": null,
-    "source": "호요버스 공식 인게임 공지",
-    "source_label": "호요버스 공식 인게임 공지",
-    "source_url": "https://www.hoyolab.com/article/47788145",
-    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "game_id": "starrail",
-    "game_name": "붕괴: 스타레일",
-    "title": "4.8 버전 이벤트 워프 (1)",
-    "characters": [
-     "엘렌",
-     "아스트라 야오",
-     "나타샤",
-     "페라",
-     "한아",
-     "로빈•서머레토"
-    ],
-    "new_characters": [
-     "엘렌",
-     "아스트라 야오"
-    ],
-    "rerun_characters": [
-     "나타샤",
-     "페라",
-     "한아",
-     "로빈•서머레토"
-    ],
-    "featured_character": "엘렌",
-    "featured_character_id": "starrail-bcb225e9c4",
-    "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/a1c7ff0ea84400e6f8bf64a21e99a8aa_5914904343105920875.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "start": "2026-12-22 01:00:00",
-    "end": "2027-01-13 11:59:00",
-    "tz": "UTC+8",
-    "is_new": true,
-    "is_rerun": false,
-    "type": "신규",
-    "image": null,
-    "source": "호요버스 공식 인게임 공지",
-    "source_label": "호요버스 공식 인게임 공지",
-    "source_url": "https://www.hoyolab.com/article/47904098",
-    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "game_id": "starrail",
-    "game_name": "붕괴: 스타레일",
-    "title": "신규 캐릭터 「아스트라 야오」 픽업",
-    "characters": [
-     "아스트라 야오"
-    ],
-    "new_characters": [
-     "아스트라 야오"
-    ],
-    "rerun_characters": null,
-    "featured_character": "아스트라 야오",
-    "featured_character_id": "starrail-5d50328471",
-    "portrait_url": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "start": "2026-12-22 01:00:00",
-    "end": "2027-01-13 11:59:00",
-    "tz": "UTC+8",
-    "is_new": true,
-    "is_rerun": false,
-    "type": "신규",
-    "image": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
-    "source": "호요버스 공식 인게임 공지",
-    "source_label": "호요버스 공식 인게임 공지",
-    "source_url": "https://www.hoyolab.com/article/47904098",
-    "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "game_id": "trickcal",
-    "game_name": "트릭컬 리바이브",
-    "title": "[이벤트] [테마 사복] 5종 할인&특별 픽업 사도 모집 진행 안내(~12월 31일)",
-    "characters": [
-     "크레페"
-    ],
-    "new_characters": [
-     "크레페"
-    ],
-    "rerun_characters": null,
-    "featured_character": "크레페",
-    "featured_character_id": "trickcal-1dc87b3c3e",
-    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "start": "2026-12-24",
-    "end": "2026-12-31",
-    "tz": "KST",
-    "is_new": true,
-    "is_rerun": false,
-    "type": "신규",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
-    "source": "네이버 게임 라운지 공식 GM 공지",
-    "source_label": "네이버 게임 라운지 공식 공지",
-    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
-    "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "game_id": "trickcal",
-    "game_name": "트릭컬 리바이브",
-    "title": "[이벤트] 신규 픽업 엘다인 사도 모집 진행 예정 안내(~1월 28일)",
-    "characters": [
-     "아르엘"
-    ],
-    "new_characters": [
-     "아르엘"
-    ],
-    "rerun_characters": null,
-    "featured_character": "아르엘",
-    "featured_character_id": "trickcal-634b17fff5",
-    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjlfNTkg/MDAxNzk4NTI4MzY2Njg1.bPGZ8QAdq75hA8rESQFISVf9ZlqO3JYSvouUebGy_Dog.PMt5mKT4_hEzSrdhoVo9jjT-tnXgefzcinE8Ux1LSyAg.GIF/7.gif",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "start": "2026-12-31",
-    "end": "2027-01-28",
-    "tz": "KST",
-    "is_new": true,
-    "is_rerun": false,
-    "type": "신규",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjlfNTkg/MDAxNzk4NTI4MzY2Njg1.bPGZ8QAdq75hA8rESQFISVf9ZlqO3JYSvouUebGy_Dog.PMt5mKT4_hEzSrdhoVo9jjT-tnXgefzcinE8Ux1LSyAg.GIF/7.gif",
-    "source": "네이버 게임 라운지 공식 GM 공지",
-    "source_label": "네이버 게임 라운지 공식 공지",
-    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8638594",
-    "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
+    "last_updated": "2027-01-01T02:15:25+09:00"
    }
   ],
   "reruns": [
    {
-    "game_id": "nte",
-    "game_name": "이환",
-    "title": "한정 S급 캐릭터 「신쿠」 기간 한정 복각!",
-    "characters": [
-     "신쿠",
-     "동틀 녘",
-     "홍염의 신기루"
-    ],
-    "new_characters": null,
-    "rerun_characters": [
-     "신쿠",
-     "동틀 녘",
-     "홍염의 신기루"
-    ],
-    "featured_character": "신쿠",
-    "featured_character_id": null,
-    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjExMDZfMjkg/MDAxNzkzOTU3MzAwMDk4.k6nCqRETzPOFIJRK9ccDN-oQ5QH8KeM56L-7LOHrotQg.eQ6Sl9gXor95NLwH5-3O43YU4LQmAWgUE_sHqj3jR9Ag.JPEG/1920x1080-KR.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "start": "2026-11-11",
-    "end": "2026-12-02",
-    "tz": "KST",
-    "is_new": false,
-    "is_rerun": true,
-    "type": "복각",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjExMDZfMjkg/MDAxNzkzOTU3MzAwMDk4.k6nCqRETzPOFIJRK9ccDN-oQ5QH8KeM56L-7LOHrotQg.eQ6Sl9gXor95NLwH5-3O43YU4LQmAWgUE_sHqj3jR9Ag.JPEG/1920x1080-KR.jpg",
-    "source": "네이버 게임 라운지 공식 GM 공지",
-    "source_label": "네이버 게임 라운지 공식 공지",
-    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
-    "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
     "game_id": "zzz",
     "game_name": "젠레스 존 제로",
     "title": "3.4 버전 기간 한정 채널",
@@ -5102,237 +463,7 @@
     "source_label": "HoYoLAB 공식 공지",
     "source_url": "https://www.hoyolab.com/article/47607045",
     "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "game_id": "nte",
-    "game_name": "이환",
-    "title": "한정 S급 캐릭터 「카오스」 복각 예정",
-    "characters": [
-     "카오스",
-     "돌아올 수 없는 길",
-     "만인의 갈망",
-     "지금 거신 번호는"
-    ],
-    "new_characters": null,
-    "rerun_characters": [
-     "카오스",
-     "돌아올 수 없는 길",
-     "만인의 갈망",
-     "지금 거신 번호는"
-    ],
-    "featured_character": "카오스",
-    "featured_character_id": null,
-    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjExMjZfMjE2/MDAxNzk1NjkxNTY2MzA3.qKwF5On72OFUByfX6ETTqJ_hopnjcOQLfm1ZZ8kaWfkg.H6S_Lz5Hm-Y3Q2hIZE1XWJX5lTTem_X3IUIKOSRIhrIg.JPEG/1920x1080-KR.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "start": "2026-12-02",
-    "end": "2026-12-23",
-    "tz": "KST",
-    "is_new": false,
-    "is_rerun": true,
-    "type": "복각",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjExMjZfMjE2/MDAxNzk1NjkxNTY2MzA3.qKwF5On72OFUByfX6ETTqJ_hopnjcOQLfm1ZZ8kaWfkg.H6S_Lz5Hm-Y3Q2hIZE1XWJX5lTTem_X3IUIKOSRIhrIg.JPEG/1920x1080-KR.jpg",
-    "source": "네이버 게임 라운지 공식 GM 공지",
-    "source_label": "네이버 게임 라운지 공식 공지",
-    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
-    "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "game_id": "nte",
-    "game_name": "이환",
-    "title": "한정 S급 캐릭터 「일로이」 기간 한정 복각!",
-    "characters": [
-     "일로이",
-     "생명선",
-     "금기의 문"
-    ],
-    "new_characters": null,
-    "rerun_characters": [
-     "일로이",
-     "생명선",
-     "금기의 문"
-    ],
-    "featured_character": "일로이",
-    "featured_character_id": null,
-    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjFfMTQ5/MDAxNzk3ODIwMjM3ODYw.SIz6dYScxPKpHcSh3gAZHXDWiuzPvuIiovAPZoI_kAEg.OBq5WPHerlrHqxIPaqaCy86ztaw-KpNAdl2wigGH80Eg.JPEG/1920X1080-KR.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "start": "2026-12-23",
-    "end": "2027-01-13",
-    "tz": "KST",
-    "is_new": false,
-    "is_rerun": true,
-    "type": "복각",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjFfMTQ5/MDAxNzk3ODIwMjM3ODYw.SIz6dYScxPKpHcSh3gAZHXDWiuzPvuIiovAPZoI_kAEg.OBq5WPHerlrHqxIPaqaCy86ztaw-KpNAdl2wigGH80Eg.JPEG/1920X1080-KR.jpg",
-    "source": "네이버 게임 라운지 공식 GM 공지",
-    "source_label": "네이버 게임 라운지 공식 공지",
-    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8608972",
-    "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "game_id": "zzz",
-    "game_name": "젠레스 존 제로",
-    "title": "3.4 버전 기간 한정 채널(하반기)",
-    "characters": [
-     "카프카",
-     "앨리스"
-    ],
-    "new_characters": [
-     "카프카"
-    ],
-    "rerun_characters": [
-     "앨리스"
-    ],
-    "featured_character": "카프카",
-    "featured_character_id": "zzz-0bd5d71ad0",
-    "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/8cc6a7a7a06c581ce5f24cc147d4b6e1_1321115356272761378.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "start": "2027-01-01 13:00:00",
-    "end": "2027-01-21 15:59:00",
-    "tz": "KST",
-    "is_new": false,
-    "is_rerun": true,
-    "type": "복각",
-    "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/1eb594ed513e85ce58b135eb83fd49dd_3037125135268583375.jpg",
-    "source": "HoYoLAB 공식 공지",
-    "source_label": "HoYoLAB 공식 공지",
-    "source_url": "https://www.hoyolab.com/article/47989076",
-    "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   }
-  ],
-  "all": [
-   {
-    "game_id": "nte",
-    "game_name": "이환",
-    "title": "한정 S급 캐릭터 「신쿠」 기간 한정 복각!",
-    "characters": [
-     "신쿠",
-     "동틀 녘",
-     "홍염의 신기루"
-    ],
-    "new_characters": null,
-    "rerun_characters": [
-     "신쿠",
-     "동틀 녘",
-     "홍염의 신기루"
-    ],
-    "featured_character": "신쿠",
-    "featured_character_id": null,
-    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjExMDZfMjkg/MDAxNzkzOTU3MzAwMDk4.k6nCqRETzPOFIJRK9ccDN-oQ5QH8KeM56L-7LOHrotQg.eQ6Sl9gXor95NLwH5-3O43YU4LQmAWgUE_sHqj3jR9Ag.JPEG/1920x1080-KR.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "start": "2026-11-11",
-    "end": "2026-12-02",
-    "tz": "KST",
-    "is_new": false,
-    "is_rerun": true,
-    "type": "복각",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjExMDZfMjkg/MDAxNzkzOTU3MzAwMDk4.k6nCqRETzPOFIJRK9ccDN-oQ5QH8KeM56L-7LOHrotQg.eQ6Sl9gXor95NLwH5-3O43YU4LQmAWgUE_sHqj3jR9Ag.JPEG/1920x1080-KR.jpg",
-    "source": "네이버 게임 라운지 공식 GM 공지",
-    "source_label": "네이버 게임 라운지 공식 공지",
-    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8434668",
-    "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "game_id": "zzz",
-    "game_name": "젠레스 존 제로",
-    "title": "3.4 버전 기간 한정 채널",
-    "characters": [
-     "태양을 가져온 자",
-     "로빈"
-    ],
-    "new_characters": [
-     "태양을 가져온 자",
-     "로빈"
-    ],
-    "rerun_characters": null,
-    "featured_character": "태양을 가져온 자",
-    "featured_character_id": "zzz-955c3fffe6",
-    "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/22/a5c9738660481e1d46cbfc8658ce5ad7_5106342027683263314.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "start": "2026-11-30 13:10:06",
-    "end": "2027-01-12 15:59:00",
-    "tz": "KST",
-    "is_new": false,
-    "is_rerun": true,
-    "type": "복각",
-    "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/28/57039560cc06455da7db6bfaf37de230_7788377046582626342.png",
-    "source": "HoYoLAB 공식 공지",
-    "source_label": "HoYoLAB 공식 공지",
-    "source_url": "https://www.hoyolab.com/article/47607045",
-    "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "game_id": "nte",
-    "game_name": "이환",
-    "title": "한정 S급 캐릭터 「카오스」 복각 예정",
-    "characters": [
-     "카오스",
-     "돌아올 수 없는 길",
-     "만인의 갈망",
-     "지금 거신 번호는"
-    ],
-    "new_characters": null,
-    "rerun_characters": [
-     "카오스",
-     "돌아올 수 없는 길",
-     "만인의 갈망",
-     "지금 거신 번호는"
-    ],
-    "featured_character": "카오스",
-    "featured_character_id": null,
-    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjExMjZfMjE2/MDAxNzk1NjkxNTY2MzA3.qKwF5On72OFUByfX6ETTqJ_hopnjcOQLfm1ZZ8kaWfkg.H6S_Lz5Hm-Y3Q2hIZE1XWJX5lTTem_X3IUIKOSRIhrIg.JPEG/1920x1080-KR.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "start": "2026-12-02",
-    "end": "2026-12-23",
-    "tz": "KST",
-    "is_new": false,
-    "is_rerun": true,
-    "type": "복각",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjExMjZfMjE2/MDAxNzk1NjkxNTY2MzA3.qKwF5On72OFUByfX6ETTqJ_hopnjcOQLfm1ZZ8kaWfkg.H6S_Lz5Hm-Y3Q2hIZE1XWJX5lTTem_X3IUIKOSRIhrIg.JPEG/1920x1080-KR.jpg",
-    "source": "네이버 게임 라운지 공식 GM 공지",
-    "source_label": "네이버 게임 라운지 공식 공지",
-    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8526215",
-    "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "game_id": "trickcal",
-    "game_name": "트릭컬 리바이브",
-    "title": "신규 캐릭터 「머피」 픽업",
-    "characters": [
-     "머피"
-    ],
-    "new_characters": [
-     "머피"
-    ],
-    "rerun_characters": null,
-    "featured_character": "머피",
-    "featured_character_id": "trickcal-6bff4f1fa3",
-    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjM5/MDAxNzk2NzEzMDIwNjg4.ivE4j60KnWqu5mccyl3LgyUd15W6gmJXy9NbmaKwc-wg.rtHFpX8fgPyE4MK9rUCSB3pJTK744z_5eu_FzhEyfMQg.GIF/3.gif",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "start": "2026-12-10",
-    "end": "2026-12-17",
-    "tz": "KST",
-    "is_new": true,
-    "is_rerun": false,
-    "type": "신규",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjM5/MDAxNzk2NzEzMDIwNjg4.ivE4j60KnWqu5mccyl3LgyUd15W6gmJXy9NbmaKwc-wg.rtHFpX8fgPyE4MK9rUCSB3pJTK744z_5eu_FzhEyfMQg.GIF/3.gif",
-    "source": "네이버 게임 라운지 공식 GM 공지",
-    "source_label": "네이버 게임 라운지 공식 공지",
-    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8560498",
-    "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
+    "last_updated": "2027-01-01T02:15:25+09:00"
    },
    {
     "game_id": "genshin",
@@ -5360,18 +491,18 @@
      "y": 50.0
     },
     "portrait_zoom": 1.0,
-    "start": "2026-12-13 23:00:00",
+    "start": "2026-12-14 12:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
-    "is_new": true,
-    "is_rerun": false,
-    "type": "신규",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
     "image": null,
     "source": "호요버스 공식 인게임 공지",
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47788145",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-31T15:30:58+09:00"
+    "last_updated": "2027-01-01T02:15:25+09:00"
    },
    {
     "game_id": "genshin",
@@ -5399,18 +530,18 @@
      "y": 50.0
     },
     "portrait_zoom": 1.0,
-    "start": "2026-12-13 23:00:00",
+    "start": "2026-12-14 12:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
-    "is_new": true,
-    "is_rerun": false,
-    "type": "신규",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
     "image": null,
     "source": "호요버스 공식 인게임 공지",
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47788145",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-31T15:30:58+09:00"
+    "last_updated": "2027-01-01T02:15:25+09:00"
    },
    {
     "game_id": "starrail",
@@ -5439,47 +570,18 @@
     "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/a1c7ff0ea84400e6f8bf64a21e99a8aa_5914904343105920875.jpg",
     "portrait_focus": null,
     "portrait_zoom": null,
-    "start": "2026-12-22 01:00:00",
+    "start": "2026-12-22 14:00:00",
     "end": "2027-01-13 11:59:00",
     "tz": "UTC+8",
-    "is_new": true,
-    "is_rerun": false,
-    "type": "신규",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
     "image": null,
     "source": "호요버스 공식 인게임 공지",
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47904098",
     "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-    "last_updated": "2026-12-31T15:30:58+09:00"
-   },
-   {
-    "game_id": "starrail",
-    "game_name": "붕괴: 스타레일",
-    "title": "신규 캐릭터 「아스트라 야오」 픽업",
-    "characters": [
-     "아스트라 야오"
-    ],
-    "new_characters": [
-     "아스트라 야오"
-    ],
-    "rerun_characters": null,
-    "featured_character": "아스트라 야오",
-    "featured_character_id": "starrail-5d50328471",
-    "portrait_url": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
-    "portrait_focus": null,
-    "portrait_zoom": null,
-    "start": "2026-12-22 01:00:00",
-    "end": "2027-01-13 11:59:00",
-    "tz": "UTC+8",
-    "is_new": true,
-    "is_rerun": false,
-    "type": "신규",
-    "image": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
-    "source": "호요버스 공식 인게임 공지",
-    "source_label": "호요버스 공식 인게임 공지",
-    "source_url": "https://www.hoyolab.com/article/47904098",
-    "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
+    "last_updated": "2027-01-01T02:15:25+09:00"
    },
    {
     "game_id": "nte",
@@ -5512,7 +614,77 @@
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/NTE/board/detail/8608972",
     "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
+    "last_updated": "2027-01-01T02:15:25+09:00"
+   },
+   {
+    "game_id": "genshin",
+    "game_name": "원신",
+    "title": "「천사의 묵상곡」 기원: 「마음의 소리·니콜(불)」 확률 UP!",
+    "characters": [
+     "니콜",
+     "프루네",
+     "토마",
+     "노엘"
+    ],
+    "new_characters": null,
+    "rerun_characters": [
+     "니콜",
+     "프루네",
+     "토마",
+     "노엘"
+    ],
+    "featured_character": "니콜",
+    "featured_character_id": null,
+    "portrait_url": null,
+    "portrait_focus": null,
+    "portrait_zoom": null,
+    "start": "2026-12-31 16:00:00",
+    "end": "2027-01-26 14:59:59",
+    "tz": "UTC+8",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
+    "image": null,
+    "source": "호요버스 공식 인게임 공지",
+    "source_label": "호요버스 공식 인게임 공지",
+    "source_url": "https://www.hoyolab.com/article/48001187",
+    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
+    "last_updated": "2027-01-01T02:15:25+09:00"
+   },
+   {
+    "game_id": "genshin",
+    "game_name": "원신",
+    "title": "「북풍의 승전가」 기원: 「북풍 기사·바르카(바람)」 확률 UP!",
+    "characters": [
+     "바르카",
+     "프루네",
+     "토마",
+     "노엘"
+    ],
+    "new_characters": null,
+    "rerun_characters": [
+     "바르카",
+     "프루네",
+     "토마",
+     "노엘"
+    ],
+    "featured_character": "바르카",
+    "featured_character_id": null,
+    "portrait_url": null,
+    "portrait_focus": null,
+    "portrait_zoom": null,
+    "start": "2026-12-31 16:00:00",
+    "end": "2027-01-26 14:59:59",
+    "tz": "UTC+8",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
+    "image": null,
+    "source": "호요버스 공식 인게임 공지",
+    "source_label": "호요버스 공식 인게임 공지",
+    "source_url": "https://www.hoyolab.com/article/48001187",
+    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
+    "last_updated": "2027-01-01T02:15:25+09:00"
    },
    {
     "game_id": "trickcal",
@@ -5526,22 +698,22 @@
     ],
     "rerun_characters": null,
     "featured_character": "크레페",
-    "featured_character_id": "trickcal-1dc87b3c3e",
+    "featured_character_id": null,
     "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
     "portrait_focus": null,
     "portrait_zoom": null,
-    "start": "2026-12-24",
-    "end": "2026-12-31",
+    "start": "2027-12-24",
+    "end": "2027-12-31",
     "tz": "KST",
-    "is_new": true,
-    "is_rerun": false,
-    "type": "신규",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
     "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
     "source": "네이버 게임 라운지 공식 GM 공지",
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
     "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
+    "last_updated": "2027-01-01T02:15:25+09:00"
    },
    {
     "game_id": "trickcal",
@@ -5559,18 +731,272 @@
     "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjlfNTkg/MDAxNzk4NTI4MzY2Njg1.bPGZ8QAdq75hA8rESQFISVf9ZlqO3JYSvouUebGy_Dog.PMt5mKT4_hEzSrdhoVo9jjT-tnXgefzcinE8Ux1LSyAg.GIF/7.gif",
     "portrait_focus": null,
     "portrait_zoom": null,
-    "start": "2026-12-31",
-    "end": "2027-01-28",
+    "start": "2027-12-31",
+    "end": "2028-01-28",
     "tz": "KST",
-    "is_new": true,
-    "is_rerun": false,
-    "type": "신규",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
     "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjlfNTkg/MDAxNzk4NTI4MzY2Njg1.bPGZ8QAdq75hA8rESQFISVf9ZlqO3JYSvouUebGy_Dog.PMt5mKT4_hEzSrdhoVo9jjT-tnXgefzcinE8Ux1LSyAg.GIF/7.gif",
     "source": "네이버 게임 라운지 공식 GM 공지",
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8638594",
     "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
+    "last_updated": "2027-01-01T02:15:25+09:00"
+   }
+  ],
+  "all": [
+   {
+    "game_id": "zzz",
+    "game_name": "젠레스 존 제로",
+    "title": "3.4 버전 기간 한정 채널",
+    "characters": [
+     "태양을 가져온 자",
+     "로빈"
+    ],
+    "new_characters": [
+     "태양을 가져온 자",
+     "로빈"
+    ],
+    "rerun_characters": null,
+    "featured_character": "태양을 가져온 자",
+    "featured_character_id": "zzz-955c3fffe6",
+    "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/22/a5c9738660481e1d46cbfc8658ce5ad7_5106342027683263314.jpg",
+    "portrait_focus": null,
+    "portrait_zoom": null,
+    "start": "2026-11-30 13:10:06",
+    "end": "2027-01-12 15:59:00",
+    "tz": "KST",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
+    "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/28/57039560cc06455da7db6bfaf37de230_7788377046582626342.png",
+    "source": "HoYoLAB 공식 공지",
+    "source_label": "HoYoLAB 공식 공지",
+    "source_url": "https://www.hoyolab.com/article/47607045",
+    "api_source": null,
+    "last_updated": "2027-01-01T02:15:25+09:00"
+   },
+   {
+    "game_id": "genshin",
+    "game_name": "원신",
+    "title": "「극야의 첫 여명」 기원: 「부활한 얼음 왕관·아나스타샤(얼음)」 확률 UP!",
+    "characters": [
+     "아나스타샤",
+     "알료샤",
+     "레일라",
+     "설탕"
+    ],
+    "new_characters": [
+     "아나스타샤"
+    ],
+    "rerun_characters": [
+     "알료샤",
+     "레일라",
+     "설탕"
+    ],
+    "featured_character": "아나스타샤",
+    "featured_character_id": "genshin-anastasia",
+    "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/genshin-anastasia-face.png",
+    "portrait_focus": {
+     "x": 50.0,
+     "y": 50.0
+    },
+    "portrait_zoom": 1.0,
+    "start": "2026-12-14 12:00:00",
+    "end": "2027-01-05 17:59:00",
+    "tz": "UTC+8",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
+    "image": null,
+    "source": "호요버스 공식 인게임 공지",
+    "source_label": "호요버스 공식 인게임 공지",
+    "source_url": "https://www.hoyolab.com/article/47788145",
+    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
+    "last_updated": "2027-01-01T02:15:25+09:00"
+   },
+   {
+    "game_id": "genshin",
+    "game_name": "원신",
+    "title": "「별을 섬기는 자」 기원: 「여왕의 그림자·다니카(번개)」 확률 UP!",
+    "characters": [
+     "다니카",
+     "알료샤",
+     "레일라",
+     "설탕"
+    ],
+    "new_characters": [
+     "다니카"
+    ],
+    "rerun_characters": [
+     "알료샤",
+     "레일라",
+     "설탕"
+    ],
+    "featured_character": "다니카",
+    "featured_character_id": "genshin-danika",
+    "portrait_url": "https://suhaku.github.io/hamo-trend/data/portraits/genshin-danika-face.png",
+    "portrait_focus": {
+     "x": 50.0,
+     "y": 50.0
+    },
+    "portrait_zoom": 1.0,
+    "start": "2026-12-14 12:00:00",
+    "end": "2027-01-05 17:59:00",
+    "tz": "UTC+8",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
+    "image": null,
+    "source": "호요버스 공식 인게임 공지",
+    "source_label": "호요버스 공식 인게임 공지",
+    "source_url": "https://www.hoyolab.com/article/47788145",
+    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
+    "last_updated": "2027-01-01T02:15:25+09:00"
+   },
+   {
+    "game_id": "starrail",
+    "game_name": "붕괴: 스타레일",
+    "title": "4.8 버전 이벤트 워프 (1)",
+    "characters": [
+     "엘렌",
+     "아스트라 야오",
+     "나타샤",
+     "페라",
+     "한아",
+     "로빈•서머레토"
+    ],
+    "new_characters": [
+     "엘렌",
+     "아스트라 야오"
+    ],
+    "rerun_characters": [
+     "나타샤",
+     "페라",
+     "한아",
+     "로빈•서머레토"
+    ],
+    "featured_character": "엘렌",
+    "featured_character_id": "starrail-bcb225e9c4",
+    "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/a1c7ff0ea84400e6f8bf64a21e99a8aa_5914904343105920875.jpg",
+    "portrait_focus": null,
+    "portrait_zoom": null,
+    "start": "2026-12-22 14:00:00",
+    "end": "2027-01-13 11:59:00",
+    "tz": "UTC+8",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
+    "image": null,
+    "source": "호요버스 공식 인게임 공지",
+    "source_label": "호요버스 공식 인게임 공지",
+    "source_url": "https://www.hoyolab.com/article/47904098",
+    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
+    "last_updated": "2027-01-01T02:15:25+09:00"
+   },
+   {
+    "game_id": "nte",
+    "game_name": "이환",
+    "title": "한정 S급 캐릭터 「일로이」 기간 한정 복각!",
+    "characters": [
+     "일로이",
+     "생명선",
+     "금기의 문"
+    ],
+    "new_characters": null,
+    "rerun_characters": [
+     "일로이",
+     "생명선",
+     "금기의 문"
+    ],
+    "featured_character": "일로이",
+    "featured_character_id": null,
+    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjFfMTQ5/MDAxNzk3ODIwMjM3ODYw.SIz6dYScxPKpHcSh3gAZHXDWiuzPvuIiovAPZoI_kAEg.OBq5WPHerlrHqxIPaqaCy86ztaw-KpNAdl2wigGH80Eg.JPEG/1920X1080-KR.jpg",
+    "portrait_focus": null,
+    "portrait_zoom": null,
+    "start": "2026-12-23",
+    "end": "2027-01-13",
+    "tz": "KST",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjFfMTQ5/MDAxNzk3ODIwMjM3ODYw.SIz6dYScxPKpHcSh3gAZHXDWiuzPvuIiovAPZoI_kAEg.OBq5WPHerlrHqxIPaqaCy86ztaw-KpNAdl2wigGH80Eg.JPEG/1920X1080-KR.jpg",
+    "source": "네이버 게임 라운지 공식 GM 공지",
+    "source_label": "네이버 게임 라운지 공식 공지",
+    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8608972",
+    "api_source": null,
+    "last_updated": "2027-01-01T02:15:25+09:00"
+   },
+   {
+    "game_id": "genshin",
+    "game_name": "원신",
+    "title": "「천사의 묵상곡」 기원: 「마음의 소리·니콜(불)」 확률 UP!",
+    "characters": [
+     "니콜",
+     "프루네",
+     "토마",
+     "노엘"
+    ],
+    "new_characters": null,
+    "rerun_characters": [
+     "니콜",
+     "프루네",
+     "토마",
+     "노엘"
+    ],
+    "featured_character": "니콜",
+    "featured_character_id": null,
+    "portrait_url": null,
+    "portrait_focus": null,
+    "portrait_zoom": null,
+    "start": "2026-12-31 16:00:00",
+    "end": "2027-01-26 14:59:59",
+    "tz": "UTC+8",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
+    "image": null,
+    "source": "호요버스 공식 인게임 공지",
+    "source_label": "호요버스 공식 인게임 공지",
+    "source_url": "https://www.hoyolab.com/article/48001187",
+    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
+    "last_updated": "2027-01-01T02:15:25+09:00"
+   },
+   {
+    "game_id": "genshin",
+    "game_name": "원신",
+    "title": "「북풍의 승전가」 기원: 「북풍 기사·바르카(바람)」 확률 UP!",
+    "characters": [
+     "바르카",
+     "프루네",
+     "토마",
+     "노엘"
+    ],
+    "new_characters": null,
+    "rerun_characters": [
+     "바르카",
+     "프루네",
+     "토마",
+     "노엘"
+    ],
+    "featured_character": "바르카",
+    "featured_character_id": null,
+    "portrait_url": null,
+    "portrait_focus": null,
+    "portrait_zoom": null,
+    "start": "2026-12-31 16:00:00",
+    "end": "2027-01-26 14:59:59",
+    "tz": "UTC+8",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
+    "image": null,
+    "source": "호요버스 공식 인게임 공지",
+    "source_label": "호요버스 공식 인게임 공지",
+    "source_url": "https://www.hoyolab.com/article/48001187",
+    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
+    "last_updated": "2027-01-01T02:15:25+09:00"
    },
    {
     "game_id": "zzz",
@@ -5594,15 +1020,73 @@
     "start": "2027-01-01 13:00:00",
     "end": "2027-01-21 15:59:00",
     "tz": "KST",
-    "is_new": false,
-    "is_rerun": true,
-    "type": "복각",
+    "is_new": true,
+    "is_rerun": false,
+    "type": "신규",
     "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/1eb594ed513e85ce58b135eb83fd49dd_3037125135268583375.jpg",
     "source": "HoYoLAB 공식 공지",
     "source_label": "HoYoLAB 공식 공지",
     "source_url": "https://www.hoyolab.com/article/47989076",
     "api_source": null,
-    "last_updated": "2026-12-31T15:30:58+09:00"
+    "last_updated": "2027-01-01T02:15:25+09:00"
+   },
+   {
+    "game_id": "trickcal",
+    "game_name": "트릭컬 리바이브",
+    "title": "[이벤트] [테마 사복] 5종 할인&특별 픽업 사도 모집 진행 안내(~12월 31일)",
+    "characters": [
+     "크레페"
+    ],
+    "new_characters": [
+     "크레페"
+    ],
+    "rerun_characters": null,
+    "featured_character": "크레페",
+    "featured_character_id": null,
+    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
+    "portrait_focus": null,
+    "portrait_zoom": null,
+    "start": "2027-12-24",
+    "end": "2027-12-31",
+    "tz": "KST",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
+    "source": "네이버 게임 라운지 공식 GM 공지",
+    "source_label": "네이버 게임 라운지 공식 공지",
+    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
+    "api_source": null,
+    "last_updated": "2027-01-01T02:15:25+09:00"
+   },
+   {
+    "game_id": "trickcal",
+    "game_name": "트릭컬 리바이브",
+    "title": "[이벤트] 신규 픽업 엘다인 사도 모집 진행 예정 안내(~1월 28일)",
+    "characters": [
+     "아르엘"
+    ],
+    "new_characters": [
+     "아르엘"
+    ],
+    "rerun_characters": null,
+    "featured_character": "아르엘",
+    "featured_character_id": "trickcal-634b17fff5",
+    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjlfNTkg/MDAxNzk4NTI4MzY2Njg1.bPGZ8QAdq75hA8rESQFISVf9ZlqO3JYSvouUebGy_Dog.PMt5mKT4_hEzSrdhoVo9jjT-tnXgefzcinE8Ux1LSyAg.GIF/7.gif",
+    "portrait_focus": null,
+    "portrait_zoom": null,
+    "start": "2027-12-31",
+    "end": "2028-01-28",
+    "tz": "KST",
+    "is_new": false,
+    "is_rerun": true,
+    "type": "복각",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjlfNTkg/MDAxNzk4NTI4MzY2Njg1.bPGZ8QAdq75hA8rESQFISVf9ZlqO3JYSvouUebGy_Dog.PMt5mKT4_hEzSrdhoVo9jjT-tnXgefzcinE8Ux1LSyAg.GIF/7.gif",
+    "source": "네이버 게임 라운지 공식 GM 공지",
+    "source_label": "네이버 게임 라운지 공식 공지",
+    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8638594",
+    "api_source": null,
+    "last_updated": "2027-01-01T02:15:25+09:00"
    }
   ]
  },
@@ -5658,15 +1142,6 @@
   }
  ],
  "errors": [
-  "genshin.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-  "zzz.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCmry1hfaRHI_iTfxUMhC8mA",
-  "wuwa.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCKuq0c-RXYaulECSuu5hFug",
-  "nikke.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-  "trickcal.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCI37oS0O5OlmQNeiyIywEAQ",
-  "nte.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC0042GfGERAl0AzXR0j8TPA",
-  "endfield.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ",
-  "priconne.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCF8zvIqu8LyXVfo6yHyqShA",
-  "bangdream.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCN-bFIdJM0gQlgX7h6LKcZA",
   "override skipped (in roster): starrail-aha",
   "override skipped (in roster): zzz-severian",
   "override skipped (in roster): wuwa-lily",
