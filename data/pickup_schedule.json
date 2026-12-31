@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2027-01-01T02:15:25+09:00",
+ "generated_at": "2027-01-01T08:39:21+09:00",
  "month": "2027-01",
  "rule": "공식 공지만 · 시작/종료/출처 필수 · 신규 중심, 복각은 따로 표시",
  "items": [
@@ -34,7 +34,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47989076",
    "api_source": null,
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   }
  ],
  "reruns": [
@@ -67,7 +67,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47607045",
    "api_source": null,
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "genshin",
@@ -106,7 +106,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47788145",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "genshin",
@@ -145,7 +145,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47788145",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "starrail",
@@ -185,7 +185,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47904098",
    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "nte",
@@ -218,7 +218,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8608972",
    "api_source": null,
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "genshin",
@@ -253,7 +253,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/48001187",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "genshin",
@@ -288,7 +288,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/48001187",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "trickcal",
@@ -297,10 +297,10 @@
    "characters": [
     "크레페"
    ],
-   "new_characters": [
+   "new_characters": null,
+   "rerun_characters": [
     "크레페"
    ],
-   "rerun_characters": null,
    "featured_character": "크레페",
    "featured_character_id": null,
    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
@@ -317,7 +317,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
    "api_source": null,
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "trickcal",
@@ -346,7 +346,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8638594",
    "api_source": null,
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   }
  ],
  "all": [
@@ -379,7 +379,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47607045",
    "api_source": null,
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "genshin",
@@ -418,7 +418,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47788145",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "genshin",
@@ -457,7 +457,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47788145",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "starrail",
@@ -497,7 +497,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/47904098",
    "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "nte",
@@ -530,7 +530,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/NTE/board/detail/8608972",
    "api_source": null,
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "genshin",
@@ -565,7 +565,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/48001187",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "genshin",
@@ -600,7 +600,7 @@
    "source_label": "호요버스 공식 인게임 공지",
    "source_url": "https://www.hoyolab.com/article/48001187",
    "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "zzz",
@@ -632,7 +632,7 @@
    "source_label": "HoYoLAB 공식 공지",
    "source_url": "https://www.hoyolab.com/article/47989076",
    "api_source": null,
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "trickcal",
@@ -641,10 +641,10 @@
    "characters": [
     "크레페"
    ],
-   "new_characters": [
+   "new_characters": null,
+   "rerun_characters": [
     "크레페"
    ],
-   "rerun_characters": null,
    "featured_character": "크레페",
    "featured_character_id": null,
    "portrait_url": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMTcg/MDAxNzk3OTIyNTc3MTgz.-lAWhRtoOJoSMEC3Vl7LxYZqaKamxUkY-xS95WSyvXEg.hpgssdvTtQQjgz4LIkjLX6aTR1GV-d7GAPp8ZaEn7-8g.GIF/4.gif",
@@ -661,7 +661,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
    "api_source": null,
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   },
   {
    "game_id": "trickcal",
@@ -690,7 +690,7 @@
    "source_label": "네이버 게임 라운지 공식 공지",
    "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8638594",
    "api_source": null,
-   "last_updated": "2027-01-01T02:15:25+09:00"
+   "last_updated": "2027-01-01T08:39:21+09:00"
   }
  ]
 }
