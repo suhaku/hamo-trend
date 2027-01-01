@@ -10,13 +10,13 @@
  "is_rerun": false,
  "reveal_date": "2026-10-24",
  "first_seen_at": "2027-01-01T02:19:32+09:00",
- "last_seen_at": "2027-01-02T02:33:19+09:00",
- "alltime_rank": 3,
- "peak_pv_views": 148177.0,
- "peak_lift": 6.457,
+ "last_seen_at": "2027-01-02T08:48:09+09:00",
+ "alltime_rank": 2,
+ "peak_pv_views": 153012.0,
+ "peak_lift": 6.647,
  "peak_trends": null,
  "recorded_deltas": {
-  "d24h": 23928.0,
+  "d24h": 24835.0,
   "d7d": null,
   "d30d": null
  },
@@ -40,6 +40,11 @@
    "at": "2027-01-02T02:33:19+09:00",
    "video_id": "AToSQwNKeuQ",
    "views": 148177.0
+  },
+  {
+   "at": "2027-01-02T08:48:09+09:00",
+   "video_id": "AToSQwNKeuQ",
+   "views": 153012.0
   }
  ],
  "pv_series_by_video": [
@@ -62,6 +67,10 @@
     {
      "at": "2027-01-02T02:33:19+09:00",
      "views": 148177.0
+    },
+    {
+     "at": "2027-01-02T08:48:09+09:00",
+     "views": 153012.0
     }
    ]
   }
@@ -80,22 +89,22 @@
    "alltime_rank": 1
   },
   {
-   "character_id": "zzz-severian",
-   "name": {
-    "ko": "세베리안",
-    "en": null
-   },
-   "peak_pv_views": 151131.0,
-   "alltime_rank": 2
-  },
-  {
    "character_id": "zzz-0bd5d71ad0",
    "name": {
     "ko": "카프카",
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 148177.0,
+   "peak_pv_views": 153012.0,
+   "alltime_rank": 2
+  },
+  {
+   "character_id": "zzz-severian",
+   "name": {
+    "ko": "세베리안",
+    "en": null
+   },
+   "peak_pv_views": 151131.0,
    "alltime_rank": 3
   },
   {
@@ -118,8 +127,8 @@
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 148177,
-  "lift_vs_game_baseline": 6.457,
+  "absolute_views": 153012,
+  "lift_vs_game_baseline": 6.647,
   "growth_rate_7d": null,
   "related_posts": [
    {
@@ -128,7 +137,7 @@
     "published": "Fri, 1 Jan 2027 11:50:45 +0900"
    }
   ],
-  "last_updated": "2027-01-02T02:33:19+09:00",
+  "last_updated": "2027-01-02T08:48:09+09:00",
   "note": "current score does not include all-time records"
  }
 }
