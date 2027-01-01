@@ -1,9 +1,49 @@
 {
  "status": "ok",
  "month": "2027-01",
- "generated_at": "2027-01-01T16:00:05+09:00",
+ "generated_at": "2027-01-02T02:29:16+09:00",
  "rule": "이번 달 공식 공개된 신규 캐릭터만 (복각·기존 캐릭터 제외)",
  "items": [
+  {
+   "id": "endfield-6fce39a926",
+   "game_id": "endfield",
+   "game_name": "명일방주: 엔드필드",
+   "name": {
+    "ko": "와파린",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "와파린"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2027-01-01",
+   "reveal_note": null,
+   "month_reason": "이달 공개",
+   "release_date": null,
+   "release_note": null,
+   "status": "revealed",
+   "illustration_url": "https://i.ytimg.com/vi/vTO5qhlbSWI/hqdefault.jpg",
+   "portrait_url": "https://i.ytimg.com/vi/vTO5qhlbSWI/hqdefault.jpg",
+   "portrait_focus": null,
+   "portrait_zoom": null,
+   "source_urls": [
+    "https://www.youtube.com/shorts/vTO5qhlbSWI",
+    "https://www.youtube.com/shorts/F8Z6-jLOlnA"
+   ],
+   "source_url": "https://www.youtube.com/shorts/vTO5qhlbSWI",
+   "source_label": null,
+   "pickup": null,
+   "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
+   "is_new": true,
+   "last_updated": "2027-01-02T02:29:16+09:00",
+   "related_posts": [],
+   "x_top_post_url": null,
+   "x_status": "데이터 없음"
+  },
   {
    "id": "zzz-0bd5d71ad0",
    "game_id": "zzz",
@@ -54,22 +94,17 @@
    },
    "verification": "auto_official_reveal: HoYoLAB 공식 캐릭터 소개",
    "is_new": true,
-   "last_updated": "2027-01-01T16:00:05+09:00",
+   "last_updated": "2027-01-02T02:29:16+09:00",
    "related_posts": [
     {
      "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
      "url": "https://news84034.tistory.com/133",
      "published": "Fri, 1 Jan 2027 11:50:45 +0900"
-    },
-    {
-     "title": "젠레스 존 제로 카프카 1월 1일 오후 1시 픽업 시작 | 앨리스 복각은 1월 12일, 카프카는 1월 21일까지",
-     "url": "https://news84034.tistory.com/125",
-     "published": "Tue, 29 Dec 2026 15:20:45 +0900"
     }
    ],
    "x_top_post_url": null,
    "x_status": "데이터 없음"
   }
  ],
- "count": 1
+ "count": 2
 }

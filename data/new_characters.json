@@ -52,7 +52,7 @@
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg"
    },
    "pickup": {
-    "start": "2026-12-13 23:00:00",
+    "start": "2026-12-14 12:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -115,7 +115,7 @@
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg"
    },
    "pickup": {
-    "start": "2026-12-13 23:00:00",
+    "start": "2026-12-14 12:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -213,7 +213,7 @@
     "url": "https://www.youtube.com/watch?v=AToSQwNKeuQ",
     "thumb": "https://i.ytimg.com/vi/AToSQwNKeuQ/hqdefault.jpg",
     "published": "2026-12-28T13:00:01+09:00",
-    "views": 128177,
+    "views": 148177,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmry1hfaRHI_iTfxUMhC8mA"
    },
@@ -494,7 +494,7 @@
     "url": "https://www.youtube.com/shorts/MlASQ4OZV7w",
     "thumb": "https://i.ytimg.com/vi/MlASQ4OZV7w/hqdefault.jpg",
     "published": "2026-12-20T17:10:07+09:00",
-    "views": 3630,
+    "views": 3659,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0042GfGERAl0AzXR0j8TPA"
    }
@@ -641,7 +641,7 @@
     "url": "https://www.youtube.com/shorts/rE0sntJ15Tw",
     "thumb": "https://i.ytimg.com/vi/rE0sntJ15Tw/hqdefault.jpg",
     "published": "2026-12-16T12:00:00+09:00",
-    "views": 24794,
+    "views": 24852,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
    },
@@ -688,7 +688,7 @@
     "url": "https://www.youtube.com/shorts/UIMRgRR0Uls",
     "thumb": "https://i.ytimg.com/vi/UIMRgRR0Uls/hqdefault.jpg",
     "published": "2026-12-17T12:00:11+09:00",
-    "views": 12828,
+    "views": 12862,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw"
    },
@@ -858,12 +858,48 @@
     "url": "https://www.youtube.com/shorts/IwIT-bugmVE",
     "thumb": "https://i.ytimg.com/vi/IwIT-bugmVE/hqdefault.jpg",
     "published": "2026-12-30T17:00:44+09:00",
-    "views": 44500,
+    "views": 47553,
     "channel_region": "Global",
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw"
    }
+  },
+  {
+   "id": "endfield-6fce39a926",
+   "game_id": "endfield",
+   "name": {
+    "ko": "와파린",
+    "en": null,
+    "ja": null
+   },
+   "aliases": {
+    "ko": [
+     "와파린"
+    ],
+    "en": [],
+    "ja": []
+   },
+   "reveal_date": "2027-01-01",
+   "status": "revealed",
+   "illustration_url": "https://i.ytimg.com/vi/vTO5qhlbSWI/hqdefault.jpg",
+   "source_urls": [
+    "https://www.youtube.com/shorts/vTO5qhlbSWI",
+    "https://www.youtube.com/shorts/F8Z6-jLOlnA"
+   ],
+   "is_new": true,
+   "active": true,
+   "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
+   "pv_cache": {
+    "id": "F8Z6-jLOlnA",
+    "title": null,
+    "url": "https://www.youtube.com/shorts/F8Z6-jLOlnA",
+    "thumb": "https://i.ytimg.com/vi/F8Z6-jLOlnA/hqdefault.jpg",
+    "published": "2027-01-01T12:00:16+09:00",
+    "views": 21994,
+    "channel_region": "Global",
+    "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ"
+   }
   }
  ],
- "last_updated": "2027-01-01T16:00:05+09:00",
+ "last_updated": "2027-01-02T02:29:16+09:00",
  "purged_this_run": []
 }

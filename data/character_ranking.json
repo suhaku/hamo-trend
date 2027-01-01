@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2027-01-01T16:03:58+09:00",
+ "generated_at": "2027-01-02T02:33:19+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -23,8 +23,8 @@
    "score": 100.0,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 128177,
-    "youtube_pv_lift": null,
+    "youtube_pv_views": 148177,
+    "youtube_pv_lift": 6.457,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -37,9 +37,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 128177,
+   "absolute_views": 148177,
    "growth_rate_7d": null,
-   "last_updated": "2027-01-01T16:03:58+09:00",
+   "last_updated": "2027-01-02T02:33:19+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -58,18 +58,13 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": null,
+   "lift_vs_game_baseline": 6.457,
    "pv_video_id": "AToSQwNKeuQ",
    "related_posts": [
     {
      "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
      "url": "https://news84034.tistory.com/133",
      "published": "Fri, 1 Jan 2027 11:50:45 +0900"
-    },
-    {
-     "title": "젠레스 존 제로 카프카 1월 1일 오후 1시 픽업 시작 | 앨리스 복각은 1월 12일, 카프카는 1월 21일까지",
-     "url": "https://news84034.tistory.com/125",
-     "published": "Tue, 29 Dec 2026 15:20:45 +0900"
     }
    ],
    "x": {
@@ -77,7 +72,64 @@
    }
   }
  ],
- "held": [],
+ "held": [
+  {
+   "character_id": "endfield-6fce39a926",
+   "name": {
+    "ko": "와파린",
+    "en": null,
+    "ja": null
+   },
+   "game_id": "endfield",
+   "hold": true,
+   "hold_reason": "PV 게시 후 24시간 미만",
+   "rank": null,
+   "score": null,
+   "reliability": 0.5,
+   "signals": {
+    "youtube_pv_views": 21994,
+    "youtube_pv_lift": 1.0,
+    "google_trends": null,
+    "google_trends_lift": null,
+    "x": null,
+    "community": null
+   },
+   "signals_status": {
+    "youtube_pv_views": "ok",
+    "google_trends": "미연동",
+    "x": "데이터 없음",
+    "community": "데이터 없음",
+    "likes_comments": "미연동"
+   },
+   "absolute_views": 21994,
+   "growth_rate_7d": null,
+   "last_updated": "2027-01-02T02:33:19+09:00",
+   "score_raw": 83.98,
+   "coverage": 0.5,
+   "provisional": false,
+   "used_weights": {
+    "youtube_pv": 1.0
+   },
+   "present_signals": [
+    "youtube_pv"
+   ],
+   "signal_scores_0_100": {
+    "youtube_pv": 83.98
+   },
+   "weights_config": {
+    "youtube_pv": 0.35,
+    "google_trends": 0.25,
+    "x": 0.2,
+    "community": 0.2
+   },
+   "lift_vs_game_baseline": 1.0,
+   "pv_video_id": "F8Z6-jLOlnA",
+   "related_posts": [],
+   "x": {
+    "status": "데이터 없음"
+   }
+  }
+ ],
  "all": [
   {
    "character_id": "zzz-0bd5d71ad0",
@@ -93,8 +145,8 @@
    "score": 100.0,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 128177,
-    "youtube_pv_lift": null,
+    "youtube_pv_views": 148177,
+    "youtube_pv_lift": 6.457,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -107,9 +159,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 128177,
+   "absolute_views": 148177,
    "growth_rate_7d": null,
-   "last_updated": "2027-01-01T16:03:58+09:00",
+   "last_updated": "2027-01-02T02:33:19+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -128,20 +180,71 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": null,
+   "lift_vs_game_baseline": 6.457,
    "pv_video_id": "AToSQwNKeuQ",
    "related_posts": [
     {
      "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
      "url": "https://news84034.tistory.com/133",
      "published": "Fri, 1 Jan 2027 11:50:45 +0900"
-    },
-    {
-     "title": "젠레스 존 제로 카프카 1월 1일 오후 1시 픽업 시작 | 앨리스 복각은 1월 12일, 카프카는 1월 21일까지",
-     "url": "https://news84034.tistory.com/125",
-     "published": "Tue, 29 Dec 2026 15:20:45 +0900"
     }
    ],
+   "x": {
+    "status": "데이터 없음"
+   }
+  },
+  {
+   "character_id": "endfield-6fce39a926",
+   "name": {
+    "ko": "와파린",
+    "en": null,
+    "ja": null
+   },
+   "game_id": "endfield",
+   "hold": true,
+   "hold_reason": "PV 게시 후 24시간 미만",
+   "rank": null,
+   "score": null,
+   "reliability": 0.5,
+   "signals": {
+    "youtube_pv_views": 21994,
+    "youtube_pv_lift": 1.0,
+    "google_trends": null,
+    "google_trends_lift": null,
+    "x": null,
+    "community": null
+   },
+   "signals_status": {
+    "youtube_pv_views": "ok",
+    "google_trends": "미연동",
+    "x": "데이터 없음",
+    "community": "데이터 없음",
+    "likes_comments": "미연동"
+   },
+   "absolute_views": 21994,
+   "growth_rate_7d": null,
+   "last_updated": "2027-01-02T02:33:19+09:00",
+   "score_raw": 83.98,
+   "coverage": 0.5,
+   "provisional": false,
+   "used_weights": {
+    "youtube_pv": 1.0
+   },
+   "present_signals": [
+    "youtube_pv"
+   ],
+   "signal_scores_0_100": {
+    "youtube_pv": 83.98
+   },
+   "weights_config": {
+    "youtube_pv": 0.35,
+    "google_trends": 0.25,
+    "x": 0.2,
+    "community": 0.2
+   },
+   "lift_vs_game_baseline": 1.0,
+   "pv_video_id": "F8Z6-jLOlnA",
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }

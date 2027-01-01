@@ -1,0 +1,111 @@
+{
+ "character_id": "endfield-6fce39a926",
+ "game_id": "endfield",
+ "name": {
+  "ko": "와파린",
+  "en": null,
+  "ja": null
+ },
+ "is_new": true,
+ "is_rerun": false,
+ "reveal_date": "2027-01-01",
+ "first_seen_at": "2027-01-02T02:33:19+09:00",
+ "last_seen_at": "2027-01-02T02:33:19+09:00",
+ "alltime_rank": 4,
+ "peak_pv_views": 21994.0,
+ "peak_lift": 1.0,
+ "peak_trends": null,
+ "recorded_deltas": {
+  "d24h": null,
+  "d7d": null,
+  "d30d": null
+ },
+ "pv_growth_series": [
+  {
+   "at": "2027-01-02T02:33:19+09:00",
+   "video_id": "F8Z6-jLOlnA",
+   "views": 21994.0
+  }
+ ],
+ "pv_series_by_video": [
+  {
+   "video_id": "F8Z6-jLOlnA",
+   "started_at": "2027-01-02T02:33:19+09:00",
+   "points": [
+    {
+     "at": "2027-01-02T02:33:19+09:00",
+     "views": 21994.0
+    }
+   ]
+  }
+ ],
+ "pv_series_note": "video_id가 바뀌면 새 시리즈. video_id=null은 video_id 기록 이전 스냅샷(다른 PV와 섞어 그리지 말 것).",
+ "trends_series": [],
+ "comparison_to_past_new_chars": [
+  {
+   "character_id": "endfield-642fd4bcd2",
+   "name": {
+    "ko": "케르",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": 51914.0,
+   "alltime_rank": 1
+  },
+  {
+   "character_id": "endfield-mingha",
+   "name": {
+    "ko": "명하",
+    "en": null
+   },
+   "peak_pv_views": 48081.0,
+   "alltime_rank": 2
+  },
+  {
+   "character_id": "endfield-08acc7f607",
+   "name": {
+    "ko": "미미노",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": 37704.0,
+   "alltime_rank": 3
+  },
+  {
+   "character_id": "endfield-6fce39a926",
+   "name": {
+    "ko": "와파린",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": 21994.0,
+   "alltime_rank": 4
+  },
+  {
+   "character_id": "endfield-62afa782ac",
+   "name": {
+    "ko": "케르​",
+    "en": null,
+    "ja": null
+   },
+   "peak_pv_views": 18897.0,
+   "alltime_rank": 5
+  }
+ ],
+ "note": "all-time는 현재 점수에 합산하지 않음. 스냅샷 없는 과거 윈도우는 null.",
+ "current": {
+  "score": null,
+  "score_raw": 83.98,
+  "coverage": 0.5,
+  "reliability": 0.5,
+  "provisional": false,
+  "hold": true,
+  "hold_reason": "PV 게시 후 24시간 미만",
+  "absolute_views": 21994,
+  "lift_vs_game_baseline": 1.0,
+  "growth_rate_7d": null,
+  "related_posts": [],
+  "last_updated": "2027-01-02T02:33:19+09:00",
+  "note": "current score does not include all-time records"
+ }
+}

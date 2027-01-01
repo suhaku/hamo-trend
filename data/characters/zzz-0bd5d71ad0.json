@@ -10,13 +10,13 @@
  "is_rerun": false,
  "reveal_date": "2026-10-24",
  "first_seen_at": "2027-01-01T02:19:32+09:00",
- "last_seen_at": "2027-01-01T16:03:58+09:00",
+ "last_seen_at": "2027-01-02T02:33:19+09:00",
  "alltime_rank": 3,
- "peak_pv_views": 128177.0,
- "peak_lift": 5.713,
+ "peak_pv_views": 148177.0,
+ "peak_lift": 6.457,
  "peak_trends": null,
  "recorded_deltas": {
-  "d24h": 5415.0,
+  "d24h": 23928.0,
   "d7d": null,
   "d30d": null
  },
@@ -35,6 +35,11 @@
    "at": "2027-01-01T16:03:58+09:00",
    "video_id": "AToSQwNKeuQ",
    "views": 128177.0
+  },
+  {
+   "at": "2027-01-02T02:33:19+09:00",
+   "video_id": "AToSQwNKeuQ",
+   "views": 148177.0
   }
  ],
  "pv_series_by_video": [
@@ -53,6 +58,10 @@
     {
      "at": "2027-01-01T16:03:58+09:00",
      "views": 128177.0
+    },
+    {
+     "at": "2027-01-02T02:33:19+09:00",
+     "views": 148177.0
     }
    ]
   }
@@ -86,7 +95,7 @@
     "en": null,
     "ja": null
    },
-   "peak_pv_views": 128177.0,
+   "peak_pv_views": 148177.0,
    "alltime_rank": 3
   },
   {
@@ -109,22 +118,17 @@
   "provisional": true,
   "hold": false,
   "hold_reason": null,
-  "absolute_views": 128177,
-  "lift_vs_game_baseline": null,
+  "absolute_views": 148177,
+  "lift_vs_game_baseline": 6.457,
   "growth_rate_7d": null,
   "related_posts": [
    {
     "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
     "url": "https://news84034.tistory.com/133",
     "published": "Fri, 1 Jan 2027 11:50:45 +0900"
-   },
-   {
-    "title": "젠레스 존 제로 카프카 1월 1일 오후 1시 픽업 시작 | 앨리스 복각은 1월 12일, 카프카는 1월 21일까지",
-    "url": "https://news84034.tistory.com/125",
-    "published": "Tue, 29 Dec 2026 15:20:45 +0900"
    }
   ],
-  "last_updated": "2027-01-01T16:03:58+09:00",
+  "last_updated": "2027-01-02T02:33:19+09:00",
   "note": "current score does not include all-time records"
  }
 }
