@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "month": "2027-01",
- "generated_at": "2027-01-01T08:39:21+09:00",
+ "generated_at": "2027-01-01T16:00:05+09:00",
  "rule": "이번 달 공식 공개된 신규 캐릭터만 (복각·기존 캐릭터 제외)",
  "items": [
   {
@@ -25,7 +25,7 @@
    "month_reason": "이달 픽업",
    "release_date": null,
    "release_note": null,
-   "status": "revealed",
+   "status": "pickup_live",
    "illustration_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/8cc6a7a7a06c581ce5f24cc147d4b6e1_1321115356272761378.jpg",
    "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/8cc6a7a7a06c581ce5f24cc147d4b6e1_1321115356272761378.jpg",
    "portrait_focus": null,
@@ -54,8 +54,13 @@
    },
    "verification": "auto_official_reveal: HoYoLAB 공식 캐릭터 소개",
    "is_new": true,
-   "last_updated": "2027-01-01T08:39:21+09:00",
+   "last_updated": "2027-01-01T16:00:05+09:00",
    "related_posts": [
+    {
+     "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
+     "url": "https://news84034.tistory.com/133",
+     "published": "Fri, 1 Jan 2027 11:50:45 +0900"
+    },
     {
      "title": "젠레스 존 제로 카프카 1월 1일 오후 1시 픽업 시작 | 앨리스 복각은 1월 12일, 카프카는 1월 21일까지",
      "url": "https://news84034.tistory.com/125",

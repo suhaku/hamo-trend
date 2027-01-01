@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2027-01-01T08:42:50+09:00",
+ "generated_at": "2027-01-01T16:03:58+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -24,7 +24,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 128177,
-    "youtube_pv_lift": 5.713,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -39,7 +39,7 @@
    },
    "absolute_views": 128177,
    "growth_rate_7d": null,
-   "last_updated": "2027-01-01T08:42:50+09:00",
+   "last_updated": "2027-01-01T16:03:58+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -58,9 +58,14 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 5.713,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "AToSQwNKeuQ",
    "related_posts": [
+    {
+     "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
+     "url": "https://news84034.tistory.com/133",
+     "published": "Fri, 1 Jan 2027 11:50:45 +0900"
+    },
     {
      "title": "젠레스 존 제로 카프카 1월 1일 오후 1시 픽업 시작 | 앨리스 복각은 1월 12일, 카프카는 1월 21일까지",
      "url": "https://news84034.tistory.com/125",
@@ -89,7 +94,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 128177,
-    "youtube_pv_lift": 5.713,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -104,7 +109,7 @@
    },
    "absolute_views": 128177,
    "growth_rate_7d": null,
-   "last_updated": "2027-01-01T08:42:50+09:00",
+   "last_updated": "2027-01-01T16:03:58+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -123,9 +128,14 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 5.713,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "AToSQwNKeuQ",
    "related_posts": [
+    {
+     "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
+     "url": "https://news84034.tistory.com/133",
+     "published": "Fri, 1 Jan 2027 11:50:45 +0900"
+    },
     {
      "title": "젠레스 존 제로 카프카 1월 1일 오후 1시 픽업 시작 | 앨리스 복각은 1월 12일, 카프카는 1월 21일까지",
      "url": "https://news84034.tistory.com/125",

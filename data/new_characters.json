@@ -52,7 +52,7 @@
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg"
    },
    "pickup": {
-    "start": "2026-12-14 12:00:00",
+    "start": "2026-12-13 23:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -115,7 +115,7 @@
     "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg"
    },
    "pickup": {
-    "start": "2026-12-14 12:00:00",
+    "start": "2026-12-13 23:00:00",
     "end": "2027-01-05 17:59:00",
     "tz": "UTC+8",
     "source_url": "https://www.hoyolab.com/article/47788145",
@@ -193,7 +193,7 @@
     "ja": []
    },
    "reveal_date": "2026-10-24",
-   "status": "revealed",
+   "status": "pickup_live",
    "illustration_url": "https://upload-os-bbs.hoyolab.com/upload/2026/10/09/8cc6a7a7a06c581ce5f24cc147d4b6e1_1321115356272761378.jpg",
    "source_urls": [
     "https://www.hoyolab.com/article/47185592",
@@ -864,6 +864,6 @@
    }
   }
  ],
- "last_updated": "2027-01-01T08:39:21+09:00",
+ "last_updated": "2027-01-01T16:00:05+09:00",
  "purged_this_run": []
 }

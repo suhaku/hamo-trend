@@ -600,6 +600,14 @@
     },
     {
      "character_id": null,
+     "start": "2026-12-31 03:00:00",
+     "end": "2027-01-26 14:59:59",
+     "is_rerun": true,
+     "source_url": "https://www.hoyolab.com/article/48001187",
+     "title": "「천사의 묵상곡」 기원: 「마음의 소리·니콜(불)」 확률 UP!"
+    },
+    {
+     "character_id": null,
      "start": "2026-12-14 12:00:00",
      "end": "2027-01-05 17:59:00",
      "is_rerun": false,
@@ -709,7 +717,7 @@
      "peak_pv_views": 128177.0,
      "peak_lift": 5.713,
      "peak_trends": null,
-     "recorded_delta_24h": 6012.0,
+     "recorded_delta_24h": 5415.0,
      "recorded_delta_7d": null,
      "recorded_delta_30d": null,
      "note": "과거 윈도우 값은 당시 스냅샷이 있을 때만. 소급 추정 없음.",
