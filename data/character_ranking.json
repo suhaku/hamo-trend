@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2027-01-02T08:48:09+09:00",
+ "generated_at": "2027-01-02T15:33:41+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -24,7 +24,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 153012,
-    "youtube_pv_lift": 6.647,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -39,7 +39,7 @@
    },
    "absolute_views": 153012,
    "growth_rate_7d": null,
-   "last_updated": "2027-01-02T08:48:09+09:00",
+   "last_updated": "2027-01-02T15:33:41+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -58,21 +58,13 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 6.647,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "AToSQwNKeuQ",
-   "related_posts": [
-    {
-     "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
-     "url": "https://news84034.tistory.com/133",
-     "published": "Fri, 1 Jan 2027 11:50:45 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
-  }
- ],
- "held": [
+  },
   {
    "character_id": "endfield-6fce39a926",
    "name": {
@@ -81,14 +73,14 @@
     "ja": null
    },
    "game_id": "endfield",
-   "hold": true,
-   "hold_reason": "PV 게시 후 24시간 미만",
-   "rank": null,
-   "score": null,
+   "hold": false,
+   "hold_reason": null,
+   "rank": 2,
+   "score": 84.25,
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 23332,
-    "youtube_pv_lift": 1.0,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -103,10 +95,10 @@
    },
    "absolute_views": 23332,
    "growth_rate_7d": null,
-   "last_updated": "2027-01-02T08:48:09+09:00",
+   "last_updated": "2027-01-02T15:33:41+09:00",
    "score_raw": 84.25,
    "coverage": 0.5,
-   "provisional": false,
+   "provisional": true,
    "used_weights": {
     "youtube_pv": 1.0
    },
@@ -122,7 +114,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.0,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "F8Z6-jLOlnA",
    "related_posts": [],
    "x": {
@@ -130,6 +122,7 @@
    }
   }
  ],
+ "held": [],
  "all": [
   {
    "character_id": "zzz-0bd5d71ad0",
@@ -146,7 +139,7 @@
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 153012,
-    "youtube_pv_lift": 6.647,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -161,7 +154,7 @@
    },
    "absolute_views": 153012,
    "growth_rate_7d": null,
-   "last_updated": "2027-01-02T08:48:09+09:00",
+   "last_updated": "2027-01-02T15:33:41+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -180,15 +173,9 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 6.647,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "AToSQwNKeuQ",
-   "related_posts": [
-    {
-     "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
-     "url": "https://news84034.tistory.com/133",
-     "published": "Fri, 1 Jan 2027 11:50:45 +0900"
-    }
-   ],
+   "related_posts": [],
    "x": {
     "status": "데이터 없음"
    }
@@ -201,14 +188,14 @@
     "ja": null
    },
    "game_id": "endfield",
-   "hold": true,
-   "hold_reason": "PV 게시 후 24시간 미만",
-   "rank": null,
-   "score": null,
+   "hold": false,
+   "hold_reason": null,
+   "rank": 2,
+   "score": 84.25,
    "reliability": 0.5,
    "signals": {
     "youtube_pv_views": 23332,
-    "youtube_pv_lift": 1.0,
+    "youtube_pv_lift": null,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -223,10 +210,10 @@
    },
    "absolute_views": 23332,
    "growth_rate_7d": null,
-   "last_updated": "2027-01-02T08:48:09+09:00",
+   "last_updated": "2027-01-02T15:33:41+09:00",
    "score_raw": 84.25,
    "coverage": 0.5,
-   "provisional": false,
+   "provisional": true,
    "used_weights": {
     "youtube_pv": 1.0
    },
@@ -242,7 +229,7 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": 1.0,
+   "lift_vs_game_baseline": null,
    "pv_video_id": "F8Z6-jLOlnA",
    "related_posts": [],
    "x": {

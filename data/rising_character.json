@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2027-01-02T08:44:10+09:00",
+ "generated_at": "2027-01-02T15:29:52+09:00",
  "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
  "top": {
   "character_id": "zzz-0bd5d71ad0",
@@ -16,7 +16,7 @@
   "growth_window": "24h",
   "absolute_views": 153012,
   "hold": false,
-  "last_updated": "2027-01-02T08:44:10+09:00",
+  "last_updated": "2027-01-02T15:29:52+09:00",
   "rank": 1
  },
  "ranking": [
@@ -34,7 +34,7 @@
    "growth_window": "24h",
    "absolute_views": 153012,
    "hold": false,
-   "last_updated": "2027-01-02T08:44:10+09:00",
+   "last_updated": "2027-01-02T15:29:52+09:00",
    "rank": 1
   }
  ]
