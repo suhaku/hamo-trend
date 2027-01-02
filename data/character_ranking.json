@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2027-01-02T15:33:41+09:00",
+ "generated_at": "2027-01-03T01:23:45+09:00",
  "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
  "weights": {
   "youtube_pv": 0.35,
@@ -23,8 +23,8 @@
    "score": 100.0,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 153012,
-    "youtube_pv_lift": null,
+    "youtube_pv_views": 176548,
+    "youtube_pv_lift": 7.663,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -37,9 +37,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 153012,
+   "absolute_views": 176548,
    "growth_rate_7d": null,
-   "last_updated": "2027-01-02T15:33:41+09:00",
+   "last_updated": "2027-01-03T01:23:45+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -58,9 +58,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": null,
+   "lift_vs_game_baseline": 7.663,
    "pv_video_id": "AToSQwNKeuQ",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
+     "url": "https://news84034.tistory.com/133",
+     "published": "Fri, 1 Jan 2027 11:50:45 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -76,11 +82,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 2,
-   "score": 84.25,
+   "score": 84.06,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 23332,
-    "youtube_pv_lift": null,
+    "youtube_pv_views": 25718,
+    "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -93,10 +99,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 23332,
+   "absolute_views": 25718,
    "growth_rate_7d": null,
-   "last_updated": "2027-01-02T15:33:41+09:00",
-   "score_raw": 84.25,
+   "last_updated": "2027-01-03T01:23:45+09:00",
+   "score_raw": 84.06,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -106,7 +112,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 84.25
+    "youtube_pv": 84.06
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -114,9 +120,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": null,
+   "lift_vs_game_baseline": 1.0,
    "pv_video_id": "F8Z6-jLOlnA",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "엔드필드 2.0 와파린 픽업 1월 7일 시작 | 코드 ENDFIELDV2는 점검 전까지, 무료 6성은 1월 22일",
+     "url": "https://news84034.tistory.com/139",
+     "published": "Sat, 2 Jan 2027 18:45:21 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -138,8 +150,8 @@
    "score": 100.0,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 153012,
-    "youtube_pv_lift": null,
+    "youtube_pv_views": 176548,
+    "youtube_pv_lift": 7.663,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -152,9 +164,9 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 153012,
+   "absolute_views": 176548,
    "growth_rate_7d": null,
-   "last_updated": "2027-01-02T15:33:41+09:00",
+   "last_updated": "2027-01-03T01:23:45+09:00",
    "score_raw": 100.0,
    "coverage": 0.5,
    "provisional": true,
@@ -173,9 +185,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": null,
+   "lift_vs_game_baseline": 7.663,
    "pv_video_id": "AToSQwNKeuQ",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
+     "url": "https://news84034.tistory.com/133",
+     "published": "Fri, 1 Jan 2027 11:50:45 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }
@@ -191,11 +209,11 @@
    "hold": false,
    "hold_reason": null,
    "rank": 2,
-   "score": 84.25,
+   "score": 84.06,
    "reliability": 0.5,
    "signals": {
-    "youtube_pv_views": 23332,
-    "youtube_pv_lift": null,
+    "youtube_pv_views": 25718,
+    "youtube_pv_lift": 1.0,
     "google_trends": null,
     "google_trends_lift": null,
     "x": null,
@@ -208,10 +226,10 @@
     "community": "데이터 없음",
     "likes_comments": "미연동"
    },
-   "absolute_views": 23332,
+   "absolute_views": 25718,
    "growth_rate_7d": null,
-   "last_updated": "2027-01-02T15:33:41+09:00",
-   "score_raw": 84.25,
+   "last_updated": "2027-01-03T01:23:45+09:00",
+   "score_raw": 84.06,
    "coverage": 0.5,
    "provisional": true,
    "used_weights": {
@@ -221,7 +239,7 @@
     "youtube_pv"
    ],
    "signal_scores_0_100": {
-    "youtube_pv": 84.25
+    "youtube_pv": 84.06
    },
    "weights_config": {
     "youtube_pv": 0.35,
@@ -229,9 +247,15 @@
     "x": 0.2,
     "community": 0.2
    },
-   "lift_vs_game_baseline": null,
+   "lift_vs_game_baseline": 1.0,
    "pv_video_id": "F8Z6-jLOlnA",
-   "related_posts": [],
+   "related_posts": [
+    {
+     "title": "엔드필드 2.0 와파린 픽업 1월 7일 시작 | 코드 ENDFIELDV2는 점검 전까지, 무료 6성은 1월 22일",
+     "url": "https://news84034.tistory.com/139",
+     "published": "Sat, 2 Jan 2027 18:45:21 +0900"
+    }
+   ],
    "x": {
     "status": "데이터 없음"
    }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T15:33:41+09:00",
+ "generated_at": "2027-01-03T01:23:45+09:00",
  "timezone": "Asia/Seoul",
  "product": "new-character reveals + PV popularity (no game ranking)",
  "sections": [
@@ -12,7 +12,7 @@
  "new_characters": {
   "status": "ok",
   "month": "2027-01",
-  "generated_at": "2027-01-02T15:29:52+09:00",
+  "generated_at": "2027-01-03T01:19:45+09:00",
   "rule": "이번 달 공식 공개된 신규 캐릭터만 (복각·기존 캐릭터 제외)",
   "items": [
    {
@@ -50,8 +50,14 @@
     "pickup": null,
     "verification": "auto_official_reveal: 공식 유튜브 캐릭터 공개 영상",
     "is_new": true,
-    "last_updated": "2027-01-02T15:29:52+09:00",
-    "related_posts": [],
+    "last_updated": "2027-01-03T01:19:45+09:00",
+    "related_posts": [
+     {
+      "title": "엔드필드 2.0 와파린 픽업 1월 7일 시작 | 코드 ENDFIELDV2는 점검 전까지, 무료 6성은 1월 22일",
+      "url": "https://news84034.tistory.com/139",
+      "published": "Sat, 2 Jan 2027 18:45:21 +0900"
+     }
+    ],
     "x_top_post_url": null,
     "x_status": "데이터 없음"
    },
@@ -105,8 +111,14 @@
     },
     "verification": "auto_official_reveal: HoYoLAB 공식 캐릭터 소개",
     "is_new": true,
-    "last_updated": "2027-01-02T15:29:52+09:00",
-    "related_posts": [],
+    "last_updated": "2027-01-03T01:19:45+09:00",
+    "related_posts": [
+     {
+      "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
+      "url": "https://news84034.tistory.com/133",
+      "published": "Fri, 1 Jan 2027 11:50:45 +0900"
+     }
+    ],
     "x_top_post_url": null,
     "x_status": "데이터 없음"
    }
@@ -115,7 +127,7 @@
  },
  "pv_ranking": {
   "status": "ok",
-  "generated_at": "2027-01-02T15:29:52+09:00",
+  "generated_at": "2027-01-03T01:19:45+09:00",
   "rule": "공식 채널 PV 실측 조회수 · 절대 조회수와 성장 순위 분리 · 같은 게임 과거 신캐 대비 보정",
   "hold_policy": "PV 게시 후 24시간 미만이거나 조회수 없으면 순위 보류",
   "absolute_ranking": [
@@ -133,11 +145,11 @@
     "rank_absolute": 1,
     "rank_growth": null,
     "absolute": {
-     "views": 153012,
-     "lift_vs_game_baseline": null
+     "views": 176548,
+     "lift_vs_game_baseline": 7.663
     },
     "growth": {
-     "delta_24h": 24835,
+     "delta_24h": 48371,
      "delta_7d": null,
      "delta_30d": null,
      "since_publish_24h": 54003,
@@ -151,26 +163,26 @@
      "thumb": "https://i.ytimg.com/vi/AToSQwNKeuQ/hqdefault.jpg",
      "channel_region": "Global",
      "published": "2026-12-28T13:00:01+09:00",
-     "age_hours": 122.5,
-     "views_absolute": 153012,
+     "age_hours": 132.3,
+     "views_absolute": 176548,
      "likes": null,
      "comments": null,
      "likes_comments_status": "미연동",
      "deltas": {
-      "views_now": 153012,
-      "delta_24h": 24835,
+      "views_now": 176548,
+      "delta_24h": 48371,
       "delta_7d": null,
       "delta_30d": null,
       "since_publish_24h": 54003,
       "since_publish_7d": null,
       "since_publish_30d": null
      },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
+     "game_baseline_median_views": 23038,
+     "lift_vs_game_baseline": 7.663,
      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmry1hfaRHI_iTfxUMhC8mA",
-     "fetched_at": "2027-01-02T15:29:52+09:00"
+     "fetched_at": "2027-01-03T01:19:45+09:00"
     },
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "character_id": "endfield-6fce39a926",
@@ -186,8 +198,8 @@
     "rank_absolute": 2,
     "rank_growth": null,
     "absolute": {
-     "views": 23332,
-     "lift_vs_game_baseline": null
+     "views": 25718,
+     "lift_vs_game_baseline": 1.0
     },
     "growth": {
      "delta_24h": null,
@@ -204,13 +216,13 @@
      "thumb": "https://i.ytimg.com/vi/F8Z6-jLOlnA/hqdefault.jpg",
      "channel_region": "Global",
      "published": "2027-01-01T12:00:16+09:00",
-     "age_hours": 27.5,
-     "views_absolute": 23332,
+     "age_hours": 37.3,
+     "views_absolute": 25718,
      "likes": null,
      "comments": null,
      "likes_comments_status": "미연동",
      "deltas": {
-      "views_now": 23332,
+      "views_now": 25718,
       "delta_24h": null,
       "delta_7d": null,
       "delta_30d": null,
@@ -218,12 +230,12 @@
       "since_publish_7d": null,
       "since_publish_30d": null
      },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
+     "game_baseline_median_views": 25718,
+     "lift_vs_game_baseline": 1.0,
      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ",
-     "fetched_at": "2027-01-02T15:29:52+09:00"
+     "fetched_at": "2027-01-03T01:19:45+09:00"
     },
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    }
   ],
   "growth_ranking": [],
@@ -242,11 +254,11 @@
     "rank_absolute": 1,
     "rank_growth": null,
     "absolute": {
-     "views": 153012,
-     "lift_vs_game_baseline": null
+     "views": 176548,
+     "lift_vs_game_baseline": 7.663
     },
     "growth": {
-     "delta_24h": 24835,
+     "delta_24h": 48371,
      "delta_7d": null,
      "delta_30d": null,
      "since_publish_24h": 54003,
@@ -260,27 +272,33 @@
      "thumb": "https://i.ytimg.com/vi/AToSQwNKeuQ/hqdefault.jpg",
      "channel_region": "Global",
      "published": "2026-12-28T13:00:01+09:00",
-     "age_hours": 122.5,
-     "views_absolute": 153012,
+     "age_hours": 132.3,
+     "views_absolute": 176548,
      "likes": null,
      "comments": null,
      "likes_comments_status": "미연동",
      "deltas": {
-      "views_now": 153012,
-      "delta_24h": 24835,
+      "views_now": 176548,
+      "delta_24h": 48371,
       "delta_7d": null,
       "delta_30d": null,
       "since_publish_24h": 54003,
       "since_publish_7d": null,
       "since_publish_30d": null
      },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
+     "game_baseline_median_views": 23038,
+     "lift_vs_game_baseline": 7.663,
      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmry1hfaRHI_iTfxUMhC8mA",
-     "fetched_at": "2027-01-02T15:29:52+09:00"
+     "fetched_at": "2027-01-03T01:19:45+09:00"
     },
-    "last_updated": "2027-01-02T15:29:52+09:00",
-    "related_posts": []
+    "last_updated": "2027-01-03T01:19:45+09:00",
+    "related_posts": [
+     {
+      "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
+      "url": "https://news84034.tistory.com/133",
+      "published": "Fri, 1 Jan 2027 11:50:45 +0900"
+     }
+    ]
    },
    {
     "character_id": "endfield-6fce39a926",
@@ -296,8 +314,8 @@
     "rank_absolute": 2,
     "rank_growth": null,
     "absolute": {
-     "views": 23332,
-     "lift_vs_game_baseline": null
+     "views": 25718,
+     "lift_vs_game_baseline": 1.0
     },
     "growth": {
      "delta_24h": null,
@@ -314,13 +332,13 @@
      "thumb": "https://i.ytimg.com/vi/F8Z6-jLOlnA/hqdefault.jpg",
      "channel_region": "Global",
      "published": "2027-01-01T12:00:16+09:00",
-     "age_hours": 27.5,
-     "views_absolute": 23332,
+     "age_hours": 37.3,
+     "views_absolute": 25718,
      "likes": null,
      "comments": null,
      "likes_comments_status": "미연동",
      "deltas": {
-      "views_now": 23332,
+      "views_now": 25718,
       "delta_24h": null,
       "delta_7d": null,
       "delta_30d": null,
@@ -328,20 +346,26 @@
       "since_publish_7d": null,
       "since_publish_30d": null
      },
-     "game_baseline_median_views": null,
-     "lift_vs_game_baseline": null,
+     "game_baseline_median_views": 25718,
+     "lift_vs_game_baseline": 1.0,
      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ",
-     "fetched_at": "2027-01-02T15:29:52+09:00"
+     "fetched_at": "2027-01-03T01:19:45+09:00"
     },
-    "last_updated": "2027-01-02T15:29:52+09:00",
-    "related_posts": []
+    "last_updated": "2027-01-03T01:19:45+09:00",
+    "related_posts": [
+     {
+      "title": "엔드필드 2.0 와파린 픽업 1월 7일 시작 | 코드 ENDFIELDV2는 점검 전까지, 무료 6성은 1월 22일",
+      "url": "https://news84034.tistory.com/139",
+      "published": "Sat, 2 Jan 2027 18:45:21 +0900"
+     }
+    ]
    }
   ],
   "likes_comments_status": "미연동"
  },
  "character_ranking": {
   "status": "ok",
-  "generated_at": "2027-01-02T15:33:41+09:00",
+  "generated_at": "2027-01-03T01:23:45+09:00",
   "rule": "100점 만점 · 없는 지표는 0점 처리 없이 나머지로 다시 계산 · 수집률이 낮으면 잠정 또는 보류 · 신뢰도 따로 표시 · 복각 제외 · 역대 기록은 점수에 안 넣음",
   "weights": {
    "youtube_pv": 0.35,
@@ -364,8 +388,8 @@
     "score": 100.0,
     "reliability": 0.5,
     "signals": {
-     "youtube_pv_views": 153012,
-     "youtube_pv_lift": null,
+     "youtube_pv_views": 176548,
+     "youtube_pv_lift": 7.663,
      "google_trends": null,
      "google_trends_lift": null,
      "x": null,
@@ -378,9 +402,9 @@
      "community": "데이터 없음",
      "likes_comments": "미연동"
     },
-    "absolute_views": 153012,
+    "absolute_views": 176548,
     "growth_rate_7d": null,
-    "last_updated": "2027-01-02T15:33:41+09:00",
+    "last_updated": "2027-01-03T01:23:45+09:00",
     "score_raw": 100.0,
     "coverage": 0.5,
     "provisional": true,
@@ -399,9 +423,15 @@
      "x": 0.2,
      "community": 0.2
     },
-    "lift_vs_game_baseline": null,
+    "lift_vs_game_baseline": 7.663,
     "pv_video_id": "AToSQwNKeuQ",
-    "related_posts": [],
+    "related_posts": [
+     {
+      "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
+      "url": "https://news84034.tistory.com/133",
+      "published": "Fri, 1 Jan 2027 11:50:45 +0900"
+     }
+    ],
     "x": {
      "status": "데이터 없음"
     }
@@ -417,11 +447,11 @@
     "hold": false,
     "hold_reason": null,
     "rank": 2,
-    "score": 84.25,
+    "score": 84.06,
     "reliability": 0.5,
     "signals": {
-     "youtube_pv_views": 23332,
-     "youtube_pv_lift": null,
+     "youtube_pv_views": 25718,
+     "youtube_pv_lift": 1.0,
      "google_trends": null,
      "google_trends_lift": null,
      "x": null,
@@ -434,10 +464,10 @@
      "community": "데이터 없음",
      "likes_comments": "미연동"
     },
-    "absolute_views": 23332,
+    "absolute_views": 25718,
     "growth_rate_7d": null,
-    "last_updated": "2027-01-02T15:33:41+09:00",
-    "score_raw": 84.25,
+    "last_updated": "2027-01-03T01:23:45+09:00",
+    "score_raw": 84.06,
     "coverage": 0.5,
     "provisional": true,
     "used_weights": {
@@ -447,7 +477,7 @@
      "youtube_pv"
     ],
     "signal_scores_0_100": {
-     "youtube_pv": 84.25
+     "youtube_pv": 84.06
     },
     "weights_config": {
      "youtube_pv": 0.35,
@@ -455,9 +485,15 @@
      "x": 0.2,
      "community": 0.2
     },
-    "lift_vs_game_baseline": null,
+    "lift_vs_game_baseline": 1.0,
     "pv_video_id": "F8Z6-jLOlnA",
-    "related_posts": [],
+    "related_posts": [
+     {
+      "title": "엔드필드 2.0 와파린 픽업 1월 7일 시작 | 코드 ENDFIELDV2는 점검 전까지, 무료 6성은 1월 22일",
+      "url": "https://news84034.tistory.com/139",
+      "published": "Sat, 2 Jan 2027 18:45:21 +0900"
+     }
+    ],
     "x": {
      "status": "데이터 없음"
     }
@@ -479,8 +515,8 @@
     "score": 100.0,
     "reliability": 0.5,
     "signals": {
-     "youtube_pv_views": 153012,
-     "youtube_pv_lift": null,
+     "youtube_pv_views": 176548,
+     "youtube_pv_lift": 7.663,
      "google_trends": null,
      "google_trends_lift": null,
      "x": null,
@@ -493,9 +529,9 @@
      "community": "데이터 없음",
      "likes_comments": "미연동"
     },
-    "absolute_views": 153012,
+    "absolute_views": 176548,
     "growth_rate_7d": null,
-    "last_updated": "2027-01-02T15:33:41+09:00",
+    "last_updated": "2027-01-03T01:23:45+09:00",
     "score_raw": 100.0,
     "coverage": 0.5,
     "provisional": true,
@@ -514,9 +550,15 @@
      "x": 0.2,
      "community": 0.2
     },
-    "lift_vs_game_baseline": null,
+    "lift_vs_game_baseline": 7.663,
     "pv_video_id": "AToSQwNKeuQ",
-    "related_posts": [],
+    "related_posts": [
+     {
+      "title": "젠레스 존 제로 카프카&middot;앨리스 오늘 1월 1일 13:00 시작 | 코드 WITHCECILIA는 1월 2일 00:59까지",
+      "url": "https://news84034.tistory.com/133",
+      "published": "Fri, 1 Jan 2027 11:50:45 +0900"
+     }
+    ],
     "x": {
      "status": "데이터 없음"
     }
@@ -532,11 +574,11 @@
     "hold": false,
     "hold_reason": null,
     "rank": 2,
-    "score": 84.25,
+    "score": 84.06,
     "reliability": 0.5,
     "signals": {
-     "youtube_pv_views": 23332,
-     "youtube_pv_lift": null,
+     "youtube_pv_views": 25718,
+     "youtube_pv_lift": 1.0,
      "google_trends": null,
      "google_trends_lift": null,
      "x": null,
@@ -549,10 +591,10 @@
      "community": "데이터 없음",
      "likes_comments": "미연동"
     },
-    "absolute_views": 23332,
+    "absolute_views": 25718,
     "growth_rate_7d": null,
-    "last_updated": "2027-01-02T15:33:41+09:00",
-    "score_raw": 84.25,
+    "last_updated": "2027-01-03T01:23:45+09:00",
+    "score_raw": 84.06,
     "coverage": 0.5,
     "provisional": true,
     "used_weights": {
@@ -562,7 +604,7 @@
      "youtube_pv"
     ],
     "signal_scores_0_100": {
-     "youtube_pv": 84.25
+     "youtube_pv": 84.06
     },
     "weights_config": {
      "youtube_pv": 0.35,
@@ -570,9 +612,15 @@
      "x": 0.2,
      "community": 0.2
     },
-    "lift_vs_game_baseline": null,
+    "lift_vs_game_baseline": 1.0,
     "pv_video_id": "F8Z6-jLOlnA",
-    "related_posts": [],
+    "related_posts": [
+     {
+      "title": "엔드필드 2.0 와파린 픽업 1월 7일 시작 | 코드 ENDFIELDV2는 점검 전까지, 무료 6성은 1월 22일",
+      "url": "https://news84034.tistory.com/139",
+      "published": "Sat, 2 Jan 2027 18:45:21 +0900"
+     }
+    ],
     "x": {
      "status": "데이터 없음"
     }
@@ -590,7 +638,7 @@
  },
  "rising_character": {
   "status": "ok",
-  "generated_at": "2027-01-02T15:29:52+09:00",
+  "generated_at": "2027-01-03T01:19:45+09:00",
   "rule": "최근 관심 성장 속도(주로 7일 조회수 증가분) · 복각 제외 · 스냅샷 부족 시 데이터 없음",
   "top": {
    "character_id": "zzz-0bd5d71ad0",
@@ -600,13 +648,13 @@
     "ja": null
    },
    "game_id": "zzz",
-   "delta_24h": 24835,
+   "delta_24h": 48371,
    "delta_7d": null,
-   "growth_metric": 24835,
+   "growth_metric": 48371,
    "growth_window": "24h",
-   "absolute_views": 153012,
+   "absolute_views": 176548,
    "hold": false,
-   "last_updated": "2027-01-02T15:29:52+09:00",
+   "last_updated": "2027-01-03T01:19:45+09:00",
    "rank": 1
   },
   "ranking": [
@@ -618,20 +666,20 @@
      "ja": null
     },
     "game_id": "zzz",
-    "delta_24h": 24835,
+    "delta_24h": 48371,
     "delta_7d": null,
-    "growth_metric": 24835,
+    "growth_metric": 48371,
     "growth_window": "24h",
-    "absolute_views": 153012,
+    "absolute_views": 176548,
     "hold": false,
-    "last_updated": "2027-01-02T15:29:52+09:00",
+    "last_updated": "2027-01-03T01:19:45+09:00",
     "rank": 1
    }
   ]
  },
  "pickup_schedule": {
   "status": "ok",
-  "generated_at": "2027-01-02T15:29:52+09:00",
+  "generated_at": "2027-01-03T01:19:45+09:00",
   "month": "2027-01",
   "rule": "공식 공지만 · 시작/종료/출처 필수 · 신규 중심, 복각은 따로 표시",
   "items": [
@@ -665,7 +713,7 @@
     "source_label": "HoYoLAB 공식 공지",
     "source_url": "https://www.hoyolab.com/article/47989076",
     "api_source": null,
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    }
   ],
   "reruns": [
@@ -698,7 +746,7 @@
     "source_label": "HoYoLAB 공식 공지",
     "source_url": "https://www.hoyolab.com/article/47607045",
     "api_source": null,
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "genshin",
@@ -737,7 +785,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47788145",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "genshin",
@@ -776,7 +824,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47788145",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "starrail",
@@ -805,7 +853,7 @@
     "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/a1c7ff0ea84400e6f8bf64a21e99a8aa_5914904343105920875.jpg",
     "portrait_focus": null,
     "portrait_zoom": null,
-    "start": "2026-12-22 07:00:00",
+    "start": "2026-12-22 01:00:00",
     "end": "2027-01-13 11:59:00",
     "tz": "UTC+8",
     "is_new": false,
@@ -816,7 +864,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47904098",
     "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "nte",
@@ -849,7 +897,7 @@
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/NTE/board/detail/8608972",
     "api_source": null,
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "genshin",
@@ -884,7 +932,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/48001187",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "genshin",
@@ -919,7 +967,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/48001187",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "trickcal",
@@ -948,7 +996,7 @@
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
     "api_source": null,
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "trickcal",
@@ -977,7 +1025,7 @@
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8638594",
     "api_source": null,
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    }
   ],
   "all": [
@@ -1010,7 +1058,7 @@
     "source_label": "HoYoLAB 공식 공지",
     "source_url": "https://www.hoyolab.com/article/47607045",
     "api_source": null,
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "genshin",
@@ -1049,7 +1097,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47788145",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "genshin",
@@ -1088,7 +1136,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47788145",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "starrail",
@@ -1117,7 +1165,7 @@
     "portrait_url": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/a1c7ff0ea84400e6f8bf64a21e99a8aa_5914904343105920875.jpg",
     "portrait_focus": null,
     "portrait_zoom": null,
-    "start": "2026-12-22 07:00:00",
+    "start": "2026-12-22 01:00:00",
     "end": "2027-01-13 11:59:00",
     "tz": "UTC+8",
     "is_new": false,
@@ -1128,7 +1176,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/47904098",
     "api_source": "https://sg-hkrpg-api.hoyoverse.com/common/hkrpg_global/announcement/api/getAnnList",
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "nte",
@@ -1161,7 +1209,7 @@
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/NTE/board/detail/8608972",
     "api_source": null,
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "genshin",
@@ -1196,7 +1244,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/48001187",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "genshin",
@@ -1231,7 +1279,7 @@
     "source_label": "호요버스 공식 인게임 공지",
     "source_url": "https://www.hoyolab.com/article/48001187",
     "api_source": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList",
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "zzz",
@@ -1263,7 +1311,7 @@
     "source_label": "HoYoLAB 공식 공지",
     "source_url": "https://www.hoyolab.com/article/47989076",
     "api_source": null,
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "trickcal",
@@ -1292,7 +1340,7 @@
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8613173",
     "api_source": null,
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    },
    {
     "game_id": "trickcal",
@@ -1321,7 +1369,7 @@
     "source_label": "네이버 게임 라운지 공식 공지",
     "source_url": "https://game.naver.com/lounge/trickcal/board/detail/8638594",
     "api_source": null,
-    "last_updated": "2027-01-02T15:29:52+09:00"
+    "last_updated": "2027-01-03T01:19:45+09:00"
    }
   ]
  },
@@ -1377,16 +1425,6 @@
   }
  ],
  "errors": [
-  "starrail.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCH33CJMcI0XZUpIhWRHiUuw",
-  "genshin.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCcum1rCJ5GJeQ_xv0xrohqg",
-  "zzz.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCmry1hfaRHI_iTfxUMhC8mA",
-  "wuwa.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCKuq0c-RXYaulECSuu5hFug",
-  "nikke.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCzoVPjV8FF2om0Zj3XRPwVw",
-  "trickcal.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCI37oS0O5OlmQNeiyIywEAQ",
-  "nte.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC0042GfGERAl0AzXR0j8TPA",
-  "endfield.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCIf9gYpmmIJV7flBhUhuqYQ",
-  "priconne.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCF8zvIqu8LyXVfo6yHyqShA",
-  "bangdream.youtube: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCN-bFIdJM0gQlgX7h6LKcZA",
   "override skipped (in roster): starrail-aha",
   "override skipped (in roster): zzz-severian",
   "override skipped (in roster): wuwa-lily",
